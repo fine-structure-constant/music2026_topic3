@@ -1,0 +1,230 @@
+{
+  "dataset_version": "v261103",
+  "generated_by": "src/data/build_all_volumes.py",
+  "notes": [
+    "每卷一个 JSONL，训练时可只取需要的卷。",
+    "split 由本脚本按 group_id 8:1:1 切分，随机种子固定，可复现。",
+    "跨卷同名曲合并为同一 group_id（前缀 crossvol:），避免异体跨卷泄漏。"
+  ],
+  "split_strategy": {
+    "type": "group_stratified_shuffle_greedy",
+    "ratios": {
+      "train": 0.8,
+      "val": 0.1,
+      "test": 0.1
+    },
+    "seed": 20261130,
+    "unit": "group_id",
+    "actual_samples": {
+      "train": 5734,
+      "val": 717,
+      "test": 719
+    },
+    "target_samples": {
+      "train": 5736,
+      "val": 717,
+      "test": 717
+    }
+  },
+  "cross_volume_groups": [
+    {
+      "title": "单身汉",
+      "songs": [
+        "shaanxi1:246",
+        "sichuan1:499"
+      ],
+      "group_id": "crossvol:单身汉"
+    },
+    {
+      "title": "唱十二月",
+      "songs": [
+        "hainan:9",
+        "sichuan1:440"
+      ],
+      "group_id": "crossvol:唱十二月"
+    },
+    {
+      "title": "回娘家",
+      "songs": [
+        "shaanxi1:504",
+        "sichuan1:177"
+      ],
+      "group_id": "crossvol:回娘家"
+    },
+    {
+      "title": "月亮出来亮晶晶",
+      "songs": [
+        "hainan:955",
+        "sichuan1:277"
+      ],
+      "group_id": "crossvol:月亮出来亮晶晶"
+    },
+    {
+      "title": "补锅调",
+      "songs": [
+        "hainan:505",
+        "sichuan1:704"
+      ],
+      "group_id": "crossvol:补锅调"
+    },
+    {
+      "title": "车水歌",
+      "songs": [
+        "hainan:575",
+        "sichuan1:126"
+      ],
+      "group_id": "crossvol:车水歌"
+    },
+    {
+      "title": "送郎",
+      "songs": [
+        "hainan:30",
+        "sichuan1:17",
+        "sichuan1:173",
+        "sichuan1:530"
+      ],
+      "group_id": "crossvol:送郎"
+    }
+  ],
+  "volumes": {
+    "hainan": {
+      "songs": 765,
+      "samples": 2923,
+      "manifest": "hainan.jsonl",
+      "manifest_sha256": "563b2ba66665c2c4775cceb9e5b4016d7994c0ad7045756ff7a563056239ac4c",
+      "splits": "splits/hainan.json",
+      "counts": {
+        "train": {
+          "groups": 626,
+          "samples": 2409
+        },
+        "val": {
+          "groups": 78,
+          "samples": 285
+        },
+        "test": {
+          "groups": 61,
+          "samples": 229
+        }
+      },
+      "stats": {
+        "xml_files": 959,
+        "kept_songs": 765,
+        "samples": 2923,
+        "skipped_zero_duration_notes": 356,
+        "grid_steps": 138460,
+        "skipped_left_crossing": 1079,
+        "truncated_right": 2341,
+        "dropped_short_tail": 675,
+        "reject": {
+          "拍号=3/4": 74,
+          "拍号=null": 7,
+          "拍号=5/4": 9,
+          "拍号=1/1": 4,
+          "拍号=散板": 61,
+          "拍号=3/8": 23,
+          "拍号=5/8": 2,
+          "不足一个窗口": 1,
+          "拍号=1/4": 6,
+          "拍号=6/8": 4,
+          "拍号=4/8": 2,
+          "拍号=7/8": 1
+        }
+      }
+    },
+    "shaanxi1": {
+      "songs": 538,
+      "samples": 1544,
+      "manifest": "shaanxi1.jsonl",
+      "manifest_sha256": "2eaa6cf9f3fd637956cffa119f65e3ea42773eeee880cb90a3cdc9829deea0a4",
+      "splits": "splits/shaanxi1.json",
+      "counts": {
+        "train": {
+          "groups": 427,
+          "samples": 1198
+        },
+        "val": {
+          "groups": 59,
+          "samples": 168
+        },
+        "test": {
+          "groups": 52,
+          "samples": 178
+        }
+      },
+      "stats": {
+        "xml_files": 594,
+        "kept_songs": 538,
+        "samples": 1544,
+        "skipped_zero_duration_notes": 266,
+        "grid_steps": 68255,
+        "skipped_left_crossing": 401,
+        "truncated_right": 1228,
+        "dropped_short_tail": 435,
+        "reject": {
+          "拍号=1/4": 2,
+          "拍号=散板": 15,
+          "拍号=3/4": 13,
+          "拍号=6/8": 6,
+          "拍号=3/8": 12,
+          "拍号=5/8": 4,
+          "拍号=1/1": 1,
+          "拍号=null": 2,
+          "拍号=5/4": 1
+        }
+      }
+    },
+    "sichuan1": {
+      "songs": 504,
+      "samples": 2703,
+      "manifest": "sichuan1.jsonl",
+      "manifest_sha256": "81317cb7743fea58945a54ba884ad46b3c67c1a775a593012d97d57f8adae78d",
+      "splits": "splits/sichuan1.json",
+      "counts": {
+        "train": {
+          "groups": 407,
+          "samples": 2127
+        },
+        "val": {
+          "groups": 57,
+          "samples": 264
+        },
+        "test": {
+          "groups": 39,
+          "samples": 312
+        }
+      },
+      "stats": {
+        "xml_files": 707,
+        "kept_songs": 504,
+        "samples": 2703,
+        "skipped_zero_duration_notes": 1836,
+        "grid_steps": 148047,
+        "skipped_left_crossing": 1697,
+        "truncated_right": 1678,
+        "dropped_short_tail": 477,
+        "reject": {
+          "拍号=3/4": 102,
+          "拍号=散板": 17,
+          "拍号=null": 22,
+          "拍号=5/4": 14,
+          "拍号=6/8": 7,
+          "拍号=1/1": 1,
+          "拍号=7/8": 2,
+          "拍号=5/8": 7,
+          "拍号=3/8": 13,
+          "拍号=4/8": 4,
+          "拍号=1/4": 8,
+          "拍号=6/4": 4,
+          "拍号=2/8": 1,
+          "拍号=8/4": 1
+        }
+      }
+    }
+  },
+  "global_check": {
+    "total_samples": 7170,
+    "total_groups": 1803,
+    "groups_spanning_multiple_splits": 0
+  }
+}
