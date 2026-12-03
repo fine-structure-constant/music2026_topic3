@@ -16,24 +16,1177 @@
     "seed": 20261130,
     "unit": "group_id",
     "actual_samples": {
-      "train": 5734,
-      "val": 717,
-      "test": 719
+      "train": 26789,
+      "val": 3348,
+      "test": 3351
     },
     "target_samples": {
-      "train": 5736,
-      "val": 717,
-      "test": 717
+      "train": 26790,
+      "val": 3349,
+      "test": 3349
     }
   },
   "cross_volume_groups": [
     {
+      "title": "一家发财九家穷",
+      "songs": [
+        "jiangsu1:601",
+        "jiangsu2:1207"
+      ],
+      "group_id": "crossvol:一家发财九家穷"
+    },
+    {
+      "title": "一寸光阴一寸金",
+      "songs": [
+        "jiangsu1:689",
+        "sichuan1:654"
+      ],
+      "group_id": "crossvol:一寸光阴一寸金"
+    },
+    {
+      "title": "三国五更",
+      "songs": [
+        "hebei2:531",
+        "tianjin:407"
+      ],
+      "group_id": "crossvol:三国五更"
+    },
+    {
+      "title": "三杯酒",
+      "songs": [
+        "hebei2:948",
+        "shanghai:301"
+      ],
+      "group_id": "crossvol:三杯酒"
+    },
+    {
+      "title": "下大箔",
+      "songs": [
+        "hebei1:22",
+        "tianjin:43"
+      ],
+      "group_id": "crossvol:下大箔"
+    },
+    {
+      "title": "下象棋",
+      "songs": [
+        "hebei1:270",
+        "jilin:254"
+      ],
+      "group_id": "crossvol:下象棋"
+    },
+    {
+      "title": "丢戒指（一）",
+      "songs": [
+        "beijing:233",
+        "hebei1:453",
+        "tianjin:180"
+      ],
+      "group_id": "crossvol:丢戒指（一）"
+    },
+    {
+      "title": "丢戒指（二）",
+      "songs": [
+        "beijing:234",
+        "hebei1:454",
+        "tianjin:181"
+      ],
+      "group_id": "crossvol:丢戒指（二）"
+    },
+    {
+      "title": "两头忙",
+      "songs": [
+        "hebei1:109",
+        "jilin:109"
+      ],
+      "group_id": "crossvol:两头忙"
+    },
+    {
+      "title": "为朋友",
+      "songs": [
+        "beijing:242",
+        "hebei1:443"
+      ],
+      "group_id": "crossvol:为朋友"
+    },
+    {
+      "title": "九一八小唱",
+      "songs": [
+        "hebei2:911",
+        "tianjin:331"
+      ],
+      "group_id": "crossvol:九一八小唱"
+    },
+    {
+      "title": "九九歌",
+      "songs": [
+        "hebei2:621",
+        "jiangsu2:1242"
+      ],
+      "group_id": "crossvol:九九歌"
+    },
+    {
+      "title": "二十四孝",
+      "songs": [
+        "henan:905",
+        "tianjin:396"
+      ],
+      "group_id": "crossvol:二十四孝"
+    },
+    {
+      "title": "五哥放羊（一）",
+      "songs": [
+        "beijing:263",
+        "hebei2:552",
+        "shaanxi1:300"
+      ],
+      "group_id": "crossvol:五哥放羊（一）"
+    },
+    {
+      "title": "五哥放羊（三）",
+      "songs": [
+        "hebei2:554",
+        "shaanxi1:302"
+      ],
+      "group_id": "crossvol:五哥放羊（三）"
+    },
+    {
+      "title": "五哥放羊（二）",
+      "songs": [
+        "beijing:264",
+        "hebei2:553",
+        "shaanxi1:301"
+      ],
+      "group_id": "crossvol:五哥放羊（二）"
+    },
+    {
+      "title": "五哥放羊（四）",
+      "songs": [
+        "hebei2:555",
+        "shaanxi1:303"
+      ],
+      "group_id": "crossvol:五哥放羊（四）"
+    },
+    {
+      "title": "五更叹",
+      "songs": [
+        "guangdong:181",
+        "guangdong:565",
+        "guangdong:892",
+        "henan:466"
+      ],
+      "group_id": "crossvol:五更叹"
+    },
+    {
+      "title": "五更小唱",
+      "songs": [
+        "hebei2:997",
+        "henan:461"
+      ],
+      "group_id": "crossvol:五更小唱"
+    },
+    {
+      "title": "五更绣荷包",
+      "songs": [
+        "beijing:80",
+        "henan:464"
+      ],
+      "group_id": "crossvol:五更绣荷包"
+    },
+    {
+      "title": "五更调",
+      "songs": [
+        "henan:639",
+        "tianjin:408"
+      ],
+      "group_id": "crossvol:五更调"
+    },
+    {
+      "title": "五更鸟",
+      "songs": [
+        "henan:472",
+        "shaanxi1:344",
+        "shaanxi1:473"
+      ],
+      "group_id": "crossvol:五更鸟"
+    },
+    {
+      "title": "五更鼓儿天",
+      "songs": [
+        "sichuan1:500",
+        "tianjin:504"
+      ],
+      "group_id": "crossvol:五更鼓儿天"
+    },
+    {
+      "title": "五杯酒",
+      "songs": [
+        "henan:410",
+        "sichuan1:622"
+      ],
+      "group_id": "crossvol:五杯酒"
+    },
+    {
+      "title": "会情郎",
+      "songs": [
+        "jiangsu2:852",
+        "tianjin:315"
+      ],
+      "group_id": "crossvol:会情郎"
+    },
+    {
+      "title": "倒五更",
+      "songs": [
+        "beijing:267",
+        "hebei2:529"
+      ],
+      "group_id": "crossvol:倒五更"
+    },
+    {
+      "title": "倒十郎（一）",
+      "songs": [
+        "jiangsu2:834",
+        "shanghai:400"
+      ],
+      "group_id": "crossvol:倒十郎（一）"
+    },
+    {
+      "title": "倒十郎（二）",
+      "songs": [
+        "jiangsu2:835_1",
+        "jiangsu2:835_2",
+        "shanghai:401"
+      ],
+      "group_id": "crossvol:倒十郎（二）"
+    },
+    {
+      "title": "倒采茶",
+      "songs": [
+        "guangdong:655",
+        "hebei2:564",
+        "jilin:244"
+      ],
+      "group_id": "crossvol:倒采茶"
+    },
+    {
+      "title": "偷南瓜",
+      "songs": [
+        "hebei2:592",
+        "shaanxi1:531"
+      ],
+      "group_id": "crossvol:偷南瓜"
+    },
+    {
+      "title": "光棍哭妻",
+      "songs": [
+        "henan:537",
+        "henan:538",
+        "tianjin:318"
+      ],
+      "group_id": "crossvol:光棍哭妻"
+    },
+    {
+      "title": "光棍哭妻（一）",
+      "songs": [
+        "beijing:210",
+        "hebei2:689",
+        "jiangsu2:990",
+        "jilin:177",
+        "shaanxi1:231"
+      ],
+      "group_id": "crossvol:光棍哭妻（一）"
+    },
+    {
+      "title": "光棍哭妻（七）",
+      "songs": [
+        "hebei2:695",
+        "shaanxi1:237"
+      ],
+      "group_id": "crossvol:光棍哭妻（七）"
+    },
+    {
+      "title": "光棍哭妻（三）",
+      "songs": [
+        "hebei2:691",
+        "jiangsu2:992",
+        "shaanxi1:233"
+      ],
+      "group_id": "crossvol:光棍哭妻（三）"
+    },
+    {
+      "title": "光棍哭妻（二）",
+      "songs": [
+        "beijing:211",
+        "hebei2:690",
+        "jiangsu2:991",
+        "jilin:178",
+        "shaanxi1:232"
+      ],
+      "group_id": "crossvol:光棍哭妻（二）"
+    },
+    {
+      "title": "光棍哭妻（五）",
+      "songs": [
+        "hebei2:693",
+        "shaanxi1:235"
+      ],
+      "group_id": "crossvol:光棍哭妻（五）"
+    },
+    {
+      "title": "光棍哭妻（六）",
+      "songs": [
+        "hebei2:694",
+        "shaanxi1:236"
+      ],
+      "group_id": "crossvol:光棍哭妻（六）"
+    },
+    {
+      "title": "光棍哭妻（四）",
+      "songs": [
+        "hebei2:692",
+        "jiangsu2:993",
+        "shaanxi1:234"
+      ],
+      "group_id": "crossvol:光棍哭妻（四）"
+    },
+    {
+      "title": "八仙上寿",
+      "songs": [
+        "hebei1:187",
+        "tianjin:414"
+      ],
+      "group_id": "crossvol:八仙上寿"
+    },
+    {
+      "title": "八仙庆寿（一）",
+      "songs": [
+        "beijing:97",
+        "shaanxi1:463",
+        "tianjin:415"
+      ],
+      "group_id": "crossvol:八仙庆寿（一）"
+    },
+    {
+      "title": "八仙庆寿（二）",
+      "songs": [
+        "beijing:98",
+        "shaanxi1:464",
+        "tianjin:416"
+      ],
+      "group_id": "crossvol:八仙庆寿（二）"
+    },
+    {
+      "title": "八仙歌",
+      "songs": [
+        "henan:280",
+        "henan:398",
+        "henan:882",
+        "shanghai:408"
+      ],
+      "group_id": "crossvol:八仙歌"
+    },
+    {
+      "title": "八仙调",
+      "songs": [
+        "guangdong:618",
+        "hainan:144"
+      ],
+      "group_id": "crossvol:八仙调"
+    },
+    {
+      "title": "八仙过海",
+      "songs": [
+        "hebei2:772",
+        "henan:400"
+      ],
+      "group_id": "crossvol:八仙过海"
+    },
+    {
+      "title": "凤阳歌",
+      "songs": [
+        "henan:390",
+        "tianjin:441"
+      ],
+      "group_id": "crossvol:凤阳歌"
+    },
+    {
+      "title": "刘二姐逛灯",
+      "songs": [
+        "hebei1:493",
+        "tianjin:196"
+      ],
+      "group_id": "crossvol:刘二姐逛灯"
+    },
+    {
+      "title": "刮野鬼",
+      "songs": [
+        "hebei2:1100",
+        "shaanxi1:332"
+      ],
+      "group_id": "crossvol:刮野鬼"
+    },
+    {
+      "title": "割韭菜",
+      "songs": [
+        "hebei1:455",
+        "henan:359",
+        "jilin:150",
+        "shaanxi1:323"
+      ],
+      "group_id": "crossvol:割韭菜"
+    },
+    {
+      "title": "劝姑娘",
+      "songs": [
+        "beijing:152",
+        "hebei2:680",
+        "henan:261"
+      ],
+      "group_id": "crossvol:劝姑娘"
+    },
+    {
+      "title": "十个字",
+      "songs": [
+        "hebei1:183",
+        "hebei1:222",
+        "hebei2:776",
+        "shanghai:297"
+      ],
+      "group_id": "crossvol:十个字"
+    },
+    {
+      "title": "十个月",
+      "songs": [
+        "hebei2:777",
+        "henan:486"
+      ],
+      "group_id": "crossvol:十个月"
+    },
+    {
+      "title": "十二时",
+      "songs": [
+        "henan:451",
+        "sichuan1:507"
+      ],
+      "group_id": "crossvol:十二时"
+    },
+    {
+      "title": "十二月",
+      "songs": [
+        "beijing:165",
+        "hebei1:105",
+        "hebei1:235",
+        "hebei1:264",
+        "hebei2:1050",
+        "hebei2:745",
+        "henan:479",
+        "henan:826"
+      ],
+      "group_id": "crossvol:十二月"
+    },
+    {
+      "title": "十二月古人名",
+      "songs": [
+        "hebei2:788",
+        "jiangsu1:87"
+      ],
+      "group_id": "crossvol:十二月古人名"
+    },
+    {
+      "title": "十二月探妹",
+      "songs": [
+        "beijing:244",
+        "hebei1:496"
+      ],
+      "group_id": "crossvol:十二月探妹"
+    },
+    {
+      "title": "十二月歌",
+      "songs": [
+        "guangdong:650",
+        "guangdong:755",
+        "guangdong:982",
+        "hainan:54"
+      ],
+      "group_id": "crossvol:十二月歌"
+    },
+    {
+      "title": "十二月花",
+      "songs": [
+        "beijing:162",
+        "beijing:194",
+        "guangdong:169",
+        "guangdong:608",
+        "guangdong:678",
+        "hebei1:319",
+        "shaanxi1:512"
+      ],
+      "group_id": "crossvol:十二月花"
+    },
+    {
+      "title": "十二月花名",
+      "songs": [
+        "beijing:196",
+        "beijing:72",
+        "jiangsu1:375",
+        "jiangsu1:88",
+        "jiangsu2:1170",
+        "shanghai:706",
+        "tianjin:135"
+      ],
+      "group_id": "crossvol:十二月花名"
+    },
+    {
+      "title": "十二月采茶",
+      "songs": [
+        "guangdong:27",
+        "henan:308",
+        "jiangsu2:1215"
+      ],
+      "group_id": "crossvol:十二月采茶"
+    },
+    {
+      "title": "十二条手巾",
+      "songs": [
+        "henan:376",
+        "jiangsu1:318",
+        "jiangsu1:685"
+      ],
+      "group_id": "crossvol:十二条手巾"
+    },
+    {
+      "title": "十二棵树",
+      "songs": [
+        "beijing:164",
+        "tianjin:136",
+        "tianjin:63"
+      ],
+      "group_id": "crossvol:十二棵树"
+    },
+    {
+      "title": "十劝",
+      "songs": [
+        "jilin:231",
+        "shaanxi1:435"
+      ],
+      "group_id": "crossvol:十劝"
+    },
+    {
+      "title": "十劝郎",
+      "songs": [
+        "guangdong:603",
+        "guangdong:604",
+        "guangdong:681",
+        "shaanxi1:257"
+      ],
+      "group_id": "crossvol:十劝郎"
+    },
+    {
+      "title": "十大想",
+      "songs": [
+        "hebei2:673",
+        "hebei2:949",
+        "henan:524",
+        "henan:527",
+        "jilin:127",
+        "tianjin:243"
+      ],
+      "group_id": "crossvol:十大想"
+    },
+    {
+      "title": "十字歌",
+      "songs": [
+        "guangdong:636",
+        "henan:411",
+        "henan:853"
+      ],
+      "group_id": "crossvol:十字歌"
+    },
+    {
+      "title": "十对花",
+      "songs": [
+        "hebei1:267",
+        "henan:325",
+        "henan:326",
+        "henan:327",
+        "henan:754",
+        "jiangsu2:1305",
+        "shaanxi1:439"
+      ],
+      "group_id": "crossvol:十对花"
+    },
+    {
+      "title": "十想",
+      "songs": [
+        "beijing:135",
+        "henan:525",
+        "henan:528",
+        "henan:529",
+        "henan:839",
+        "shaanxi1:263",
+        "tianjin:242"
+      ],
+      "group_id": "crossvol:十想"
+    },
+    {
+      "title": "十把扇子",
+      "songs": [
+        "henan:407",
+        "henan:408",
+        "henan:409",
+        "henan:723",
+        "jiangsu2:843"
+      ],
+      "group_id": "crossvol:十把扇子"
+    },
+    {
+      "title": "十月怀胎",
+      "songs": [
+        "beijing:272",
+        "hebei2:646",
+        "henan:532",
+        "tianjin:236",
+        "tianjin:508"
+      ],
+      "group_id": "crossvol:十月怀胎"
+    },
+    {
+      "title": "十望郎",
+      "songs": [
+        "jiangsu1:543",
+        "shanghai:268"
+      ],
+      "group_id": "crossvol:十望郎"
+    },
+    {
+      "title": "十朵花",
+      "songs": [
+        "hebei1:158",
+        "hebei1:229",
+        "sichuan1:489",
+        "tianjin:148"
+      ],
+      "group_id": "crossvol:十朵花"
+    },
+    {
+      "title": "十条手巾",
+      "songs": [
+        "hebei1:359",
+        "henan:374",
+        "henan:375"
+      ],
+      "group_id": "crossvol:十条手巾"
+    },
+    {
+      "title": "十杯茶",
+      "songs": [
+        "hebei2:1011",
+        "shanghai:613"
+      ],
+      "group_id": "crossvol:十杯茶"
+    },
+    {
+      "title": "十杯酒",
+      "songs": [
+        "henan:600",
+        "henan:894",
+        "jiangsu2:839",
+        "shanghai:177",
+        "shanghai:315",
+        "shanghai:457"
+      ],
+      "group_id": "crossvol:十杯酒"
+    },
+    {
+      "title": "十枝花",
+      "songs": [
+        "henan:748",
+        "tianjin:147",
+        "tianjin:62"
+      ],
+      "group_id": "crossvol:十枝花"
+    },
+    {
+      "title": "十炷香",
+      "songs": [
+        "hebei2:1159",
+        "henan:220"
+      ],
+      "group_id": "crossvol:十炷香"
+    },
+    {
+      "title": "十绣",
+      "songs": [
+        "beijing:81",
+        "henan:367",
+        "henan:368",
+        "henan:369",
+        "henan:370",
+        "henan:371",
+        "henan:372",
+        "henan:734",
+        "henan:735",
+        "henan:736",
+        "henan:737",
+        "jiangsu1:22",
+        "jiangsu2:1091",
+        "shaanxi1:363",
+        "tianjin:287"
+      ],
+      "group_id": "crossvol:十绣"
+    },
+    {
+      "title": "十里墩",
+      "songs": [
+        "hebei1:440",
+        "shaanxi1:453"
+      ],
+      "group_id": "crossvol:十里墩"
+    },
+    {
       "title": "单身汉",
       "songs": [
+        "henan:690",
         "shaanxi1:246",
         "sichuan1:499"
       ],
       "group_id": "crossvol:单身汉"
+    },
+    {
+      "title": "卖包子",
+      "songs": [
+        "beijing:364",
+        "beijing:460",
+        "henan:965"
+      ],
+      "group_id": "crossvol:卖包子"
+    },
+    {
+      "title": "卖扁食（一）",
+      "songs": [
+        "beijing:284",
+        "hebei2:605",
+        "tianjin:174"
+      ],
+      "group_id": "crossvol:卖扁食（一）"
+    },
+    {
+      "title": "卖扁食（三）",
+      "songs": [
+        "beijing:286",
+        "hebei2:607",
+        "tianjin:176"
+      ],
+      "group_id": "crossvol:卖扁食（三）"
+    },
+    {
+      "title": "卖扁食（二）",
+      "songs": [
+        "beijing:285",
+        "hebei2:606",
+        "tianjin:175"
+      ],
+      "group_id": "crossvol:卖扁食（二）"
+    },
+    {
+      "title": "卖旧衣",
+      "songs": [
+        "jiangsu2:1358",
+        "shanghai:770"
+      ],
+      "group_id": "crossvol:卖旧衣"
+    },
+    {
+      "title": "卖杂货",
+      "songs": [
+        "beijing:494",
+        "guangdong:586",
+        "henan:858",
+        "jiangsu2:964",
+        "shaanxi1:293",
+        "tianjin:555"
+      ],
+      "group_id": "crossvol:卖杂货"
+    },
+    {
+      "title": "卖桃子",
+      "songs": [
+        "beijing:345",
+        "henan:862"
+      ],
+      "group_id": "crossvol:卖桃子"
+    },
+    {
+      "title": "卖白果（一）",
+      "songs": [
+        "jiangsu2:1333",
+        "shanghai:721"
+      ],
+      "group_id": "crossvol:卖白果（一）"
+    },
+    {
+      "title": "卖白果（二）",
+      "songs": [
+        "jiangsu2:1334",
+        "shanghai:722"
+      ],
+      "group_id": "crossvol:卖白果（二）"
+    },
+    {
+      "title": "卖老婆",
+      "songs": [
+        "henan:772",
+        "shaanxi1:378"
+      ],
+      "group_id": "crossvol:卖老婆"
+    },
+    {
+      "title": "卖花",
+      "songs": [
+        "beijing:367",
+        "shanghai:763",
+        "tianjin:592"
+      ],
+      "group_id": "crossvol:卖花"
+    },
+    {
+      "title": "卖药糖",
+      "songs": [
+        "hebei2:1144",
+        "jilin:323"
+      ],
+      "group_id": "crossvol:卖药糖"
+    },
+    {
+      "title": "卖药糖（一）",
+      "songs": [
+        "beijing:359",
+        "tianjin:558"
+      ],
+      "group_id": "crossvol:卖药糖（一）"
+    },
+    {
+      "title": "卖药糖（二）",
+      "songs": [
+        "beijing:360",
+        "tianjin:559"
+      ],
+      "group_id": "crossvol:卖药糖（二）"
+    },
+    {
+      "title": "卖菜（一）",
+      "songs": [
+        "hebei2:609",
+        "shaanxi1:290"
+      ],
+      "group_id": "crossvol:卖菜（一）"
+    },
+    {
+      "title": "卖菜（二）",
+      "songs": [
+        "hebei2:610",
+        "shaanxi1:291"
+      ],
+      "group_id": "crossvol:卖菜（二）"
+    },
+    {
+      "title": "卖西瓜",
+      "songs": [
+        "beijing:344",
+        "guangdong:276",
+        "jiangsu2:1348"
+      ],
+      "group_id": "crossvol:卖西瓜"
+    },
+    {
+      "title": "卖西瓜（一）",
+      "songs": [
+        "beijing:402",
+        "shanghai:744"
+      ],
+      "group_id": "crossvol:卖西瓜（一）"
+    },
+    {
+      "title": "卖西瓜（三）",
+      "songs": [
+        "beijing:404",
+        "shanghai:746"
+      ],
+      "group_id": "crossvol:卖西瓜（三）"
+    },
+    {
+      "title": "卖西瓜（二）",
+      "songs": [
+        "beijing:403",
+        "shanghai:745"
+      ],
+      "group_id": "crossvol:卖西瓜（二）"
+    },
+    {
+      "title": "卖豆腐",
+      "songs": [
+        "shanghai:755",
+        "tianjin:571"
+      ],
+      "group_id": "crossvol:卖豆腐"
+    },
+    {
+      "title": "卖酥糖",
+      "songs": [
+        "guangdong:911",
+        "tianjin:561"
+      ],
+      "group_id": "crossvol:卖酥糖"
+    },
+    {
+      "title": "卖针",
+      "songs": [
+        "henan:968",
+        "jiangsu2:1361",
+        "tianjin:574"
+      ],
+      "group_id": "crossvol:卖针"
+    },
+    {
+      "title": "卖针调",
+      "songs": [
+        "henan:969",
+        "henan:984",
+        "jilin:322"
+      ],
+      "group_id": "crossvol:卖针调"
+    },
+    {
+      "title": "卖饺子",
+      "songs": [
+        "henan:558",
+        "henan:559",
+        "tianjin:173"
+      ],
+      "group_id": "crossvol:卖饺子"
+    },
+    {
+      "title": "卖饺子（一）",
+      "songs": [
+        "beijing:282",
+        "jilin:102"
+      ],
+      "group_id": "crossvol:卖饺子（一）"
+    },
+    {
+      "title": "卖饺子（二）",
+      "songs": [
+        "beijing:283",
+        "jilin:103"
+      ],
+      "group_id": "crossvol:卖饺子（二）"
+    },
+    {
+      "title": "卖馄饨",
+      "songs": [
+        "beijing:442",
+        "shanghai:726"
+      ],
+      "group_id": "crossvol:卖馄饨"
+    },
+    {
+      "title": "卖香油",
+      "songs": [
+        "beijing:473",
+        "tianjin:593"
+      ],
+      "group_id": "crossvol:卖香油"
+    },
+    {
+      "title": "卖香面（一）",
+      "songs": [
+        "beijing:369",
+        "hebei2:1140"
+      ],
+      "group_id": "crossvol:卖香面（一）"
+    },
+    {
+      "title": "卖香面（二）",
+      "songs": [
+        "beijing:370",
+        "hebei2:1141"
+      ],
+      "group_id": "crossvol:卖香面（二）"
+    },
+    {
+      "title": "双对花",
+      "songs": [
+        "henan:323",
+        "henan:324",
+        "jilin:258"
+      ],
+      "group_id": "crossvol:双对花"
+    },
+    {
+      "title": "反对花（一）",
+      "songs": [
+        "beijing:185",
+        "hebei1:304"
+      ],
+      "group_id": "crossvol:反对花（一）"
+    },
+    {
+      "title": "反对花（二）",
+      "songs": [
+        "beijing:186",
+        "hebei1:305"
+      ],
+      "group_id": "crossvol:反对花（二）"
+    },
+    {
+      "title": "叫五更",
+      "songs": [
+        "beijing:42",
+        "jilin:124",
+        "tianjin:205",
+        "tianjin:478",
+        "tianjin:511"
+      ],
+      "group_id": "crossvol:叫五更"
+    },
+    {
+      "title": "叫大娘",
+      "songs": [
+        "hebei1:423",
+        "jiangsu2:1069"
+      ],
+      "group_id": "crossvol:叫大娘"
+    },
+    {
+      "title": "叹五更",
+      "songs": [
+        "guangdong:759",
+        "henan:467",
+        "jiangsu2:1027_a",
+        "tianjin:210"
+      ],
+      "group_id": "crossvol:叹五更"
+    },
+    {
+      "title": "叹五更（一）",
+      "songs": [
+        "guangdong:172",
+        "shanghai:504"
+      ],
+      "group_id": "crossvol:叹五更（一）"
+    },
+    {
+      "title": "叹五更（二）",
+      "songs": [
+        "guangdong:173",
+        "shanghai:505"
+      ],
+      "group_id": "crossvol:叹五更（二）"
+    },
+    {
+      "title": "合钵（一）",
+      "songs": [
+        "hebei1:278",
+        "jilin:286"
+      ],
+      "group_id": "crossvol:合钵（一）"
+    },
+    {
+      "title": "合钵（二）",
+      "songs": [
+        "hebei1:279",
+        "jilin:287"
+      ],
+      "group_id": "crossvol:合钵（二）"
+    },
+    {
+      "title": "吉庆歌",
+      "songs": [
+        "henan:790",
+        "tianjin:492"
+      ],
+      "group_id": "crossvol:吉庆歌"
+    },
+    {
+      "title": "后娘打孩子（一）",
+      "songs": [
+        "hebei2:731",
+        "tianjin:306"
+      ],
+      "group_id": "crossvol:后娘打孩子（一）"
+    },
+    {
+      "title": "后娘打孩子（二）",
+      "songs": [
+        "hebei2:732",
+        "tianjin:307"
+      ],
+      "group_id": "crossvol:后娘打孩子（二）"
+    },
+    {
+      "title": "和尚采花",
+      "songs": [
+        "jiangsu2:973",
+        "shanghai:385"
+      ],
+      "group_id": "crossvol:和尚采花"
+    },
+    {
+      "title": "哭五更",
+      "songs": [
+        "henan:293",
+        "henan:470",
+        "henan:471",
+        "henan:638",
+        "henan:686",
+        "jiangsu2:1045",
+        "jiangsu2:1267",
+        "sichuan1:549",
+        "tianjin:477"
+      ],
+      "group_id": "crossvol:哭五更"
+    },
+    {
+      "title": "哭五更（一）",
+      "songs": [
+        "hebei2:525",
+        "tianjin:206",
+        "tianjin:405"
+      ],
+      "group_id": "crossvol:哭五更（一）"
+    },
+    {
+      "title": "哭五更（三）",
+      "songs": [
+        "hebei2:527",
+        "tianjin:208"
+      ],
+      "group_id": "crossvol:哭五更（三）"
+    },
+    {
+      "title": "哭五更（二）",
+      "songs": [
+        "hebei2:526",
+        "tianjin:207",
+        "tianjin:406"
+      ],
+      "group_id": "crossvol:哭五更（二）"
+    },
+    {
+      "title": "哭五更（四）",
+      "songs": [
+        "hebei2:528",
+        "tianjin:209"
+      ],
+      "group_id": "crossvol:哭五更（四）"
+    },
+    {
+      "title": "哭灵",
+      "songs": [
+        "beijing:335",
+        "shaanxi1:590"
+      ],
+      "group_id": "crossvol:哭灵"
     },
     {
       "title": "唱十二月",
@@ -44,12 +1197,1365 @@
       "group_id": "crossvol:唱十二月"
     },
     {
+      "title": "唱古人",
+      "songs": [
+        "jiangsu1:705",
+        "jiangsu2:1019",
+        "shanghai:304",
+        "sichuan1:187",
+        "sichuan1:345"
+      ],
+      "group_id": "crossvol:唱古人"
+    },
+    {
+      "title": "啥花开来节节高",
+      "songs": [
+        "jiangsu1:666",
+        "shanghai:299"
+      ],
+      "group_id": "crossvol:啥花开来节节高"
+    },
+    {
+      "title": "喜歌",
+      "songs": [
+        "beijing:313",
+        "hebei2:847"
+      ],
+      "group_id": "crossvol:喜歌"
+    },
+    {
+      "title": "四大景",
+      "songs": [
+        "beijing:231",
+        "jiangsu2:1197"
+      ],
+      "group_id": "crossvol:四大景"
+    },
+    {
+      "title": "四季春",
+      "songs": [
+        "jiangsu2:1206",
+        "shanghai:435"
+      ],
+      "group_id": "crossvol:四季春"
+    },
+    {
+      "title": "四季歌",
+      "songs": [
+        "guangdong:983",
+        "hainan:451",
+        "henan:632",
+        "tianjin:231"
+      ],
+      "group_id": "crossvol:四季歌"
+    },
+    {
+      "title": "四季相思",
+      "songs": [
+        "hebei2:771",
+        "henan:415"
+      ],
+      "group_id": "crossvol:四季相思"
+    },
+    {
+      "title": "四季花",
+      "songs": [
+        "hebei1:313",
+        "henan:332",
+        "henan:333",
+        "henan:820",
+        "shanghai:473"
+      ],
+      "group_id": "crossvol:四季花"
+    },
+    {
+      "title": "四景",
+      "songs": [
+        "hebei1:234",
+        "hebei1:239",
+        "jiangsu2:1199"
+      ],
+      "group_id": "crossvol:四景"
+    },
+    {
+      "title": "四辈上工",
+      "songs": [
+        "henan:296",
+        "henan:297",
+        "henan:298",
+        "tianjin:161",
+        "tianjin:51"
+      ],
+      "group_id": "crossvol:四辈上工"
+    },
+    {
+      "title": "四辈上工（一）",
+      "songs": [
+        "beijing:260",
+        "hebei2:546"
+      ],
+      "group_id": "crossvol:四辈上工（一）"
+    },
+    {
+      "title": "四辈上工（三）",
+      "songs": [
+        "beijing:262",
+        "hebei2:548"
+      ],
+      "group_id": "crossvol:四辈上工（三）"
+    },
+    {
+      "title": "四辈上工（二）",
+      "songs": [
+        "beijing:261",
+        "hebei2:547"
+      ],
+      "group_id": "crossvol:四辈上工（二）"
+    },
+    {
       "title": "回娘家",
       "songs": [
+        "hebei1:477",
         "shaanxi1:504",
         "sichuan1:177"
       ],
       "group_id": "crossvol:回娘家"
+    },
+    {
+      "title": "大实话",
+      "songs": [
+        "beijing:220",
+        "henan:769",
+        "tianjin:293"
+      ],
+      "group_id": "crossvol:大实话"
+    },
+    {
+      "title": "大家团结一条心",
+      "songs": [
+        "hainan:804",
+        "tianjin:18"
+      ],
+      "group_id": "crossvol:大家团结一条心"
+    },
+    {
+      "title": "大观灯",
+      "songs": [
+        "hebei1:490",
+        "henan:802",
+        "henan:803"
+      ],
+      "group_id": "crossvol:大观灯"
+    },
+    {
+      "title": "夯歌",
+      "songs": [
+        "hebei1:63",
+        "henan:118",
+        "henan:119"
+      ],
+      "group_id": "crossvol:夯歌"
+    },
+    {
+      "title": "妇女翻身小调",
+      "songs": [
+        "hebei2:986",
+        "tianjin:368"
+      ],
+      "group_id": "crossvol:妇女翻身小调"
+    },
+    {
+      "title": "妇女翻身歌",
+      "songs": [
+        "beijing:302",
+        "hainan:349"
+      ],
+      "group_id": "crossvol:妇女翻身歌"
+    },
+    {
+      "title": "妇女解放歌",
+      "songs": [
+        "hebei2:1014",
+        "henan:679",
+        "jiangsu2:1081"
+      ],
+      "group_id": "crossvol:妇女解放歌"
+    },
+    {
+      "title": "妈妈娘好糊涂",
+      "songs": [
+        "hebei2:971",
+        "jilin:132"
+      ],
+      "group_id": "crossvol:妈妈娘好糊涂"
+    },
+    {
+      "title": "妓女告状",
+      "songs": [
+        "beijing:279",
+        "beijing:90",
+        "shaanxi1:475"
+      ],
+      "group_id": "crossvol:妓女告状"
+    },
+    {
+      "title": "妓女悲秋",
+      "songs": [
+        "beijing:278",
+        "hebei2:721",
+        "jiangsu2:972",
+        "tianjin:310"
+      ],
+      "group_id": "crossvol:妓女悲秋"
+    },
+    {
+      "title": "妓女托梦",
+      "songs": [
+        "hebei1:173",
+        "hebei1:211",
+        "hebei2:725"
+      ],
+      "group_id": "crossvol:妓女托梦"
+    },
+    {
+      "title": "婆媳顶嘴（一）",
+      "songs": [
+        "hebei2:682",
+        "jilin:104",
+        "tianjin:267"
+      ],
+      "group_id": "crossvol:婆媳顶嘴（一）"
+    },
+    {
+      "title": "婆媳顶嘴（二）",
+      "songs": [
+        "hebei2:683",
+        "jilin:105",
+        "tianjin:268"
+      ],
+      "group_id": "crossvol:婆媳顶嘴（二）"
+    },
+    {
+      "title": "孝顺歌",
+      "songs": [
+        "guangdong:993",
+        "hainan:71"
+      ],
+      "group_id": "crossvol:孝顺歌"
+    },
+    {
+      "title": "孟姜女",
+      "songs": [
+        "jiangsu1:745",
+        "jiangsu2:1232",
+        "shanghai:335"
+      ],
+      "group_id": "crossvol:孟姜女"
+    },
+    {
+      "title": "孟姜女哭长城",
+      "songs": [
+        "hebei1:276",
+        "henan:392"
+      ],
+      "group_id": "crossvol:孟姜女哭长城"
+    },
+    {
+      "title": "孟姜女寻夫",
+      "songs": [
+        "beijing:65",
+        "shanghai:507"
+      ],
+      "group_id": "crossvol:孟姜女寻夫"
+    },
+    {
+      "title": "寡妇上坟",
+      "songs": [
+        "hebei2:706",
+        "tianjin:434"
+      ],
+      "group_id": "crossvol:寡妇上坟"
+    },
+    {
+      "title": "寡妇歌",
+      "songs": [
+        "henan:611",
+        "sichuan1:485"
+      ],
+      "group_id": "crossvol:寡妇歌"
+    },
+    {
+      "title": "对山歌",
+      "songs": [
+        "henan:156",
+        "henan:157",
+        "shanghai:282"
+      ],
+      "group_id": "crossvol:对山歌"
+    },
+    {
+      "title": "对歌",
+      "songs": [
+        "guangdong:1027",
+        "henan:158",
+        "henan:335",
+        "henan:890",
+        "jiangsu2:1001",
+        "jilin:647",
+        "shanghai:211",
+        "shanghai:283",
+        "sichuan1:238",
+        "tianjin:72"
+      ],
+      "group_id": "crossvol:对歌"
+    },
+    {
+      "title": "对花",
+      "songs": [
+        "beijing:305",
+        "guangdong:20",
+        "guangdong:978",
+        "hebei1:132",
+        "henan:318",
+        "henan:319",
+        "henan:320",
+        "henan:321",
+        "henan:322",
+        "henan:747",
+        "henan:749",
+        "henan:750",
+        "henan:751",
+        "henan:753",
+        "henan:755",
+        "jilin:261",
+        "shanghai:187",
+        "sichuan1:570",
+        "sichuan1:579"
+      ],
+      "group_id": "crossvol:对花"
+    },
+    {
+      "title": "对花名",
+      "songs": [
+        "beijing:170",
+        "jiangsu2:1006"
+      ],
+      "group_id": "crossvol:对花名"
+    },
+    {
+      "title": "对花调",
+      "songs": [
+        "jiangsu2:1304",
+        "shanghai:496"
+      ],
+      "group_id": "crossvol:对花调"
+    },
+    {
+      "title": "对花（一）",
+      "songs": [
+        "beijing:180",
+        "hebei1:213",
+        "hebei1:299",
+        "tianjin:137"
+      ],
+      "group_id": "crossvol:对花（一）"
+    },
+    {
+      "title": "对花（三）",
+      "songs": [
+        "beijing:182",
+        "hebei1:301",
+        "tianjin:139"
+      ],
+      "group_id": "crossvol:对花（三）"
+    },
+    {
+      "title": "对花（二）",
+      "songs": [
+        "beijing:181",
+        "hebei1:214",
+        "hebei1:300",
+        "tianjin:138"
+      ],
+      "group_id": "crossvol:对花（二）"
+    },
+    {
+      "title": "对花（五）",
+      "songs": [
+        "beijing:184",
+        "tianjin:141"
+      ],
+      "group_id": "crossvol:对花（五）"
+    },
+    {
+      "title": "对花（四）",
+      "songs": [
+        "beijing:183",
+        "hebei1:302",
+        "tianjin:140"
+      ],
+      "group_id": "crossvol:对花（四）"
+    },
+    {
+      "title": "小两口抬水",
+      "songs": [
+        "hebei1:49",
+        "tianjin:277",
+        "tianjin:47"
+      ],
+      "group_id": "crossvol:小两口抬水"
+    },
+    {
+      "title": "小五更",
+      "songs": [
+        "beijing:300",
+        "hebei2:951"
+      ],
+      "group_id": "crossvol:小五更"
+    },
+    {
+      "title": "小女婿",
+      "songs": [
+        "beijing:151",
+        "henan:441",
+        "shaanxi1:247",
+        "tianjin:483"
+      ],
+      "group_id": "crossvol:小女婿"
+    },
+    {
+      "title": "小寡妇上坟（一）",
+      "songs": [
+        "hebei2:702",
+        "jiangsu2:986",
+        "shaanxi1:240"
+      ],
+      "group_id": "crossvol:小寡妇上坟（一）"
+    },
+    {
+      "title": "小寡妇上坟（三）",
+      "songs": [
+        "hebei2:704",
+        "jiangsu2:988",
+        "shaanxi1:242"
+      ],
+      "group_id": "crossvol:小寡妇上坟（三）"
+    },
+    {
+      "title": "小寡妇上坟（二）",
+      "songs": [
+        "hebei2:703",
+        "jiangsu2:987",
+        "shaanxi1:241"
+      ],
+      "group_id": "crossvol:小寡妇上坟（二）"
+    },
+    {
+      "title": "小寡妇上坟（四）",
+      "songs": [
+        "hebei2:705",
+        "shaanxi1:243"
+      ],
+      "group_id": "crossvol:小寡妇上坟（四）"
+    },
+    {
+      "title": "小对花",
+      "songs": [
+        "hebei1:308",
+        "henan:757"
+      ],
+      "group_id": "crossvol:小对花"
+    },
+    {
+      "title": "小拜年",
+      "songs": [
+        "jiangsu2:923",
+        "shanghai:414",
+        "tianjin:220"
+      ],
+      "group_id": "crossvol:小拜年"
+    },
+    {
+      "title": "小放牛",
+      "songs": [
+        "henan:396",
+        "shanghai:528"
+      ],
+      "group_id": "crossvol:小放牛"
+    },
+    {
+      "title": "小放牛（一）",
+      "songs": [
+        "hebei1:272",
+        "tianjin:119"
+      ],
+      "group_id": "crossvol:小放牛（一）"
+    },
+    {
+      "title": "小放牛（二）",
+      "songs": [
+        "hebei1:273",
+        "tianjin:120"
+      ],
+      "group_id": "crossvol:小放牛（二）"
+    },
+    {
+      "title": "小板凳",
+      "songs": [
+        "jiangsu2:1308",
+        "tianjin:531"
+      ],
+      "group_id": "crossvol:小板凳"
+    },
+    {
+      "title": "小白菜（一）",
+      "songs": [
+        "beijing:391",
+        "hebei2:1117"
+      ],
+      "group_id": "crossvol:小白菜（一）"
+    },
+    {
+      "title": "小白菜（二）",
+      "songs": [
+        "beijing:392",
+        "hebei2:1118"
+      ],
+      "group_id": "crossvol:小白菜（二）"
+    },
+    {
+      "title": "小看戏（一）",
+      "songs": [
+        "beijing:218",
+        "hebei1:497",
+        "jilin:93"
+      ],
+      "group_id": "crossvol:小看戏（一）"
+    },
+    {
+      "title": "小看戏（三）",
+      "songs": [
+        "hebei1:499",
+        "jilin:95"
+      ],
+      "group_id": "crossvol:小看戏（三）"
+    },
+    {
+      "title": "小看戏（二）",
+      "songs": [
+        "beijing:219",
+        "hebei1:498",
+        "jilin:94"
+      ],
+      "group_id": "crossvol:小看戏（二）"
+    },
+    {
+      "title": "小看戏（四）",
+      "songs": [
+        "hebei1:500",
+        "jilin:96"
+      ],
+      "group_id": "crossvol:小看戏（四）"
+    },
+    {
+      "title": "小老鼠上灯台",
+      "songs": [
+        "hebei1:116",
+        "tianjin:535"
+      ],
+      "group_id": "crossvol:小老鼠上灯台"
+    },
+    {
+      "title": "尼姑下山",
+      "songs": [
+        "beijing:281",
+        "hebei1:172"
+      ],
+      "group_id": "crossvol:尼姑下山"
+    },
+    {
+      "title": "尼姑思凡",
+      "songs": [
+        "beijing:280",
+        "hebei1:175",
+        "hebei2:716",
+        "henan:552",
+        "tianjin:512"
+      ],
+      "group_id": "crossvol:尼姑思凡"
+    },
+    {
+      "title": "尼姑思凡（一）",
+      "songs": [
+        "jilin:171",
+        "shaanxi1:455",
+        "tianjin:157"
+      ],
+      "group_id": "crossvol:尼姑思凡（一）"
+    },
+    {
+      "title": "尼姑思凡（二）",
+      "songs": [
+        "jilin:172",
+        "shaanxi1:456",
+        "tianjin:158"
+      ],
+      "group_id": "crossvol:尼姑思凡（二）"
+    },
+    {
+      "title": "山伯访友",
+      "songs": [
+        "henan:834",
+        "sichuan1:18"
+      ],
+      "group_id": "crossvol:山伯访友"
+    },
+    {
+      "title": "山歌好唱口难开",
+      "songs": [
+        "shanghai:231",
+        "shanghai:291",
+        "shanghai:328",
+        "sichuan1:199",
+        "sichuan1:288"
+      ],
+      "group_id": "crossvol:山歌好唱口难开"
+    },
+    {
+      "title": "年年都有三月三",
+      "songs": [
+        "beijing:119",
+        "hebei2:1081"
+      ],
+      "group_id": "crossvol:年年都有三月三"
+    },
+    {
+      "title": "张生戏莺莺",
+      "songs": [
+        "hebei1:283",
+        "jiangsu2:1032",
+        "shaanxi1:348",
+        "shaanxi1:454"
+      ],
+      "group_id": "crossvol:张生戏莺莺"
+    },
+    {
+      "title": "怀胎",
+      "songs": [
+        "henan:531",
+        "shaanxi1:271"
+      ],
+      "group_id": "crossvol:怀胎"
+    },
+    {
+      "title": "怕老婆",
+      "songs": [
+        "hebei2:671",
+        "jilin:107"
+      ],
+      "group_id": "crossvol:怕老婆"
+    },
+    {
+      "title": "思夫",
+      "songs": [
+        "beijing:174",
+        "henan:444",
+        "tianjin:398"
+      ],
+      "group_id": "crossvol:思夫"
+    },
+    {
+      "title": "感谢共产党",
+      "songs": [
+        "hebei2:1056",
+        "jilin:209"
+      ],
+      "group_id": "crossvol:感谢共产党"
+    },
+    {
+      "title": "手扶栏杆",
+      "songs": [
+        "hebei1:427",
+        "shanghai:510"
+      ],
+      "group_id": "crossvol:手扶栏杆"
+    },
+    {
+      "title": "手扶栏杆叹十声",
+      "songs": [
+        "henan:424",
+        "shanghai:512"
+      ],
+      "group_id": "crossvol:手扶栏杆叹十声"
+    },
+    {
+      "title": "打号子（一）",
+      "songs": [
+        "beijing:15",
+        "hainan:545"
+      ],
+      "group_id": "crossvol:打号子（一）"
+    },
+    {
+      "title": "打号子（二）",
+      "songs": [
+        "beijing:16",
+        "hainan:546"
+      ],
+      "group_id": "crossvol:打号子（二）"
+    },
+    {
+      "title": "打哑谜",
+      "songs": [
+        "hebei2:809",
+        "henan:234",
+        "henan:235",
+        "sichuan1:208"
+      ],
+      "group_id": "crossvol:打哑谜"
+    },
+    {
+      "title": "打大麦",
+      "songs": [
+        "jilin:347",
+        "shanghai:642"
+      ],
+      "group_id": "crossvol:打大麦"
+    },
+    {
+      "title": "打夯号子（一）",
+      "songs": [
+        "jiangsu1:376",
+        "shanghai:113"
+      ],
+      "group_id": "crossvol:打夯号子（一）"
+    },
+    {
+      "title": "打夯号子（二）",
+      "songs": [
+        "jiangsu1:377",
+        "shanghai:114"
+      ],
+      "group_id": "crossvol:打夯号子（二）"
+    },
+    {
+      "title": "打夯歌",
+      "songs": [
+        "henan:113",
+        "henan:115",
+        "henan:116",
+        "henan:117",
+        "henan:128",
+        "henan:79",
+        "henan:82",
+        "henan:85",
+        "jilin:30",
+        "jilin:868"
+      ],
+      "group_id": "crossvol:打夯歌"
+    },
+    {
+      "title": "打夯歌（一）",
+      "songs": [
+        "hebei1:111",
+        "hebei1:41",
+        "jilin:278"
+      ],
+      "group_id": "crossvol:打夯歌（一）"
+    },
+    {
+      "title": "打夯歌（二）",
+      "songs": [
+        "hebei1:112",
+        "hebei1:42",
+        "jilin:279"
+      ],
+      "group_id": "crossvol:打夯歌（二）"
+    },
+    {
+      "title": "打桩号子",
+      "songs": [
+        "beijing:26",
+        "guangdong:10"
+      ],
+      "group_id": "crossvol:打桩号子"
+    },
+    {
+      "title": "打樱桃",
+      "songs": [
+        "henan:566",
+        "jiangsu1:64",
+        "jiangsu2:1123",
+        "shaanxi1:309"
+      ],
+      "group_id": "crossvol:打樱桃"
+    },
+    {
+      "title": "打猎歌",
+      "songs": [
+        "guangdong:987",
+        "hainan:577"
+      ],
+      "group_id": "crossvol:打猎歌"
+    },
+    {
+      "title": "打硪号子",
+      "songs": [
+        "henan:103",
+        "shanghai:125"
+      ],
+      "group_id": "crossvol:打硪号子"
+    },
+    {
+      "title": "打硪号子（一）",
+      "songs": [
+        "henan:101",
+        "henan:99",
+        "jiangsu1:360"
+      ],
+      "group_id": "crossvol:打硪号子（一）"
+    },
+    {
+      "title": "打硪号子（二）",
+      "songs": [
+        "henan:100",
+        "henan:102",
+        "jiangsu1:361"
+      ],
+      "group_id": "crossvol:打硪号子（二）"
+    },
+    {
+      "title": "打离婚",
+      "songs": [
+        "beijing:303",
+        "shaanxi1:432"
+      ],
+      "group_id": "crossvol:打离婚"
+    },
+    {
+      "title": "打秋千（二）",
+      "songs": [
+        "hebei1:503",
+        "jilin:246"
+      ],
+      "group_id": "crossvol:打秋千（二）"
+    },
+    {
+      "title": "打秋干",
+      "songs": [
+        "henan:341",
+        "shaanxi1:280",
+        "tianjin:153"
+      ],
+      "group_id": "crossvol:打秋干"
+    },
+    {
+      "title": "打篷号子",
+      "songs": [
+        "hebei1:35",
+        "tianjin:26"
+      ],
+      "group_id": "crossvol:打篷号子"
+    },
+    {
+      "title": "打花巴掌",
+      "songs": [
+        "beijing:381",
+        "tianjin:536"
+      ],
+      "group_id": "crossvol:打花巴掌"
+    },
+    {
+      "title": "打花鼓",
+      "songs": [
+        "hebei1:227",
+        "shanghai:428"
+      ],
+      "group_id": "crossvol:打花鼓"
+    },
+    {
+      "title": "打连成（一）",
+      "songs": [
+        "beijing:229",
+        "shaanxi1:310"
+      ],
+      "group_id": "crossvol:打连成（一）"
+    },
+    {
+      "title": "打连成（二）",
+      "songs": [
+        "beijing:230",
+        "shaanxi1:311"
+      ],
+      "group_id": "crossvol:打连成（二）"
+    },
+    {
+      "title": "扫边关",
+      "songs": [
+        "hebei1:241",
+        "hebei1:380",
+        "tianjin:288"
+      ],
+      "group_id": "crossvol:扫边关"
+    },
+    {
+      "title": "抗日四季歌",
+      "songs": [
+        "henan:631",
+        "jilin:296"
+      ],
+      "group_id": "crossvol:抗日四季歌"
+    },
+    {
+      "title": "报花名",
+      "songs": [
+        "hebei1:192",
+        "henan:480"
+      ],
+      "group_id": "crossvol:报花名"
+    },
+    {
+      "title": "担水歌",
+      "songs": [
+        "guangdong:624",
+        "hebei2:590"
+      ],
+      "group_id": "crossvol:担水歌"
+    },
+    {
+      "title": "拉大件",
+      "songs": [
+        "hebei1:150",
+        "tianjin:3"
+      ],
+      "group_id": "crossvol:拉大件"
+    },
+    {
+      "title": "拉大件号",
+      "songs": [
+        "hebei1:153",
+        "henan:141"
+      ],
+      "group_id": "crossvol:拉大件号"
+    },
+    {
+      "title": "拉洋片",
+      "songs": [
+        "hebei1:90",
+        "henan:980",
+        "henan:981",
+        "jiangsu2:1369"
+      ],
+      "group_id": "crossvol:拉洋片"
+    },
+    {
+      "title": "拉船号子",
+      "songs": [
+        "sichuan1:387",
+        "sichuan1:401",
+        "tianjin:33"
+      ],
+      "group_id": "crossvol:拉船号子"
+    },
+    {
+      "title": "拉骆驼",
+      "songs": [
+        "hebei2:1109",
+        "tianjin:424"
+      ],
+      "group_id": "crossvol:拉骆驼"
+    },
+    {
+      "title": "拔锚号子",
+      "songs": [
+        "jiangsu1:438",
+        "shanghai:66",
+        "shanghai:79"
+      ],
+      "group_id": "crossvol:拔锚号子"
+    },
+    {
+      "title": "拜年",
+      "songs": [
+        "henan:777",
+        "jiangsu2:1004",
+        "tianjin:218",
+        "tianjin:65"
+      ],
+      "group_id": "crossvol:拜年"
+    },
+    {
+      "title": "拿蝎子",
+      "songs": [
+        "hebei2:805",
+        "jilin:106"
+      ],
+      "group_id": "crossvol:拿蝎子"
+    },
+    {
+      "title": "挑担号子（一）",
+      "songs": [
+        "jiangsu1:290",
+        "shanghai:147",
+        "shanghai:52"
+      ],
+      "group_id": "crossvol:挑担号子（一）"
+    },
+    {
+      "title": "挑担号子（三）",
+      "songs": [
+        "jiangsu1:292",
+        "shanghai:54"
+      ],
+      "group_id": "crossvol:挑担号子（三）"
+    },
+    {
+      "title": "挑担号子（二）",
+      "songs": [
+        "jiangsu1:291",
+        "shanghai:148",
+        "shanghai:53"
+      ],
+      "group_id": "crossvol:挑担号子（二）"
+    },
+    {
+      "title": "挑担号子（四）",
+      "songs": [
+        "jiangsu1:293",
+        "shanghai:55"
+      ],
+      "group_id": "crossvol:挑担号子（四）"
+    },
+    {
+      "title": "挖地梨",
+      "songs": [
+        "hebei2:976",
+        "tianjin:354"
+      ],
+      "group_id": "crossvol:挖地梨"
+    },
+    {
+      "title": "捡棉花（一）",
+      "songs": [
+        "hebei2:566",
+        "jilin:265"
+      ],
+      "group_id": "crossvol:捡棉花（一）"
+    },
+    {
+      "title": "捡棉花（二）",
+      "songs": [
+        "hebei2:567",
+        "jilin:266"
+      ],
+      "group_id": "crossvol:捡棉花（二）"
+    },
+    {
+      "title": "掐蒜薹",
+      "songs": [
+        "hebei1:458",
+        "shaanxi1:320",
+        "shaanxi1:501"
+      ],
+      "group_id": "crossvol:掐蒜薹"
+    },
+    {
+      "title": "探亲家",
+      "songs": [
+        "hebei2:662",
+        "tianjin:513"
+      ],
+      "group_id": "crossvol:探亲家"
+    },
+    {
+      "title": "探妹",
+      "songs": [
+        "henan:430",
+        "henan:431",
+        "tianjin:258"
+      ],
+      "group_id": "crossvol:探妹"
+    },
+    {
+      "title": "探妹（一）",
+      "songs": [
+        "jiangsu2:821",
+        "jilin:154"
+      ],
+      "group_id": "crossvol:探妹（一）"
+    },
+    {
+      "title": "探妹（二）",
+      "songs": [
+        "jiangsu2:822",
+        "jilin:155"
+      ],
+      "group_id": "crossvol:探妹（二）"
+    },
+    {
+      "title": "探情郎",
+      "songs": [
+        "shaanxi1:333",
+        "tianjin:252"
+      ],
+      "group_id": "crossvol:探情郎"
+    },
+    {
+      "title": "探情郎（一）",
+      "songs": [
+        "beijing:236",
+        "hebei1:414",
+        "jilin:141"
+      ],
+      "group_id": "crossvol:探情郎（一）"
+    },
+    {
+      "title": "探情郎（三）",
+      "songs": [
+        "hebei1:416",
+        "jilin:143"
+      ],
+      "group_id": "crossvol:探情郎（三）"
+    },
+    {
+      "title": "探情郎（二）",
+      "songs": [
+        "beijing:237",
+        "hebei1:415",
+        "jilin:142"
+      ],
+      "group_id": "crossvol:探情郎（二）"
+    },
+    {
+      "title": "探清水河",
+      "songs": [
+        "beijing:245",
+        "hebei2:729",
+        "jiangsu2:797_a",
+        "jilin:61"
+      ],
+      "group_id": "crossvol:探清水河"
+    },
+    {
+      "title": "探病郎",
+      "songs": [
+        "henan:416",
+        "tianjin:253"
+      ],
+      "group_id": "crossvol:探病郎"
+    },
+    {
+      "title": "探郎",
+      "songs": [
+        "hebei1:420",
+        "henan:418"
+      ],
+      "group_id": "crossvol:探郎"
+    },
+    {
+      "title": "推火车号",
+      "songs": [
+        "henan:130",
+        "tianjin:21"
+      ],
+      "group_id": "crossvol:推火车号"
+    },
+    {
+      "title": "搭凉棚",
+      "songs": [
+        "jiangsu1:688",
+        "shanghai:539"
+      ],
+      "group_id": "crossvol:搭凉棚"
+    },
+    {
+      "title": "搭肩号子（一）",
+      "songs": [
+        "jiangsu1:386",
+        "shanghai:1"
+      ],
+      "group_id": "crossvol:搭肩号子（一）"
+    },
+    {
+      "title": "搭肩号子（二）",
+      "songs": [
+        "jiangsu1:387",
+        "shanghai:2"
+      ],
+      "group_id": "crossvol:搭肩号子（二）"
+    },
+    {
+      "title": "摇橹号子（一）",
+      "songs": [
+        "jiangsu1:467",
+        "shanghai:69"
+      ],
+      "group_id": "crossvol:摇橹号子（一）"
+    },
+    {
+      "title": "摘葡萄",
+      "songs": [
+        "sichuan1:4",
+        "tianjin:172"
+      ],
+      "group_id": "crossvol:摘葡萄"
+    },
+    {
+      "title": "撑船号子",
+      "songs": [
+        "jiangsu1:463",
+        "shanghai:76",
+        "sichuan1:382",
+        "sichuan1:395"
+      ],
+      "group_id": "crossvol:撑船号子"
+    },
+    {
+      "title": "撑船歌",
+      "songs": [
+        "guangdong:302",
+        "henan:767"
+      ],
+      "group_id": "crossvol:撑船歌"
+    },
+    {
+      "title": "放牛歌",
+      "songs": [
+        "guangdong:285",
+        "hebei2:1090",
+        "sichuan1:696"
+      ],
+      "group_id": "crossvol:放牛歌"
+    },
+    {
+      "title": "放足歌",
+      "songs": [
+        "henan:588",
+        "shaanxi1:403"
+      ],
+      "group_id": "crossvol:放足歌"
+    },
+    {
+      "title": "放风筝",
+      "songs": [
+        "hebei1:169",
+        "hebei1:245",
+        "hebei1:75",
+        "henan:380",
+        "henan:382",
+        "henan:383",
+        "henan:384",
+        "henan:385",
+        "henan:386",
+        "henan:387",
+        "henan:758",
+        "jiangsu2:1175",
+        "jilin:250",
+        "shaanxi1:536"
+      ],
+      "group_id": "crossvol:放风筝"
+    },
+    {
+      "title": "放风筝（一）",
+      "songs": [
+        "beijing:198",
+        "hebei1:294",
+        "tianjin:150"
+      ],
+      "group_id": "crossvol:放风筝（一）"
+    },
+    {
+      "title": "放风筝（三）",
+      "songs": [
+        "beijing:200",
+        "hebei1:296",
+        "tianjin:152"
+      ],
+      "group_id": "crossvol:放风筝（三）"
+    },
+    {
+      "title": "放风筝（二）",
+      "songs": [
+        "beijing:199",
+        "hebei1:295",
+        "tianjin:151"
+      ],
+      "group_id": "crossvol:放风筝（二）"
+    },
+    {
+      "title": "散花",
+      "songs": [
+        "beijing:325",
+        "hebei1:309"
+      ],
+      "group_id": "crossvol:散花"
+    },
+    {
+      "title": "敬酒曲",
+      "songs": [
+        "henan:672",
+        "shaanxi1:539"
+      ],
+      "group_id": "crossvol:敬酒曲"
+    },
+    {
+      "title": "敬酒歌",
+      "songs": [
+        "guangdong:965",
+        "hainan:824",
+        "hainan:947",
+        "jilin:785"
+      ],
+      "group_id": "crossvol:敬酒歌"
+    },
+    {
+      "title": "数麻雀",
+      "songs": [
+        "jiangsu2:1018",
+        "jiangsu2:1297",
+        "shanghai:524"
+      ],
+      "group_id": "crossvol:数麻雀"
+    },
+    {
+      "title": "新五更",
+      "songs": [
+        "hebei1:513",
+        "shaanxi1:434"
+      ],
+      "group_id": "crossvol:新五更"
+    },
+    {
+      "title": "日出东方一点红",
+      "songs": [
+        "jiangsu1:140",
+        "shanghai:378"
+      ],
+      "group_id": "crossvol:日出东方一点红"
+    },
+    {
+      "title": "旧社会真黑暗",
+      "songs": [
+        "henan:184",
+        "tianjin:460"
+      ],
+      "group_id": "crossvol:旧社会真黑暗"
+    },
+    {
+      "title": "春歌（一）",
+      "songs": [
+        "jilin:871",
+        "sichuan1:629"
+      ],
+      "group_id": "crossvol:春歌（一）"
+    },
+    {
+      "title": "春歌（二）",
+      "songs": [
+        "jilin:872",
+        "sichuan1:630"
+      ],
+      "group_id": "crossvol:春歌（二）"
     },
     {
       "title": "月亮出来亮晶晶",
@@ -60,6 +2566,856 @@
       "group_id": "crossvol:月亮出来亮晶晶"
     },
     {
+      "title": "月儿渐渐高",
+      "songs": [
+        "hebei2:913",
+        "shanghai:483"
+      ],
+      "group_id": "crossvol:月儿渐渐高"
+    },
+    {
+      "title": "望郎",
+      "songs": [
+        "henan:225",
+        "jiangsu1:30",
+        "shanghai:321",
+        "sichuan1:19",
+        "sichuan1:406"
+      ],
+      "group_id": "crossvol:望郎"
+    },
+    {
+      "title": "望郎（一）",
+      "songs": [
+        "jiangsu1:541",
+        "jiangsu2:854"
+      ],
+      "group_id": "crossvol:望郎（一）"
+    },
+    {
+      "title": "望郎（二）",
+      "songs": [
+        "jiangsu1:542",
+        "jiangsu2:855"
+      ],
+      "group_id": "crossvol:望郎（二）"
+    },
+    {
+      "title": "板车号子",
+      "songs": [
+        "guangdong:7",
+        "henan:132",
+        "henan:133",
+        "henan:134",
+        "henan:136"
+      ],
+      "group_id": "crossvol:板车号子"
+    },
+    {
+      "title": "栋棉花",
+      "songs": [
+        "hebei1:271",
+        "sichuan1:495"
+      ],
+      "group_id": "crossvol:栋棉花"
+    },
+    {
+      "title": "梁山伯与祝英台",
+      "songs": [
+        "guangdong:190",
+        "henan:503",
+        "jilin:41"
+      ],
+      "group_id": "crossvol:梁山伯与祝英台"
+    },
+    {
+      "title": "梳妆台",
+      "songs": [
+        "hebei1:460",
+        "jiangsu2:857",
+        "shaanxi1:345"
+      ],
+      "group_id": "crossvol:梳妆台"
+    },
+    {
+      "title": "梳油头",
+      "songs": [
+        "hebei2:1108",
+        "shaanxi1:308",
+        "shaanxi1:465"
+      ],
+      "group_id": "crossvol:梳油头"
+    },
+    {
+      "title": "樱桃好吃树难栽",
+      "songs": [
+        "hebei1:256",
+        "hebei1:259",
+        "tianjin:94"
+      ],
+      "group_id": "crossvol:樱桃好吃树难栽"
+    },
+    {
+      "title": "正月是新年",
+      "songs": [
+        "henan:721",
+        "tianjin:437"
+      ],
+      "group_id": "crossvol:正月是新年"
+    },
+    {
+      "title": "正月梅花带雪开",
+      "songs": [
+        "jiangsu2:1394",
+        "shanghai:209"
+      ],
+      "group_id": "crossvol:正月梅花带雪开"
+    },
+    {
+      "title": "正月里来是新年",
+      "songs": [
+        "jiangsu2:1128",
+        "sichuan1:52",
+        "sichuan1:601",
+        "sichuan1:650"
+      ],
+      "group_id": "crossvol:正月里来是新年"
+    },
+    {
+      "title": "正月里来是新春",
+      "songs": [
+        "jiangsu1:300",
+        "jiangsu2:1127",
+        "shanghai:160"
+      ],
+      "group_id": "crossvol:正月里来是新春"
+    },
+    {
+      "title": "正月里来正月正",
+      "songs": [
+        "hebei1:160",
+        "hebei1:215",
+        "jiangsu2:1117",
+        "jiangsu2:885",
+        "sichuan1:479",
+        "tianjin:60"
+      ],
+      "group_id": "crossvol:正月里来正月正"
+    },
+    {
+      "title": "水刮西包头（一）",
+      "songs": [
+        "hebei2:882",
+        "shaanxi1:459"
+      ],
+      "group_id": "crossvol:水刮西包头（一）"
+    },
+    {
+      "title": "水刮西包头（二）",
+      "songs": [
+        "hebei2:883",
+        "shaanxi1:460"
+      ],
+      "group_id": "crossvol:水刮西包头（二）"
+    },
+    {
+      "title": "水漫金山",
+      "songs": [
+        "beijing:271",
+        "hebei1:277",
+        "henan:979"
+      ],
+      "group_id": "crossvol:水漫金山"
+    },
+    {
+      "title": "清早起来把门开",
+      "songs": [
+        "jiangsu1:779",
+        "sichuan1:201",
+        "sichuan1:221"
+      ],
+      "group_id": "crossvol:清早起来把门开"
+    },
+    {
+      "title": "渔樵耕读",
+      "songs": [
+        "beijing:76",
+        "tianjin:514"
+      ],
+      "group_id": "crossvol:渔樵耕读"
+    },
+    {
+      "title": "游春",
+      "songs": [
+        "beijing:121",
+        "hebei1:509",
+        "henan:929",
+        "jiangsu2:1230"
+      ],
+      "group_id": "crossvol:游春"
+    },
+    {
+      "title": "点水号子（一）",
+      "songs": [
+        "jiangsu1:443",
+        "shanghai:89"
+      ],
+      "group_id": "crossvol:点水号子（一）"
+    },
+    {
+      "title": "点水号子（二）",
+      "songs": [
+        "jiangsu1:444",
+        "shanghai:90"
+      ],
+      "group_id": "crossvol:点水号子（二）"
+    },
+    {
+      "title": "牛歌",
+      "songs": [
+        "guangdong:157",
+        "guangdong:293",
+        "sichuan1:693"
+      ],
+      "group_id": "crossvol:牛歌"
+    },
+    {
+      "title": "牧牛歌",
+      "songs": [
+        "guangdong:503",
+        "hainan:572"
+      ],
+      "group_id": "crossvol:牧牛歌"
+    },
+    {
+      "title": "牧羊歌",
+      "songs": [
+        "hebei2:1113",
+        "henan:151"
+      ],
+      "group_id": "crossvol:牧羊歌"
+    },
+    {
+      "title": "猜调",
+      "songs": [
+        "guangdong:851",
+        "shanghai:623"
+      ],
+      "group_id": "crossvol:猜调"
+    },
+    {
+      "title": "王二姐思夫",
+      "songs": [
+        "beijing:148",
+        "beijing:89",
+        "hebei1:171"
+      ],
+      "group_id": "crossvol:王二姐思夫"
+    },
+    {
+      "title": "王大娘探病",
+      "songs": [
+        "hebei1:421",
+        "henan:419",
+        "tianjin:265"
+      ],
+      "group_id": "crossvol:王大娘探病"
+    },
+    {
+      "title": "珍珠倒卷帘",
+      "songs": [
+        "hebei1:323",
+        "shaanxi1:366",
+        "shaanxi1:462"
+      ],
+      "group_id": "crossvol:珍珠倒卷帘"
+    },
+    {
+      "title": "画扇面（一）",
+      "songs": [
+        "beijing:216",
+        "hebei1:362",
+        "jilin:48",
+        "shaanxi1:353",
+        "tianjin:108"
+      ],
+      "group_id": "crossvol:画扇面（一）"
+    },
+    {
+      "title": "画扇面（三）",
+      "songs": [
+        "hebei1:364",
+        "shaanxi1:355",
+        "tianjin:110"
+      ],
+      "group_id": "crossvol:画扇面（三）"
+    },
+    {
+      "title": "画扇面（二）",
+      "songs": [
+        "beijing:217",
+        "hebei1:363",
+        "jilin:49",
+        "shaanxi1:354",
+        "tianjin:109"
+      ],
+      "group_id": "crossvol:画扇面（二）"
+    },
+    {
+      "title": "画扇面（五）",
+      "songs": [
+        "hebei1:366",
+        "tianjin:112"
+      ],
+      "group_id": "crossvol:画扇面（五）"
+    },
+    {
+      "title": "画扇面（六）",
+      "songs": [
+        "hebei1:367",
+        "tianjin:113"
+      ],
+      "group_id": "crossvol:画扇面（六）"
+    },
+    {
+      "title": "画扇面（四）",
+      "songs": [
+        "hebei1:365",
+        "jilin:51",
+        "shaanxi1:356",
+        "tianjin:111"
+      ],
+      "group_id": "crossvol:画扇面（四）"
+    },
+    {
+      "title": "盼丈夫",
+      "songs": [
+        "hebei1:102",
+        "henan:447"
+      ],
+      "group_id": "crossvol:盼丈夫"
+    },
+    {
+      "title": "盼五更",
+      "songs": [
+        "henan:465",
+        "shaanxi1:342"
+      ],
+      "group_id": "crossvol:盼五更"
+    },
+    {
+      "title": "盼五更（一）",
+      "songs": [
+        "hebei2:522",
+        "jilin:117"
+      ],
+      "group_id": "crossvol:盼五更（一）"
+    },
+    {
+      "title": "盼五更（三）",
+      "songs": [
+        "hebei2:524",
+        "jilin:119"
+      ],
+      "group_id": "crossvol:盼五更（三）"
+    },
+    {
+      "title": "盼五更（二）",
+      "songs": [
+        "hebei2:523",
+        "jilin:118"
+      ],
+      "group_id": "crossvol:盼五更（二）"
+    },
+    {
+      "title": "盼情人（一）",
+      "songs": [
+        "hebei1:370",
+        "jilin:134",
+        "tianjin:256"
+      ],
+      "group_id": "crossvol:盼情人（一）"
+    },
+    {
+      "title": "盼情人（二）",
+      "songs": [
+        "hebei1:371",
+        "jilin:135",
+        "tianjin:257"
+      ],
+      "group_id": "crossvol:盼情人（二）"
+    },
+    {
+      "title": "盼情郎",
+      "songs": [
+        "guangdong:914",
+        "hebei1:372",
+        "shaanxi1:340",
+        "tianjin:254"
+      ],
+      "group_id": "crossvol:盼情郎"
+    },
+    {
+      "title": "看花容易绣花难",
+      "songs": [
+        "beijing:153",
+        "guangdong:204",
+        "jiangsu1:136",
+        "jiangsu1:73"
+      ],
+      "group_id": "crossvol:看花容易绣花难"
+    },
+    {
+      "title": "瞎子算命",
+      "songs": [
+        "hebei2:829",
+        "shanghai:472"
+      ],
+      "group_id": "crossvol:瞎子算命"
+    },
+    {
+      "title": "瞧亲家",
+      "songs": [
+        "jiangsu2:932",
+        "tianjin:271"
+      ],
+      "group_id": "crossvol:瞧亲家"
+    },
+    {
+      "title": "瞧情郎",
+      "songs": [
+        "beijing:238",
+        "hebei1:413",
+        "henan:421",
+        "jilin:140"
+      ],
+      "group_id": "crossvol:瞧情郎"
+    },
+    {
+      "title": "砍柴歌",
+      "songs": [
+        "guangdong:986",
+        "hainan:119"
+      ],
+      "group_id": "crossvol:砍柴歌"
+    },
+    {
+      "title": "种洋烟（一）",
+      "songs": [
+        "hebei2:871",
+        "shaanxi1:449"
+      ],
+      "group_id": "crossvol:种洋烟（一）"
+    },
+    {
+      "title": "种洋烟（二）",
+      "songs": [
+        "hebei2:872",
+        "shaanxi1:450"
+      ],
+      "group_id": "crossvol:种洋烟（二）"
+    },
+    {
+      "title": "穷人泪",
+      "songs": [
+        "hebei2:899",
+        "henan:592"
+      ],
+      "group_id": "crossvol:穷人泪"
+    },
+    {
+      "title": "穷人难",
+      "songs": [
+        "hebei2:983",
+        "jilin:197"
+      ],
+      "group_id": "crossvol:穷人难"
+    },
+    {
+      "title": "紫竹调（一）",
+      "songs": [
+        "jiangsu2:807",
+        "shanghai:521"
+      ],
+      "group_id": "crossvol:紫竹调（一）"
+    },
+    {
+      "title": "紫竹调（二）",
+      "songs": [
+        "jiangsu2:808",
+        "shanghai:522"
+      ],
+      "group_id": "crossvol:紫竹调（二）"
+    },
+    {
+      "title": "纱窗外",
+      "songs": [
+        "jiangsu2:1226",
+        "jilin:280"
+      ],
+      "group_id": "crossvol:纱窗外"
+    },
+    {
+      "title": "纺织歌",
+      "songs": [
+        "hebei2:1036",
+        "henan:646"
+      ],
+      "group_id": "crossvol:纺织歌"
+    },
+    {
+      "title": "织手巾",
+      "songs": [
+        "beijing:193",
+        "henan:726"
+      ],
+      "group_id": "crossvol:织手巾"
+    },
+    {
+      "title": "绣兜兜",
+      "songs": [
+        "jiangsu2:906",
+        "tianjin:286"
+      ],
+      "group_id": "crossvol:绣兜兜"
+    },
+    {
+      "title": "绣兜兜（一）",
+      "songs": [
+        "beijing:85",
+        "hebei1:332",
+        "jiangsu1:179"
+      ],
+      "group_id": "crossvol:绣兜兜（一）"
+    },
+    {
+      "title": "绣兜兜（二）",
+      "songs": [
+        "beijing:86",
+        "hebei1:333",
+        "jiangsu1:180"
+      ],
+      "group_id": "crossvol:绣兜兜（二）"
+    },
+    {
+      "title": "绣八仙",
+      "songs": [
+        "beijing:187",
+        "hebei1:226",
+        "hebei1:348",
+        "henan:399"
+      ],
+      "group_id": "crossvol:绣八仙"
+    },
+    {
+      "title": "绣手巾",
+      "songs": [
+        "beijing:192",
+        "hebei1:350",
+        "henan:218"
+      ],
+      "group_id": "crossvol:绣手巾"
+    },
+    {
+      "title": "绣手绢",
+      "songs": [
+        "hebei1:351",
+        "jilin:55"
+      ],
+      "group_id": "crossvol:绣手绢"
+    },
+    {
+      "title": "绣枕头",
+      "songs": [
+        "beijing:190",
+        "tianjin:189"
+      ],
+      "group_id": "crossvol:绣枕头"
+    },
+    {
+      "title": "绣灯笼",
+      "songs": [
+        "hebei1:266",
+        "jilin:54",
+        "jilin:873"
+      ],
+      "group_id": "crossvol:绣灯笼"
+    },
+    {
+      "title": "绣纱灯",
+      "songs": [
+        "hebei1:343",
+        "henan:288",
+        "jilin:53"
+      ],
+      "group_id": "crossvol:绣纱灯"
+    },
+    {
+      "title": "绣花灯",
+      "songs": [
+        "beijing:191",
+        "beijing:82",
+        "hebei1:206",
+        "hebei1:224",
+        "hebei1:247",
+        "henan:362",
+        "henan:363",
+        "jiangsu2:901",
+        "tianjin:451",
+        "tianjin:82"
+      ],
+      "group_id": "crossvol:绣花灯"
+    },
+    {
+      "title": "绣花灯（一）",
+      "songs": [
+        "hebei1:344",
+        "tianjin:190"
+      ],
+      "group_id": "crossvol:绣花灯（一）"
+    },
+    {
+      "title": "绣花灯（三）",
+      "songs": [
+        "hebei1:346",
+        "tianjin:192"
+      ],
+      "group_id": "crossvol:绣花灯（三）"
+    },
+    {
+      "title": "绣花灯（二）",
+      "songs": [
+        "hebei1:345",
+        "tianjin:191"
+      ],
+      "group_id": "crossvol:绣花灯（二）"
+    },
+    {
+      "title": "绣花灯（四）",
+      "songs": [
+        "hebei1:347",
+        "tianjin:193"
+      ],
+      "group_id": "crossvol:绣花灯（四）"
+    },
+    {
+      "title": "绣花鞋",
+      "songs": [
+        "beijing:269",
+        "hebei1:337",
+        "tianjin:266"
+      ],
+      "group_id": "crossvol:绣花鞋"
+    },
+    {
+      "title": "绣荷包",
+      "songs": [
+        "beijing:188",
+        "hebei1:177",
+        "henan:217",
+        "henan:364",
+        "henan:365",
+        "henan:366",
+        "jiangsu2:1196_a",
+        "jiangsu2:1249",
+        "sichuan1:125",
+        "sichuan1:521"
+      ],
+      "group_id": "crossvol:绣荷包"
+    },
+    {
+      "title": "绣荷包（一）",
+      "songs": [
+        "beijing:78",
+        "hebei1:324",
+        "jiangsu2:894",
+        "jilin:83",
+        "shaanxi1:304",
+        "shanghai:469",
+        "tianjin:183"
+      ],
+      "group_id": "crossvol:绣荷包（一）"
+    },
+    {
+      "title": "绣荷包（三）",
+      "songs": [
+        "hebei1:326",
+        "jilin:85",
+        "shaanxi1:306",
+        "tianjin:185"
+      ],
+      "group_id": "crossvol:绣荷包（三）"
+    },
+    {
+      "title": "绣荷包（二）",
+      "songs": [
+        "beijing:79",
+        "hebei1:325",
+        "jiangsu2:895",
+        "jilin:84",
+        "shaanxi1:305",
+        "shanghai:470",
+        "tianjin:184"
+      ],
+      "group_id": "crossvol:绣荷包（二）"
+    },
+    {
+      "title": "绣荷包（四）",
+      "songs": [
+        "hebei1:327",
+        "shaanxi1:307"
+      ],
+      "group_id": "crossvol:绣荷包（四）"
+    },
+    {
+      "title": "绣门帘",
+      "songs": [
+        "beijing:189",
+        "beijing:83",
+        "hebei1:203",
+        "hebei1:339"
+      ],
+      "group_id": "crossvol:绣门帘"
+    },
+    {
+      "title": "美女思情（一）",
+      "songs": [
+        "hebei1:407",
+        "jilin:152"
+      ],
+      "group_id": "crossvol:美女思情（一）"
+    },
+    {
+      "title": "美女思情（二）",
+      "songs": [
+        "hebei1:408",
+        "jilin:153"
+      ],
+      "group_id": "crossvol:美女思情（二）"
+    },
+    {
+      "title": "自从来了共产党",
+      "songs": [
+        "jiangsu2:1076",
+        "sichuan1:29"
+      ],
+      "group_id": "crossvol:自从来了共产党"
+    },
+    {
+      "title": "艳阳春",
+      "songs": [
+        "hebei2:822",
+        "tianjin:382"
+      ],
+      "group_id": "crossvol:艳阳春"
+    },
+    {
+      "title": "芦沟桥事变",
+      "songs": [
+        "beijing:289",
+        "tianjin:334"
+      ],
+      "group_id": "crossvol:芦沟桥事变"
+    },
+    {
+      "title": "苦媳妇",
+      "songs": [
+        "jiangsu1:619",
+        "sichuan1:517"
+      ],
+      "group_id": "crossvol:苦媳妇"
+    },
+    {
+      "title": "苦长工",
+      "songs": [
+        "jiangsu1:605",
+        "shanghai:295"
+      ],
+      "group_id": "crossvol:苦长工"
+    },
+    {
+      "title": "茉莉花（一）",
+      "songs": [
+        "hebei1:167",
+        "hebei1:290",
+        "jiangsu2:805",
+        "jilin:42",
+        "tianjin:143"
+      ],
+      "group_id": "crossvol:茉莉花（一）"
+    },
+    {
+      "title": "茉莉花（三）",
+      "songs": [
+        "hebei1:292",
+        "jilin:44",
+        "tianjin:145"
+      ],
+      "group_id": "crossvol:茉莉花（三）"
+    },
+    {
+      "title": "茉莉花（二）",
+      "songs": [
+        "hebei1:168",
+        "hebei1:291",
+        "jiangsu2:806",
+        "jilin:43",
+        "tianjin:144"
+      ],
+      "group_id": "crossvol:茉莉花（二）"
+    },
+    {
+      "title": "茉莉花（四）",
+      "songs": [
+        "hebei1:293",
+        "jilin:45"
+      ],
+      "group_id": "crossvol:茉莉花（四）"
+    },
+    {
+      "title": "莲花落",
+      "songs": [
+        "shanghai:566",
+        "tianjin:431"
+      ],
+      "group_id": "crossvol:莲花落"
+    },
+    {
+      "title": "萤火虫",
+      "songs": [
+        "guangdong:1035",
+        "hainan:902"
+      ],
+      "group_id": "crossvol:萤火虫"
+    },
+    {
+      "title": "落莲花",
+      "songs": [
+        "beijing:169",
+        "hebei1:125",
+        "tianjin:432"
+      ],
+      "group_id": "crossvol:落莲花"
+    },
+    {
+      "title": "蜜蜂采花",
+      "songs": [
+        "hebei1:462",
+        "henan:845"
+      ],
+      "group_id": "crossvol:蜜蜂采花"
+    },
+    {
+      "title": "螃蟹歌",
+      "songs": [
+        "guangdong:757",
+        "henan:223",
+        "henan:224",
+        "henan:255"
+      ],
+      "group_id": "crossvol:螃蟹歌"
+    },
+    {
       "title": "补锅调",
       "songs": [
         "hainan:505",
@@ -68,43 +3424,616 @@
       "group_id": "crossvol:补锅调"
     },
     {
+      "title": "要嫁妆",
+      "songs": [
+        "beijing:256",
+        "beijing:88",
+        "henan:841",
+        "henan:928"
+      ],
+      "group_id": "crossvol:要嫁妆"
+    },
+    {
+      "title": "观灯",
+      "songs": [
+        "hebei1:246",
+        "hebei1:488",
+        "henan:799",
+        "henan:800",
+        "henan:801"
+      ],
+      "group_id": "crossvol:观灯"
+    },
+    {
+      "title": "观花",
+      "songs": [
+        "henan:268",
+        "henan:792",
+        "henan:793",
+        "jilin:648",
+        "shaanxi1:527"
+      ],
+      "group_id": "crossvol:观花"
+    },
+    {
+      "title": "调兵",
+      "songs": [
+        "henan:585",
+        "jiangsu2:1065"
+      ],
+      "group_id": "crossvol:调兵"
+    },
+    {
+      "title": "谢茶歌",
+      "songs": [
+        "beijing:137",
+        "sichuan1:64"
+      ],
+      "group_id": "crossvol:谢茶歌"
+    },
+    {
+      "title": "赤日炎炎似火烧",
+      "songs": [
+        "shanghai:219",
+        "sichuan1:25"
+      ],
+      "group_id": "crossvol:赤日炎炎似火烧"
+    },
+    {
+      "title": "走娘家",
+      "songs": [
+        "henan:494",
+        "henan:495",
+        "jiangsu2:935"
+      ],
+      "group_id": "crossvol:走娘家"
+    },
+    {
+      "title": "走西口（一）",
+      "songs": [
+        "beijing:240",
+        "hebei1:368",
+        "shaanxi1:214"
+      ],
+      "group_id": "crossvol:走西口（一）"
+    },
+    {
+      "title": "走西口（二）",
+      "songs": [
+        "beijing:241",
+        "hebei1:369",
+        "shaanxi1:215"
+      ],
+      "group_id": "crossvol:走西口（二）"
+    },
+    {
+      "title": "赶会",
+      "songs": [
+        "hebei2:651",
+        "henan:257",
+        "henan:336"
+      ],
+      "group_id": "crossvol:赶会"
+    },
+    {
+      "title": "赶毛驴",
+      "songs": [
+        "hebei2:603",
+        "henan:739"
+      ],
+      "group_id": "crossvol:赶毛驴"
+    },
+    {
+      "title": "起重号子（一）",
+      "songs": [
+        "guangdong:8",
+        "shanghai:56"
+      ],
+      "group_id": "crossvol:起重号子（一）"
+    },
+    {
+      "title": "起重号子（二）",
+      "songs": [
+        "guangdong:9",
+        "shanghai:57"
+      ],
+      "group_id": "crossvol:起重号子（二）"
+    },
+    {
+      "title": "起锚号子（一）",
+      "songs": [
+        "jiangsu1:436",
+        "shanghai:77"
+      ],
+      "group_id": "crossvol:起锚号子（一）"
+    },
+    {
+      "title": "起锚号子（二）",
+      "songs": [
+        "jiangsu1:437",
+        "shanghai:78"
+      ],
+      "group_id": "crossvol:起锚号子（二）"
+    },
+    {
+      "title": "跑旱船",
+      "songs": [
+        "beijing:136",
+        "shaanxi1:499"
+      ],
+      "group_id": "crossvol:跑旱船"
+    },
+    {
+      "title": "踏青",
+      "songs": [
+        "henan:388",
+        "henan:848",
+        "jiangsu2:907"
+      ],
+      "group_id": "crossvol:踏青"
+    },
+    {
+      "title": "身背花鼓手提锣",
+      "songs": [
+        "henan:391",
+        "jiangsu2:1141"
+      ],
+      "group_id": "crossvol:身背花鼓手提锣"
+    },
+    {
       "title": "车水歌",
       "songs": [
         "hainan:575",
+        "henan:205",
+        "henan:206",
+        "henan:242",
+        "henan:243",
         "sichuan1:126"
       ],
       "group_id": "crossvol:车水歌"
     },
     {
+      "title": "过新年",
+      "songs": [
+        "hebei1:481",
+        "henan:677"
+      ],
+      "group_id": "crossvol:过新年"
+    },
+    {
+      "title": "进绣兰房",
+      "songs": [
+        "hebei1:170",
+        "tianjin:454"
+      ],
+      "group_id": "crossvol:进绣兰房"
+    },
+    {
+      "title": "进绣房",
+      "songs": [
+        "hebei1:451",
+        "jiangsu2:889"
+      ],
+      "group_id": "crossvol:进绣房"
+    },
+    {
+      "title": "送四门",
+      "songs": [
+        "hebei2:1078",
+        "shaanxi1:452"
+      ],
+      "group_id": "crossvol:送四门"
+    },
+    {
+      "title": "送夫参军",
+      "songs": [
+        "guangdong:116",
+        "hainan:755"
+      ],
+      "group_id": "crossvol:送夫参军"
+    },
+    {
+      "title": "送情郎",
+      "songs": [
+        "beijing:239",
+        "guangdong:433",
+        "guangdong:515",
+        "hainan:48",
+        "henan:423",
+        "shanghai:540",
+        "tianjin:450"
+      ],
+      "group_id": "crossvol:送情郎"
+    },
+    {
+      "title": "送情郎（一）",
+      "songs": [
+        "hebei1:436",
+        "jilin:144",
+        "tianjin:245"
+      ],
+      "group_id": "crossvol:送情郎（一）"
+    },
+    {
+      "title": "送情郎（三）",
+      "songs": [
+        "jilin:146",
+        "tianjin:247"
+      ],
+      "group_id": "crossvol:送情郎（三）"
+    },
+    {
+      "title": "送情郎（二）",
+      "songs": [
+        "hebei1:437",
+        "jilin:145",
+        "tianjin:246"
+      ],
+      "group_id": "crossvol:送情郎（二）"
+    },
+    {
       "title": "送郎",
       "songs": [
         "hainan:30",
+        "hebei1:434",
         "sichuan1:17",
         "sichuan1:173",
         "sichuan1:530"
       ],
       "group_id": "crossvol:送郎"
+    },
+    {
+      "title": "送郎歌",
+      "songs": [
+        "henan:510",
+        "sichuan1:113",
+        "sichuan1:558"
+      ],
+      "group_id": "crossvol:送郎歌"
+    },
+    {
+      "title": "送郎（一）",
+      "songs": [
+        "jiangsu2:860",
+        "shaanxi1:335"
+      ],
+      "group_id": "crossvol:送郎（一）"
+    },
+    {
+      "title": "送郎（二）",
+      "songs": [
+        "jiangsu2:861",
+        "shaanxi1:336"
+      ],
+      "group_id": "crossvol:送郎（二）"
+    },
+    {
+      "title": "逃荒",
+      "songs": [
+        "hebei2:917",
+        "jilin:201"
+      ],
+      "group_id": "crossvol:逃荒"
+    },
+    {
+      "title": "逛灯",
+      "songs": [
+        "beijing:201",
+        "hebei1:492"
+      ],
+      "group_id": "crossvol:逛灯"
+    },
+    {
+      "title": "采花",
+      "songs": [
+        "henan:209",
+        "henan:210",
+        "sichuan1:319",
+        "sichuan1:536"
+      ],
+      "group_id": "crossvol:采花"
+    },
+    {
+      "title": "采茶歌",
+      "songs": [
+        "guangdong:184",
+        "guangdong:674",
+        "guangdong:676",
+        "guangdong:677",
+        "hebei2:562",
+        "henan:305",
+        "henan:680",
+        "henan:741"
+      ],
+      "group_id": "crossvol:采茶歌"
+    },
+    {
+      "title": "采茶调",
+      "songs": [
+        "henan:306",
+        "shanghai:534"
+      ],
+      "group_id": "crossvol:采茶调"
+    },
+    {
+      "title": "采茶（一）",
+      "songs": [
+        "hebei2:556",
+        "jilin:239",
+        "shaanxi1:276",
+        "tianjin:129"
+      ],
+      "group_id": "crossvol:采茶（一）"
+    },
+    {
+      "title": "采茶（三）",
+      "songs": [
+        "hebei2:558",
+        "jilin:241",
+        "tianjin:131"
+      ],
+      "group_id": "crossvol:采茶（三）"
+    },
+    {
+      "title": "采茶（二）",
+      "songs": [
+        "hebei2:557",
+        "jilin:240",
+        "shaanxi1:277",
+        "tianjin:130"
+      ],
+      "group_id": "crossvol:采茶（二）"
+    },
+    {
+      "title": "采茶（五）",
+      "songs": [
+        "hebei2:560",
+        "jilin:243"
+      ],
+      "group_id": "crossvol:采茶（五）"
+    },
+    {
+      "title": "采茶（四）",
+      "songs": [
+        "hebei2:559",
+        "jilin:242"
+      ],
+      "group_id": "crossvol:采茶（四）"
+    },
+    {
+      "title": "金鸡五更",
+      "songs": [
+        "hebei2:538",
+        "tianjin:211"
+      ],
+      "group_id": "crossvol:金鸡五更"
+    },
+    {
+      "title": "长工歌",
+      "songs": [
+        "guangdong:150",
+        "guangdong:400",
+        "guangdong:567",
+        "guangdong:629",
+        "guangdong:664",
+        "guangdong:668",
+        "guangdong:673",
+        "guangdong:881",
+        "shanghai:204"
+      ],
+      "group_id": "crossvol:长工歌"
+    },
+    {
+      "title": "长工苦",
+      "songs": [
+        "jiangsu1:321",
+        "jiangsu2:1041",
+        "jilin:200",
+        "shanghai:258",
+        "shanghai:278",
+        "shanghai:323",
+        "shanghai:326",
+        "shanghai:357"
+      ],
+      "group_id": "crossvol:长工苦"
+    },
+    {
+      "title": "闹五更",
+      "songs": [
+        "beijing:266",
+        "henan:473",
+        "henan:474",
+        "sichuan1:542",
+        "sichuan1:582",
+        "sichuan1:641",
+        "tianjin:204"
+      ],
+      "group_id": "crossvol:闹五更"
+    },
+    {
+      "title": "闹元宵",
+      "songs": [
+        "henan:360",
+        "henan:691",
+        "henan:692",
+        "jiangsu2:1200",
+        "tianjin:224"
+      ],
+      "group_id": "crossvol:闹元宵"
+    },
+    {
+      "title": "闹房歌",
+      "songs": [
+        "guangdong:61",
+        "jilin:881"
+      ],
+      "group_id": "crossvol:闹房歌"
+    },
+    {
+      "title": "降香",
+      "songs": [
+        "hebei2:1158",
+        "henan:703"
+      ],
+      "group_id": "crossvol:降香"
+    },
+    {
+      "title": "骂媒",
+      "songs": [
+        "shanghai:676",
+        "sichuan1:562"
+      ],
+      "group_id": "crossvol:骂媒"
+    },
+    {
+      "title": "骂媒婆",
+      "songs": [
+        "guangdong:82",
+        "sichuan1:603"
+      ],
+      "group_id": "crossvol:骂媒婆"
+    },
+    {
+      "title": "高高山上有一家",
+      "songs": [
+        "henan:292",
+        "jiangsu2:1126"
+      ],
+      "group_id": "crossvol:高高山上有一家"
+    },
+    {
+      "title": "鲜花调（一）",
+      "songs": [
+        "jiangsu2:800",
+        "shanghai:486"
+      ],
+      "group_id": "crossvol:鲜花调（一）"
+    },
+    {
+      "title": "鲜花调（二）",
+      "songs": [
+        "jiangsu2:801",
+        "shanghai:487"
+      ],
+      "group_id": "crossvol:鲜花调（二）"
+    },
+    {
+      "title": "麻雀打食",
+      "songs": [
+        "hebei1:223",
+        "tianjin:171"
+      ],
+      "group_id": "crossvol:麻雀打食"
     }
   ],
   "volumes": {
+    "beijing": {
+      "songs": 341,
+      "samples": 1710,
+      "manifest": "beijing.jsonl",
+      "manifest_sha256": "c3d656e004b7926d24f54f8bb5b0d9e0903816ad8d50d2a6f47b57202b3f8139",
+      "splits": "splits/beijing.json",
+      "counts": {
+        "train": {
+          "groups": 263,
+          "samples": 1416
+        },
+        "val": {
+          "groups": 45,
+          "samples": 170
+        },
+        "test": {
+          "groups": 31,
+          "samples": 124
+        }
+      },
+      "stats": {
+        "xml_files": 516,
+        "kept_songs": 341,
+        "samples": 1710,
+        "skipped_zero_duration_notes": 1817,
+        "grid_steps": 91007,
+        "skipped_left_crossing": 985,
+        "truncated_right": 1148,
+        "dropped_short_tail": 313,
+        "reject": {
+          "拍号=3/4": 36,
+          "拍号=散板": 108,
+          "拍号=1/4": 5,
+          "拍号=null": 11,
+          "拍号=1/1": 5,
+          "拍号=5/4": 4,
+          "拍号=3/8": 1,
+          "不足一个窗口": 5
+        }
+      }
+    },
+    "guangdong": {
+      "songs": 733,
+      "samples": 2884,
+      "manifest": "guangdong.jsonl",
+      "manifest_sha256": "c95c91bac7b77d315253f6a72306249ebcb60af957ef236753f65bc1fa531981",
+      "splits": "splits/guangdong.json",
+      "counts": {
+        "train": {
+          "groups": 593,
+          "samples": 2381
+        },
+        "val": {
+          "groups": 63,
+          "samples": 244
+        },
+        "test": {
+          "groups": 62,
+          "samples": 259
+        }
+      },
+      "stats": {
+        "xml_files": 1073,
+        "kept_songs": 733,
+        "samples": 2884,
+        "skipped_zero_duration_notes": 464,
+        "grid_steps": 137914,
+        "skipped_left_crossing": 1103,
+        "truncated_right": 2196,
+        "dropped_short_tail": 655,
+        "reject": {
+          "拍号=5/8": 24,
+          "拍号=2/8": 4,
+          "拍号=3/4": 128,
+          "拍号=null": 34,
+          "拍号=1/4": 5,
+          "拍号=6/8": 7,
+          "拍号=3/8": 26,
+          "拍号=散板": 91,
+          "拍号=1/1": 5,
+          "拍号=1/8": 2,
+          "拍号=5/4": 2,
+          "不足一个窗口": 3,
+          "拍号=2/2": 1,
+          "拍号=4/8": 7,
+          "拍号=7/8": 1
+        }
+      }
+    },
     "hainan": {
       "songs": 765,
       "samples": 2923,
       "manifest": "hainan.jsonl",
-      "manifest_sha256": "563b2ba66665c2c4775cceb9e5b4016d7994c0ad7045756ff7a563056239ac4c",
+      "manifest_sha256": "0dd0670ce8ab31eba6823f3762fb5adae1eb8a0011d1e242535cf1485d74da72",
       "splits": "splits/hainan.json",
       "counts": {
         "train": {
-          "groups": 626,
-          "samples": 2409
+          "groups": 588,
+          "samples": 2254
         },
         "val": {
-          "groups": 78,
-          "samples": 285
+          "groups": 80,
+          "samples": 289
         },
         "test": {
-          "groups": 61,
-          "samples": 229
+          "groups": 96,
+          "samples": 380
         }
       },
       "stats": {
@@ -132,24 +4061,285 @@
         }
       }
     },
+    "hebei1": {
+      "songs": 478,
+      "samples": 2432,
+      "manifest": "hebei1.jsonl",
+      "manifest_sha256": "db57047698db8156f1c71aff2c27184ec816f91c6939ed1e86b291300b66f6ea",
+      "splits": "splits/hebei1.json",
+      "counts": {
+        "train": {
+          "groups": 372,
+          "samples": 1910
+        },
+        "val": {
+          "groups": 43,
+          "samples": 287
+        },
+        "test": {
+          "groups": 42,
+          "samples": 235
+        }
+      },
+      "stats": {
+        "xml_files": 513,
+        "kept_songs": 478,
+        "samples": 2432,
+        "skipped_zero_duration_notes": 406,
+        "grid_steps": 128995,
+        "skipped_left_crossing": 1393,
+        "truncated_right": 1901,
+        "dropped_short_tail": 419,
+        "reject": {
+          "拍号=散板": 18,
+          "拍号=null": 7,
+          "拍号=1/1": 2,
+          "拍号=1/4": 2,
+          "拍号=3/4": 6
+        }
+      }
+    },
+    "hebei2": {
+      "songs": 647,
+      "samples": 2712,
+      "manifest": "hebei2.jsonl",
+      "manifest_sha256": "c55223836ede0b020048221d7a4ea6900d3cbce38ffc18ce3229d7994f406ad7",
+      "splits": "splits/hebei2.json",
+      "counts": {
+        "train": {
+          "groups": 512,
+          "samples": 2043
+        },
+        "val": {
+          "groups": 67,
+          "samples": 377
+        },
+        "test": {
+          "groups": 66,
+          "samples": 292
+        }
+      },
+      "stats": {
+        "xml_files": 687,
+        "kept_songs": 647,
+        "samples": 2712,
+        "skipped_zero_duration_notes": 213,
+        "grid_steps": 131877,
+        "skipped_left_crossing": 1164,
+        "truncated_right": 2178,
+        "dropped_short_tail": 537,
+        "reject": {
+          "拍号=3/4": 20,
+          "拍号=3/8": 2,
+          "拍号=null": 3,
+          "拍号=散板": 7,
+          "拍号=5/8": 2,
+          "拍号=5/4": 3,
+          "拍号=6/8": 1,
+          "时值无法映射到 token": 1,
+          "拍号=1/1": 1
+        }
+      }
+    },
+    "henan": {
+      "songs": 889,
+      "samples": 4457,
+      "manifest": "henan.jsonl",
+      "manifest_sha256": "2c9531a9916b94f716a0b817f60372e9c739d694c1b4462e5529de83649f7789",
+      "splits": "splits/henan.json",
+      "counts": {
+        "train": {
+          "groups": 658,
+          "samples": 3697
+        },
+        "val": {
+          "groups": 82,
+          "samples": 416
+        },
+        "test": {
+          "groups": 67,
+          "samples": 344
+        }
+      },
+      "stats": {
+        "xml_files": 987,
+        "kept_songs": 889,
+        "samples": 4457,
+        "skipped_zero_duration_notes": 701,
+        "grid_steps": 222495,
+        "skipped_left_crossing": 2099,
+        "truncated_right": 2984,
+        "dropped_short_tail": 801,
+        "reject": {
+          "拍号=3/4": 30,
+          "拍号=散板": 39,
+          "拍号=null": 13,
+          "拍号=1/1": 2,
+          "拍号=5/8": 6,
+          "拍号=7/8": 2,
+          "拍号=6/8": 2,
+          "拍号=6/4": 1,
+          "拍号=5/4": 1,
+          "拍号=3/8": 1,
+          "拍号=1/4": 1
+        }
+      }
+    },
+    "jiangsu1": {
+      "songs": 606,
+      "samples": 2422,
+      "manifest": "jiangsu1.jsonl",
+      "manifest_sha256": "0897489dfc0eb408bbbc99dd09c97c5ec72e34a719d83f2e0db0a7dd9c18586e",
+      "splits": "splits/jiangsu1.json",
+      "counts": {
+        "train": {
+          "groups": 455,
+          "samples": 1804
+        },
+        "val": {
+          "groups": 68,
+          "samples": 259
+        },
+        "test": {
+          "groups": 80,
+          "samples": 359
+        }
+      },
+      "stats": {
+        "xml_files": 785,
+        "kept_songs": 606,
+        "samples": 2422,
+        "skipped_zero_duration_notes": 522,
+        "grid_steps": 111906,
+        "skipped_left_crossing": 806,
+        "truncated_right": 1756,
+        "dropped_short_tail": 544,
+        "reject": {
+          "拍号=3/4": 65,
+          "拍号=null": 30,
+          "拍号=散板": 55,
+          "拍号=3/8": 11,
+          "拍号=6/8": 3,
+          "拍号=1/4": 2,
+          "拍号=5/4": 9,
+          "拍号=9/8": 1,
+          "拍号=5/8": 1,
+          "拍号=1/1": 1,
+          "拍号=4/8": 1
+        }
+      }
+    },
+    "jiangsu2": {
+      "songs": 540,
+      "samples": 2085,
+      "manifest": "jiangsu2.jsonl",
+      "manifest_sha256": "bc04549a10f61467cc21322467b0611eee91fb0322015f34b69c7590aa30d871",
+      "splits": "splits/jiangsu2.json",
+      "counts": {
+        "train": {
+          "groups": 427,
+          "samples": 1654
+        },
+        "val": {
+          "groups": 47,
+          "samples": 196
+        },
+        "test": {
+          "groups": 64,
+          "samples": 235
+        }
+      },
+      "stats": {
+        "xml_files": 614,
+        "kept_songs": 540,
+        "samples": 2085,
+        "skipped_zero_duration_notes": 359,
+        "grid_steps": 103172,
+        "skipped_left_crossing": 916,
+        "truncated_right": 1545,
+        "dropped_short_tail": 474,
+        "reject": {
+          "拍号=3/4": 41,
+          "拍号=null": 14,
+          "拍号=5/8": 2,
+          "拍号=5/4": 4,
+          "拍号=4/2": 1,
+          "拍号=3/8": 3,
+          "拍号=4/8": 1,
+          "拍号=1/4": 2,
+          "拍号=6/8": 2,
+          "拍号=7/4": 1,
+          "拍号=散板": 2,
+          "拍号=1/1": 1
+        }
+      }
+    },
+    "jilin": {
+      "songs": 522,
+      "samples": 2210,
+      "manifest": "jilin.jsonl",
+      "manifest_sha256": "d855deefbc88eeaefabddc9979fa5687b64b5a29730ea2503c845ad03ba6f85f",
+      "splits": "splits/jilin.json",
+      "counts": {
+        "train": {
+          "groups": 413,
+          "samples": 1718
+        },
+        "val": {
+          "groups": 53,
+          "samples": 233
+        },
+        "test": {
+          "groups": 54,
+          "samples": 259
+        }
+      },
+      "stats": {
+        "xml_files": 865,
+        "kept_songs": 522,
+        "samples": 2210,
+        "skipped_zero_duration_notes": 646,
+        "grid_steps": 103714,
+        "skipped_left_crossing": 821,
+        "truncated_right": 1702,
+        "dropped_short_tail": 439,
+        "reject": {
+          "拍号=3/4": 52,
+          "拍号=2/2": 1,
+          "拍号=散板": 38,
+          "拍号=null": 14,
+          "拍号=12/8": 124,
+          "拍号=6/8": 66,
+          "拍号=9/8": 23,
+          "拍号=5/4": 3,
+          "拍号=18/8": 5,
+          "拍号=6/4": 2,
+          "拍号=5/8": 6,
+          "拍号=15/8": 1,
+          "拍号=1/1": 3,
+          "拍号=3/8": 4,
+          "不足一个窗口": 1
+        }
+      }
+    },
     "shaanxi1": {
       "songs": 538,
       "samples": 1544,
       "manifest": "shaanxi1.jsonl",
-      "manifest_sha256": "2eaa6cf9f3fd637956cffa119f65e3ea42773eeee880cb90a3cdc9829deea0a4",
+      "manifest_sha256": "668d65d02ba05d5f0328d7e47803f83dd9b96438bdc5872d49f64809fe2a2746",
       "splits": "splits/shaanxi1.json",
       "counts": {
         "train": {
-          "groups": 427,
-          "samples": 1198
+          "groups": 435,
+          "samples": 1229
         },
         "val": {
-          "groups": 59,
-          "samples": 168
+          "groups": 51,
+          "samples": 164
         },
         "test": {
-          "groups": 52,
-          "samples": 178
+          "groups": 48,
+          "samples": 151
         }
       },
       "stats": {
@@ -174,24 +4364,72 @@
         }
       }
     },
+    "shanghai": {
+      "songs": 413,
+      "samples": 2276,
+      "manifest": "shanghai.jsonl",
+      "manifest_sha256": "fbc522a9b5d355fd395b97adf6561affd926366d8d6d54ef5790bd5d54847b9e",
+      "splits": "splits/shanghai.json",
+      "counts": {
+        "train": {
+          "groups": 311,
+          "samples": 1806
+        },
+        "val": {
+          "groups": 54,
+          "samples": 264
+        },
+        "test": {
+          "groups": 46,
+          "samples": 206
+        }
+      },
+      "stats": {
+        "xml_files": 831,
+        "kept_songs": 413,
+        "samples": 2276,
+        "skipped_zero_duration_notes": 672,
+        "grid_steps": 110137,
+        "skipped_left_crossing": 995,
+        "truncated_right": 1600,
+        "dropped_short_tail": 354,
+        "reject": {
+          "拍号=3/4": 32,
+          "拍号=散板": 264,
+          "拍号=null": 48,
+          "拍号=1/1": 29,
+          "拍号=5/4": 5,
+          "拍号=4/8": 5,
+          "拍号=5/8": 9,
+          "拍号=6/8": 15,
+          "拍号=3/8": 5,
+          "拍号=4/1": 1,
+          "拍号=1/4": 1,
+          "拍号=1/2": 1,
+          "拍号=12/8": 1,
+          "拍号=6/4": 1,
+          "拍号=11/1": 1
+        }
+      }
+    },
     "sichuan1": {
       "songs": 504,
       "samples": 2703,
       "manifest": "sichuan1.jsonl",
-      "manifest_sha256": "81317cb7743fea58945a54ba884ad46b3c67c1a775a593012d97d57f8adae78d",
+      "manifest_sha256": "cebd22209b23386778a1cac63632ae5687eb69959db9cd13fbec4e3025a7ac82",
       "splits": "splits/sichuan1.json",
       "counts": {
         "train": {
-          "groups": 407,
-          "samples": 2127
+          "groups": 399,
+          "samples": 2260
         },
         "val": {
-          "groups": 57,
-          "samples": 264
+          "groups": 49,
+          "samples": 234
         },
         "test": {
-          "groups": 39,
-          "samples": 312
+          "groups": 48,
+          "samples": 209
         }
       },
       "stats": {
@@ -220,11 +4458,53 @@
           "拍号=8/4": 1
         }
       }
+    },
+    "tianjin": {
+      "songs": 536,
+      "samples": 3130,
+      "manifest": "tianjin.jsonl",
+      "manifest_sha256": "98bb8d9b316546d659bad59923bcf5d13719b5888c3fb20432768e07f5980324",
+      "splits": "splits/tianjin.json",
+      "counts": {
+        "train": {
+          "groups": 433,
+          "samples": 2617
+        },
+        "val": {
+          "groups": 48,
+          "samples": 215
+        },
+        "test": {
+          "groups": 46,
+          "samples": 298
+        }
+      },
+      "stats": {
+        "xml_files": 609,
+        "kept_songs": 536,
+        "samples": 3130,
+        "skipped_zero_duration_notes": 337,
+        "grid_steps": 154579,
+        "skipped_left_crossing": 1468,
+        "truncated_right": 2196,
+        "dropped_short_tail": 480,
+        "reject": {
+          "拍号=散板": 32,
+          "拍号=null": 7,
+          "拍号=1/4": 4,
+          "拍号=3/4": 15,
+          "拍号=6/8": 2,
+          "拍号=3/8": 1,
+          "拍号=5/4": 3,
+          "时值无法映射到 token": 1,
+          "不足一个窗口": 8
+        }
+      }
     }
   },
   "global_check": {
-    "total_samples": 7170,
-    "total_groups": 1803,
+    "total_samples": 33488,
+    "total_groups": 6845,
     "groups_spanning_multiple_splits": 0
   }
 }

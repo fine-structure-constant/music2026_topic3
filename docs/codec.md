@@ -200,12 +200,32 @@ B 训练时若按窗口独立采样，848 处重复起音会让相邻窗口共�
 
 | 卷 | MusicXML 曲目 | 保留曲目 | 产出片段 | 跳过 duration=0 |
 |---|---:|---:|---:|---:|
+| beijing | 516 | 341 | 1,710 | — |
+| guangdong | 1,073 | 733 | 2,884 | — |
+| hainan | 959 | 765 | 2,923 | 356 |
+| hebei1 | 513 | 478 | 2,432 | — |
+| hebei2 | 687 | 647 | 2,712 | — |
+| henan | 987 | 889 | 4,457 | — |
+| jiangsu1 | 785 | 606 | 2,422 | — |
+| jiangsu2 | 614 | 540 | 2,085 | — |
+| jilin | 865 | 522 | 2,210 | — |
+| shaanxi1 | 594 | 538 | 1,544 | 266 |
+| shanghai | 831 | 413 | 2,276 | — |
 | sichuan1 | 707 | 504 | 2,703 | 1,836 |
-| hainan | 959 | 765 | 2,923 | 532 |
-| shaanxi1 | 594 | 538 | 1,544 | 350 |
-| **合计** | **2,260** | **1,807** | **7,170** | **2,718** |
+| tianjin | 609 | 536 | 3,130 | — |
+| **合计** | **9,740** | **7,512** | **33,488** | **8,595** |
+
+> 各卷精确数字（含 `duration=0` 跳过数、剔除原因明细）以
+> `data/manifests/datasets.json` 的 `volumes.<卷>.stats` 为准，本表不逐一硬编码，
+> 避免文档与产物脱节。
+
+**未纳入的卷**：`shaanxi2` 有元数据（715 条）但缺 MusicXML 文件，未参与构建。
+补齐 `lyrics-included/shaanxi2/*.musicxml` 后重跑构建即可自动纳入。
 
 ### 6.2 各卷剔除原因
+
+完整分类计数见 `datasets.json` 的 `volumes.<卷>.stats.reject`。三卷（四川/海南/陕西1）
+的明细如下，其余卷同结构：
 
 | 原因 | sichuan1 | hainan | shaanxi1 |
 |---|---:|---:|---:|
@@ -225,22 +245,22 @@ B 训练时若按窗口独立采样，848 处重复起音会让相邻窗口共�
 | 拍号=1/1 | 1 | 4 | 1 |
 | 不足一个窗口 | 0 | 1 | 0 |
 
-### 6.3 窗口级损耗（各卷实测）
+### 6.3 窗口级损耗（十三卷合计）
 
-| 项 | sichuan1 | hainan | shaanxi1 | 合计 |
-|---|---:|---:|---:|---:|
-| 网格总格数 | 148,047 | 138,460 | 68,255 | **354,762** |
-| 左边界跨音跳过 | 1,697 | 1,079 | 401 | **3,177** |
-| 右边界截断 | 1,678 | 2,341 | 1,228 | **5,247** |
-| 末尾不足 32 格丢弃 | 477 | 675 | 435 | **1,587** |
-| 跳过 duration=0 音符 | 1,836 | 356 | 266 | **2,458** |
+| 项 | 合计 |
+|---|---:|
+| 网格总格数 | 1,650,558 |
+| 左边界跨音跳过 | 14,927 |
+| 右边界截断 | 24,453 |
+| 末尾不足 32 格丢弃 | 6,603 |
+| 跳过 duration=0 音符 | 8,595 |
 
 数字随产物写入 `data/manifests/datasets.json` 的 `volumes.<卷>.stats`。
 
 ## 7. 划分
 
-**划分由本流程自己切**，不再沿用上游。上游 `suggested_split_group` 恒等于 `id`
-（三卷全部如此），且没有提供任何现成划分列。
+**划分由本流程自己切**，不沿用上游。上游 `suggested_split_group` 恒等于 `id`
+（各卷均如此），且没有提供任何现成划分列。
 
 ### 7.1 切分规则
 
@@ -252,32 +272,35 @@ B 训练时若按窗口独立采样，848 处重复起音会让相邻窗口共�
 | 算法 | 组名打乱后贪心放入「当前完成度最低」的桶 |
 | 实现 | `src/data/build_all_volumes.py` 的 `assign_splits()` |
 
-实测结果（全三卷 7,170 片段 / 1,803 组）：
+实测结果（十三卷 33,488 片段 / 6,845 组）：
 
 | split | 组数 | 片段数 | 占比 |
 |---|---:|---:|---:|
-| train | 1,458 | 5,734 | 80.0% |
-| val | 193 | 717 | 10.0% |
-| test | 152 | 719 | 10.0% |
+| train | 5,451 | 26,789 | 80.0% |
+| val | 693 | 3,348 | 10.0% |
+| test | 701 | 3,351 | 10.0% |
 
 **跨 split 的 group：0**。
 
 ### 7.2 跨卷同名曲统一分组
 
-7 组跨卷同名曲在全局 `group_id` 空间中合并为一个组（前缀 `crossvol:`），
-保证它们落在同一 split，避免异体跨卷泄漏：
+跨卷同名曲在全局 `group_id` 空间中合并为一个组（前缀 `crossvol:`），
+保证它们落在同一 split，避免异体跨卷泄漏。
 
-| 曲名 | 涉及曲目 |
-|---|---|
-| 「送郎」 | sichuan1:17, sichuan1:173, sichuan1:530, hainan:30 |
-| 「单身汉」 | shaanxi1:246, sichuan1:499 |
-| 「唱十二月」 | sichuan1:440, hainan:9 |
-| 「回娘家」 | sichuan1:177, shaanxi1:504 |
-| 「月亮出来亮晶晶」 | sichuan1:277, hainan:955 |
-| 「补锅调」 | sichuan1:704, hainan:505 |
-| 「车水歌」 | sichuan1:126, hainan:575 |
+规模随卷数增长：
 
-实测 7 组全部落在同一 split（见 `checks_volumes.py` 输出）。
+| 卷数 | 跨卷同名组数 |
+|---|---:|
+| 3 卷 | 7 组 |
+| **13 卷** | **437 组** |
+
+（三卷时为送郎、单身汉、唱十二月、回娘家、月亮出来亮晶晶、补锅调、车水歌等 7 组；
+扩展后大量常见曲名如「送郎」「绣荷包」「茉莉花」在多省重复出现。）
+
+**副作用（需下游注意）**：合并后的组可能包含十几首曲，一旦该组被分到某个 split，
+这十几首都进入同一 split，导致**各卷内部的 split 比例不再严格 8:1:1**。
+全局比例仍是 80/10/10，但单卷看会有偏差（例如某卷 val 偏少）。
+若 B 需要卷内严格均衡，需改切分策略，属另行确认事项。
 
 **范围说明**：本流程只合并**跨卷**同名曲。同一卷内的同名曲（四川 39 组）未合并，
 因为实测显示它们旋律不同（移调归一后完全相同者为 0 组）。若 B/C 要求卷内也保守合并，
@@ -301,20 +324,33 @@ B 训练时若按窗口独立采样，848 处重复起音会让相邻窗口共�
 ```
 data/manifests/
 ├── datasets.json          # 唯一总索引：各卷版本、校验值、统计、划分策略
-├── sichuan1.jsonl         # 707 曲 → 2,703 片段
-├── hainan.jsonl           # 959 曲 → 2,923 片段
-├── shaanxi1.jsonl         # 594 曲 → 1,544 片段
+├── beijing.jsonl          # 13 卷，每卷一个清单
+├── guangdong.jsonl
+├── hainan.jsonl
+├── hebei1.jsonl
+├── hebei2.jsonl
+├── henan.jsonl
+├── jiangsu1.jsonl
+├── jiangsu2.jsonl
+├── jilin.jsonl
+├── shaanxi1.jsonl
+├── shanghai.jsonl
+├── sichuan1.jsonl
+├── tianjin.jsonl
 └── splits/
-    ├── sichuan1.json      # 该卷 group_id → split 明细
-    ├── hainan.json
-    └── shaanxi1.json
+    ├── beijing.json       # 该卷 group_id → split 明细
+    ├── ...                # 各卷同结构
+    └── tianjin.json
 ```
+
+合计 **7,512 曲 → 33,488 片段**，约 12.5 MB。
 
 **按卷分文件的原因**：训练时常常只需某一卷（例如先只用四川跑通管线），
 分文件可不经过滤直接读取；不同卷剔除率不同，分开才能各自汇报进入曲目数与剔除原因。
 
 **`datasets.json` 是总入口**：B 只需读它就能知道有哪些卷、各多少条、校验值多少，
-不必遍历目录。
+不必遍历目录。要做「全量训练集」时，把需要的卷的 `.jsonl` 依次读入即可
+（各卷 `group_id` 已在全局空间中唯一，直接拼接不会冲突）。
 
 ### 8.2 每行字段
 
@@ -362,16 +398,16 @@ data/manifests/
 - `src/data/checks_volumes.py` —— 多卷验收（逐卷接口字面、往返、MusicXML 全量对照、
   真实小节线对齐率、全局划分无泄漏、跨卷同名组）
 
-最新结果（三卷 7,170 片段）：
+最新结果（十三卷 33,488 片段）：
 
 | 检查 | 结果 |
 |---|---|
-| 逐卷接口字面要求 | 三卷全部通过（字段、词表、窗口、语义约束） |
-| 逐卷编码解码往返 | 7,170 / 7,170 通过 |
-| 逐卷与 MusicXML 逐格对照 | sichuan1 504/504 曲、hainan 765/765 曲、shaanxi1 538/538 曲，**全部一致** |
-| 全局划分无泄漏 | 1,803 组，跨 split 的 group **0** |
-| 跨卷同名组 | 7 组，**全部落在同一 split** |
-| train/val/test 占比 | 80.0% / 10.0% / 10.0% |
+| 逐卷接口字面要求 | 13 卷全部通过（字段、词表、窗口、语义约束） |
+| 逐卷编码解码往返 | **33,488 / 33,488** 通过 |
+| 逐卷与 MusicXML 逐格对照 | 13 卷全部曲目一致（7,512 / 7,512 曲） |
+| 全局划分无泄漏 | 6,845 组，跨 split 的 group **0** |
+| 跨卷同名组 | 437 组，**全部落在同一 split** |
+| train/val/test 占比 | 80.0% / 10.0% / 10.0%（26,789 / 3,348 / 3,351） |
 
 复跑命令：
 
@@ -392,21 +428,44 @@ python src/data/checks_volumes.py `
 
 **主输入为原始 MusicXML**（不再依赖上游的纯文本导出）：
 
-| 卷 | MusicXML 目录 | 元数据 |
-|---|---|---|
-| sichuan1 | `lyrics-included/sichuan1/`（707 个文件） | `curated/sichuan1.jsonl` |
-| hainan | `lyrics-included/hainan/`（959 个文件） | `curated/hainan.jsonl` |
-| shaanxi1 | `lyrics-included/shaanxi1/`（594 个文件） | `curated/shaanxi1.jsonl` |
+| 卷 | MusicXML 文件数 | 元数据 |
+|---|---:|---|
+| beijing | 516 | `curated/beijing.jsonl` |
+| guangdong | 1,073 | `curated/guangdong.jsonl` |
+| hainan | 959 | `curated/hainan.jsonl` |
+| hebei1 | 513 | `curated/hebei1.jsonl` |
+| hebei2 | 687 | `curated/hebei2.jsonl` |
+| henan | 987 | `curated/henan.jsonl` |
+| jiangsu1 | 785 | `curated/jiangsu1.jsonl` |
+| jiangsu2 | 614 | `curated/jiangsu2.jsonl` |
+| jilin | 865 | `curated/jilin.jsonl` |
+| shaanxi1 | 594 | `curated/shaanxi1.jsonl` |
+| shanghai | 831 | `curated/shanghai.jsonl` |
+| sichuan1 | 707 | `curated/sichuan1.jsonl` |
+| tianjin | 609 | `curated/tianjin.jsonl` |
+| **合计** | **9,740** | |
+
+> `shaanxi2` 有元数据（715 条）但缺 MusicXML，未纳入。
 
 产物校验值（`sha256`，由 `datasets.json` 记录，每次重建自动更新）：
 
 | 文件 | sha256 |
 |---|---|
-| `data/manifests/sichuan1.jsonl` | `81317cb7743fea58945a54ba884ad46b3c67c1a775a593012d97d57f8adae78d` |
-| `data/manifests/hainan.jsonl` | `563b2ba66665c2c4775cceb9e5b4016d7994c0ad7045756ff7a563056239ac4c` |
-| `data/manifests/shaanxi1.jsonl` | `2eaa6cf9f3fd637956cffa119f65e3ea42773eeee880cb90a3cdc9829deea0a4` |
+| `data/manifests/beijing.jsonl` | `c3d656e004b7926d24f54f8bb5b0d9e0903816ad8d50d2a6f47b57202b3f8139` |
+| `data/manifests/guangdong.jsonl` | `c95c91bac7b77d315253f6a72306249ebcb60af957ef236753f65bc1fa531981` |
+| `data/manifests/hainan.jsonl` | `0dd0670ce8ab31eba6823f3762fb5adae1eb8a0011d1e242535cf1485d74da72` |
+| `data/manifests/hebei1.jsonl` | `db57047698db8156f1c71aff2c27184ec816f91c6939ed1e86b291300b66f6ea` |
+| `data/manifests/hebei2.jsonl` | `c55223836ede0b020048221d7a4ea6900d3cbce38ffc18ce3229d7994f406ad7` |
+| `data/manifests/henan.jsonl` | `2c9531a9916b94f716a0b817f60372e9c739d694c1b4462e5529de83649f7789` |
+| `data/manifests/jiangsu1.jsonl` | `0897489dfc0eb408bbbc99dd09c97c5ec72e34a719d83f2e0db0a7dd9c18586e` |
+| `data/manifests/jiangsu2.jsonl` | `bc04549a10f61467cc21322467b0611eee91fb0322015f34b69c7590aa30d871` |
+| `data/manifests/jilin.jsonl` | `d855deefbc88eeaefabddc9979fa5687b64b5a29730ea2503c845ad03ba6f85f` |
+| `data/manifests/shaanxi1.jsonl` | `668d65d02ba05d5f0328d7e47803f83dd9b96438bdc5872d49f64809fe2a2746` |
+| `data/manifests/shanghai.jsonl` | `fbc522a9b5d355fd395b97adf6561affd926366d8d6d54ef5790bd5d54847b9e` |
+| `data/manifests/sichuan1.jsonl` | `cebd22209b23386778a1cac63632ae5687eb69959db9cd13fbec4e3025a7ac82` |
+| `data/manifests/tianjin.jsonl` | `98bb8d9b316546d659bad59923bcf5d13719b5888c3fb20432768e07f5980324` |
 
-总大小约 2.7 MB，符合 `manifests/` 作为「可提交的轻量清单」的定位
+总大小约 12.5 MB，符合 `manifests/` 作为「可提交的轻量清单」的定位
 （`CONTRIBUTING.md` 要求原始数据与批量产物留在仓库外，清单不属于批量产物）。
 
 `dataset_version = v261103`，与上游元数据的 `dataset_version` 一致。
@@ -429,18 +488,19 @@ python src/data/checks_volumes.py `
 
 ## 11. 已知限制
 
-1. **只有四川一卷**（707 首，筛后 504 首），不代表中国民歌整体；海南卷 959 首尚未接入。
+1. **覆盖 13 卷、9,740 首 MusicXML，筛后 7,512 首 / 33,488 片段**，仍非全部中国民歌；
+   `shaanxi2`（715 首）缺 MusicXML 未纳入，后续可补齐。
 2. **不做 tonic 移调**，见第 5 节的代价说明。
 3. **体裁标注是机器候选值**（四川 707 条中仅 7 条人工确认），清单未纳入 `category` 字段，
    避免下游误当作人工标注使用。
 4. 上游声明 4/4 而内容常为 2/4 的现象存在于原始 MusicXML；
    本流程不做拍号推断，一律以上游 `meter` 字段为准。
-5. **tie 信息不可逆丢失**（第 4.1 节）：67 处 tie 与 13,750 处同音连奏无法区分。
-6. **窗口边界重复起音**（第 4.2 节）：848 处同一发音在相邻窗口各计一次起音。
+5. **tie 信息不可逆丢失**（第 4.1 节）：真正的 tie 与同音连奏在事件序列中无法区分。
+6. **窗口边界重复起音**（第 4.2 节）：同一发音可能在相邻窗口各计一次起音。
 7. **上游 `meter` 非人工核定**（`human_verified: false`，来源为 OCR 模型候选值），
    报告正文不得称「人工核定拍号」。
-8. **「按小节对齐」只在名义意义上成立**（第 4.4 节）：真实小节线对齐率 45.1%。
+8. **「按小节对齐」只在名义意义上成立**（第 4.4 节）：真实小节线对齐率各卷 45%–78% 不等。
 9. **随附 `.mid` 与主数据不一致**（第 8.1 节）：不作基准、不使用。
-10. **未做异体合并**（第 7.1 节）：上游未识别任何异体，全库也无移调等价重复曲目；
-    但 39 组同名曲（12 组跨 split）按 `group_id` 并未合并。若 B/C 要求按同名保守合并，
-    需另行确认，代价是可用曲目减少。
+10. **卷内同名曲未合并 `group_id`**（第 7.2 节）：仅跨卷同名 437 组做了合并。
+11. **各卷内部 split 比例不严格 8:1:1**（第 7.2 节）：跨卷同名组合并后的副作用，
+    全局比例仍为 80/10/10。
