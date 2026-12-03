@@ -1,0 +1,18 @@
+# 统一换行符，避免 Windows 提交的 CRLF 污染组员在 Mac/Linux 的检出。
+# 所有文本文件在仓库内统一为 LF；检出时不做自动转换。
+* text=auto eol=lf
+
+# Python 源码明确要求 LF
+*.py text eol=lf
+
+# 文档与清单明确要求 LF
+*.md text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.txt text eol=lf
+
+# 二进制文件不做换行转换
+*.png binary
+*.mid binary
+*.mxl binary
+*.zip binary
