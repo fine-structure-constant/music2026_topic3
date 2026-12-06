@@ -1,0 +1,170 @@
+{
+  "run_id": "m3-sft-shaanxi1",
+  "stage": "train",
+  "timestamp_utc": "2026-12-06T05:40:38.737671+00:00",
+  "timestamp_beijing": "2026-12-06T13:40:38.737671+08:00",
+  "git": {
+    "commit": "0012828d878076d5fbdabe06aa21d439d7edbb8c",
+    "branch": "cc/YouZiliCC/3-diffusion-model",
+    "dirty": false
+  },
+  "data_kind": "real",
+  "dataset_version": "v261103",
+  "data_meta": {
+    "data_kind": "real",
+    "dataset_version": "v261103",
+    "volumes": [
+      "shaanxi1"
+    ],
+    "datasets_index": {
+      "path": "data/manifests/datasets.json",
+      "sha256": "5c5699e9522d7e99d69fb8167c6582c9646ae63338a317bc03c1bd94f311a51d"
+    },
+    "manifests": [
+      {
+        "path": "data/manifests/shaanxi1.jsonl",
+        "sha256": "668d65d02ba05d5f0328d7e47803f83dd9b96438bdc5872d49f64809fe2a2746",
+        "num_samples": 1544
+      }
+    ],
+    "total_samples": 1544,
+    "leaked_groups": 0,
+    "splits": {
+      "train": {
+        "samples": 1229,
+        "songs": 439,
+        "groups": 435
+      },
+      "val": {
+        "samples": 164,
+        "songs": 51,
+        "groups": 51
+      },
+      "test": {
+        "samples": 151,
+        "songs": 48,
+        "groups": 48
+      }
+    }
+  },
+  "config": {
+    "description": "M3 预训练-微调对照（单地域 SFT）：以 13 卷通用 Transformer 为底模，在陕西卷 shaanxi1 上低学习率微调",
+    "seed": 20261206,
+    "device": "auto",
+    "data": {
+      "path": "data/manifests",
+      "volumes": [
+        "shaanxi1"
+      ],
+      "train_split": "train",
+      "val_split": "val"
+    },
+    "diffusion": {
+      "num_steps": 32,
+      "schedule": "linear"
+    },
+    "model": {
+      "arch": "transformer",
+      "d_model": 256,
+      "num_layers": 6,
+      "n_heads": 4,
+      "mlp_ratio": 4.0,
+      "dropout": 0.15,
+      "use_region": false,
+      "use_meter": false
+    },
+    "training": {
+      "epochs": 30,
+      "batch_size": 64,
+      "eval_batch_size": 256,
+      "lr": 8e-05,
+      "min_lr": 1e-05,
+      "weight_decay": 0.02,
+      "grad_clip": 1.0,
+      "warmup_epochs": 2,
+      "eval_every": 1,
+      "ema_decay": 0.98,
+      "cond_drop_prob": 0.0,
+      "use_amp": true
+    }
+  },
+  "command": "python -m src.model.train --config configs/m3_sft_shaanxi1.json --run-id m3-sft-shaanxi1 --init-from runs/m2-transformer-13vol/best.pt",
+  "seeds": {
+    "global_seed": 20261206,
+    "train_noise_seed": 20261307,
+    "val_noise_seed": 20262205
+  },
+  "software_versions": {
+    "python": "3.12.3",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "cuda_device": "NVIDIA GB10",
+    "platform": "Linux-6.17.0-1029-nvidia-aarch64-with-glibc2.39"
+  },
+  "checkpoint": {
+    "best_path": "runs/m3-sft-shaanxi1/best.pt",
+    "best_sha256": "d27d12b5a92736852384c59a42dee47049bf21e21dae9af2edee58ccf5f45936",
+    "best_epoch": 3,
+    "last_path": "runs/m3-sft-shaanxi1/last.pt",
+    "last_sha256": "7d89561bbce5a5478fe909dcf2aece9b7ff26a63d49af360e4008032136dfbd2",
+    "init_from": {
+      "path": "/home/yzl/scratch/music2026_topic3/runs/m2-transformer-13vol/best.pt",
+      "sha256": "df208c9b7a8c72037d8c0980ff3120a9cd994382fb1d0189e74c23a7410448d1",
+      "parent_run_id": "m2-transformer-13vol",
+      "parent_epoch": 100,
+      "missing_keys": [],
+      "unexpected_keys": []
+    }
+  },
+  "status": "completed",
+  "outputs": {
+    "run_dir": "runs/m3-sft-shaanxi1",
+    "train_log": "runs/m3-sft-shaanxi1/train_log.jsonl",
+    "best_checkpoint": "runs/m3-sft-shaanxi1/best.pt",
+    "last_checkpoint": "runs/m3-sft-shaanxi1/last.pt",
+    "archived_results_dir": "results/m3-sft-shaanxi1"
+  },
+  "summary_metrics": {
+    "n_parameters": 7406466,
+    "train_samples": 1229,
+    "val_samples": 164,
+    "val_split": "val",
+    "epochs": 30,
+    "total_train_seconds": 13.12,
+    "best_epoch": 3,
+    "best_val_loss": 1.31086,
+    "best_val_mask_acc": 0.60115,
+    "best_val_by_mask_rate": {
+      "0.25": {
+        "loss": 0.92955,
+        "mask_acc": 0.69285
+      },
+      "0.50": {
+        "loss": 1.0873,
+        "mask_acc": 0.64343
+      },
+      "0.75": {
+        "loss": 1.29006,
+        "mask_acc": 0.60838
+      },
+      "1.00": {
+        "loss": 1.75139,
+        "mask_acc": 0.5343
+      }
+    },
+    "final_train_loss": 1.27836,
+    "final_train_mask_acc": 0.61475,
+    "init_from": {
+      "path": "/home/yzl/scratch/music2026_topic3/runs/m2-transformer-13vol/best.pt",
+      "sha256": "df208c9b7a8c72037d8c0980ff3120a9cd994382fb1d0189e74c23a7410448d1",
+      "parent_run_id": "m2-transformer-13vol",
+      "parent_epoch": 100,
+      "missing_keys": [],
+      "unexpected_keys": []
+    }
+  },
+  "notes": [
+    "模型权重位于本地忽略目录 runs/<run_id>/，轻量化凭据与训练日志归档在 results/<run_id>/。",
+    "验证损失在固定随机种子下计算，保证最佳 checkpoint 选取可复现。"
+  ]
+}
