@@ -4,7 +4,7 @@
 | --- | --- |
 | 日期 | 2026-12-06（北京时间） |
 | 类别 | model |
-| Issue / PR | #3 / PR（创建后补齐） |
+| Issue / PR | #3 / #4 |
 | 人类负责人 | @YouZiliCC |
 | 执行者 | Antigravity Agent，协助完成角色 B（扩散模型与采样）的架构设计、代码实现、单测验证、GPU 全量训练/采样及文档整理 |
 | 影响路径 | `src/model/`、`configs/`、`tests/test_diffusion_contract.py`、`results/`、`docs/model.md`、`changelog/2026-12-06-YouZiliCC-issue-3-diffusion-model.md` |
