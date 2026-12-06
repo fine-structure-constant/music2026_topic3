@@ -1,0 +1,8 @@
+{
+  "valid": true,
+  "total_records": 2740,
+  "unique_noised_inputs": 777,
+  "paired_outputs_checked": 1554,
+  "zero_mask_in_outputs": true,
+  "visible_positions_preserved": true
+}

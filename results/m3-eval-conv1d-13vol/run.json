@@ -1,0 +1,525 @@
+{
+  "run_id": "m3-eval-conv1d-13vol",
+  "stage": "sample",
+  "timestamp_utc": "2026-12-06T05:38:31.253188+00:00",
+  "timestamp_beijing": "2026-12-06T13:38:31.253188+08:00",
+  "git": {
+    "commit": "0012828d878076d5fbdabe06aa21d439d7edbb8c",
+    "branch": "cc/YouZiliCC/3-diffusion-model",
+    "dirty": false
+  },
+  "data_kind": "real",
+  "dataset_version": "v261103",
+  "data_meta": {
+    "data_kind": "real",
+    "dataset_version": "v261103",
+    "volumes": "all",
+    "datasets_index": {
+      "path": "data/manifests/datasets.json",
+      "sha256": "5c5699e9522d7e99d69fb8167c6582c9646ae63338a317bc03c1bd94f311a51d"
+    },
+    "manifests": [
+      {
+        "path": "data/manifests/beijing.jsonl",
+        "sha256": "c3d656e004b7926d24f54f8bb5b0d9e0903816ad8d50d2a6f47b57202b3f8139",
+        "num_samples": 1710
+      },
+      {
+        "path": "data/manifests/guangdong.jsonl",
+        "sha256": "c95c91bac7b77d315253f6a72306249ebcb60af957ef236753f65bc1fa531981",
+        "num_samples": 2884
+      },
+      {
+        "path": "data/manifests/hainan.jsonl",
+        "sha256": "0dd0670ce8ab31eba6823f3762fb5adae1eb8a0011d1e242535cf1485d74da72",
+        "num_samples": 2923
+      },
+      {
+        "path": "data/manifests/hebei1.jsonl",
+        "sha256": "db57047698db8156f1c71aff2c27184ec816f91c6939ed1e86b291300b66f6ea",
+        "num_samples": 2432
+      },
+      {
+        "path": "data/manifests/hebei2.jsonl",
+        "sha256": "c55223836ede0b020048221d7a4ea6900d3cbce38ffc18ce3229d7994f406ad7",
+        "num_samples": 2712
+      },
+      {
+        "path": "data/manifests/henan.jsonl",
+        "sha256": "2c9531a9916b94f716a0b817f60372e9c739d694c1b4462e5529de83649f7789",
+        "num_samples": 4457
+      },
+      {
+        "path": "data/manifests/jiangsu1.jsonl",
+        "sha256": "0897489dfc0eb408bbbc99dd09c97c5ec72e34a719d83f2e0db0a7dd9c18586e",
+        "num_samples": 2422
+      },
+      {
+        "path": "data/manifests/jiangsu2.jsonl",
+        "sha256": "bc04549a10f61467cc21322467b0611eee91fb0322015f34b69c7590aa30d871",
+        "num_samples": 2085
+      },
+      {
+        "path": "data/manifests/jilin.jsonl",
+        "sha256": "d855deefbc88eeaefabddc9979fa5687b64b5a29730ea2503c845ad03ba6f85f",
+        "num_samples": 2210
+      },
+      {
+        "path": "data/manifests/shaanxi1.jsonl",
+        "sha256": "668d65d02ba05d5f0328d7e47803f83dd9b96438bdc5872d49f64809fe2a2746",
+        "num_samples": 1544
+      },
+      {
+        "path": "data/manifests/shanghai.jsonl",
+        "sha256": "fbc522a9b5d355fd395b97adf6561affd926366d8d6d54ef5790bd5d54847b9e",
+        "num_samples": 2276
+      },
+      {
+        "path": "data/manifests/sichuan1.jsonl",
+        "sha256": "cebd22209b23386778a1cac63632ae5687eb69959db9cd13fbec4e3025a7ac82",
+        "num_samples": 2703
+      },
+      {
+        "path": "data/manifests/tianjin.jsonl",
+        "sha256": "98bb8d9b316546d659bad59923bcf5d13719b5888c3fb20432768e07f5980324",
+        "num_samples": 3130
+      }
+    ],
+    "total_samples": 33488,
+    "leaked_groups": 0,
+    "splits": {
+      "train": {
+        "samples": 26789,
+        "songs": 5979,
+        "groups": 5451
+      },
+      "val": {
+        "samples": 3348,
+        "songs": 764,
+        "groups": 693
+      },
+      "test": {
+        "samples": 3351,
+        "songs": 769,
+        "groups": 701
+      }
+    }
+  },
+  "config": {
+    "eval_config": {
+      "description": "M3 正式主线评估协议（供 B/C 共审冻结）：13 卷留出 test 集分层抽取 260 首独立曲目（每卷 20 曲，各取首个窗口），每曲在 0.25/0.50/0.75 三档掩码率各做 2 个独立噪声种子（共 1,560 组配对重建，扩散模型与位置频次基线共享 noise_id）+ 500 条独立纯噪声自由生成",
+      "seed": 20261206,
+      "device": "auto",
+      "data": {
+        "path": "data/manifests",
+        "volumes": "all",
+        "train_split": "train",
+        "eval_split": "test"
+      },
+      "selection": {
+        "mode": "stratified_per_volume_one_per_song",
+        "songs_per_volume": 20
+      },
+      "baseline": {
+        "smoothing": 0.0
+      },
+      "sampling": {
+        "target_mask_rates": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "noise_seeds_per_sample": 2,
+        "num_generated": 500,
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "cfg_scale": 1.0,
+        "use_source_condition": false
+      }
+    },
+    "model_config": {
+      "arch": "conv1d",
+      "d_model": 192,
+      "num_layers": 8,
+      "dilations": [
+        1,
+        2,
+        4,
+        8,
+        1,
+        2,
+        4,
+        8
+      ],
+      "dropout": 0.1,
+      "use_region": false,
+      "use_meter": false
+    },
+    "diffusion_config": {
+      "num_steps": 32,
+      "schedule": "linear"
+    },
+    "shared_noised_from": {
+      "path": "results/m3-eval-transformer-13vol/samples.jsonl",
+      "sha256": "d7d3506c3a9c2cd270469a9d91fd8df4cbc50ee8c444073e58ef3fba08f7a4bb"
+    }
+  },
+  "command": "python -m src.model.sample --eval-config configs/m3_eval_protocol.json --checkpoint runs/m2-conv1d-13vol/best.pt --run-id m3-eval-conv1d-13vol --shared-noised-from results/m3-eval-transformer-13vol/samples.jsonl",
+  "seeds": {
+    "base_seed": 20261206,
+    "noise_seeds_per_sample": 2,
+    "num_generated": 500
+  },
+  "software_versions": {
+    "python": "3.12.3",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "cuda_device": "NVIDIA GB10",
+    "platform": "Linux-6.17.0-1029-nvidia-aarch64-with-glibc2.39"
+  },
+  "checkpoint": {
+    "path": "runs/m2-conv1d-13vol/best.pt",
+    "sha256": "a9fb796fb0cf70e6b969b3de2986c4c73ba36b747654454e371e5b87b7e89046",
+    "train_run_id": "m2-conv1d-13vol",
+    "epoch": 70
+  },
+  "status": "completed",
+  "outputs": {
+    "run_dir": "runs/m3-eval-conv1d-13vol",
+    "samples_jsonl": "runs/m3-eval-conv1d-13vol/samples.jsonl",
+    "samples_sha256": "ab481e2e2e94d042f843a01aebe18df87092c54ce6cc376697cb260e6d34981c",
+    "metrics_summary": "runs/m3-eval-conv1d-13vol/metrics_summary.json",
+    "baseline_model": "runs/m3-eval-conv1d-13vol/baseline.json",
+    "archived_results_dir": "results/m3-eval-conv1d-13vol",
+    "archived_samples_jsonl": "results/m3-eval-conv1d-13vol/samples.jsonl"
+  },
+  "summary_metrics": {
+    "elapsed_seconds": 4.76,
+    "validation": {
+      "valid": true,
+      "total_records": 5440,
+      "unique_noised_inputs": 1560,
+      "paired_outputs_checked": 3120,
+      "zero_mask_in_outputs": true,
+      "visible_positions_preserved": true
+    },
+    "diagnostics": {
+      "counts_by_variant": {
+        "original": 260,
+        "noised": 1560,
+        "reconstructed": 1560,
+        "baseline": 1560,
+        "generated": 500
+      },
+      "original_contour": {
+        "n_segments": 260,
+        "pitch_range": {
+          "n_valid": 260,
+          "mean": 9.4885,
+          "median": 10.0
+        },
+        "mean_abs_interval": {
+          "n_valid": 259,
+          "mean": 2.5831,
+          "median": 2.4667
+        },
+        "asc_ratio": {
+          "n_valid": 259,
+          "mean": 0.3722,
+          "median": 0.375
+        },
+        "desc_ratio": {
+          "n_valid": 259,
+          "mean": 0.4395,
+          "median": 0.4444
+        },
+        "reversal_ratio": {
+          "n_valid": 258,
+          "mean": 0.5629,
+          "median": 0.5556
+        }
+      },
+      "reconstruction_by_mask_rate": {
+        "0.25": {
+          "n_noised": 520,
+          "actual_mask_rate_mean": 0.2505,
+          "reconstructed": {
+            "n_samples": 520,
+            "masked_token_acc": 0.5848,
+            "masked_positions_total": 4169,
+            "exact_seq_match_rate": 0.0538,
+            "valid_segment_rate": 0.9981,
+            "codec_decodable_rate": 1.0,
+            "orphan_hold_total": 0,
+            "orphan_hold_segment_rate": 0.0,
+            "contour_mae_by_song": {
+              "pitch_range": {
+                "n_songs": 260,
+                "mean_mae": 1.0904,
+                "median_mae": 1.0
+              },
+              "mean_abs_interval": {
+                "n_songs": 259,
+                "mean_mae": 0.38,
+                "median_mae": 0.3143
+              },
+              "asc_ratio": {
+                "n_songs": 259,
+                "mean_mae": 0.0573,
+                "median_mae": 0.05
+              },
+              "desc_ratio": {
+                "n_songs": 259,
+                "mean_mae": 0.0656,
+                "median_mae": 0.0528
+              },
+              "reversal_ratio": {
+                "n_songs": 258,
+                "mean_mae": 0.1078,
+                "median_mae": 0.0935
+              }
+            }
+          },
+          "baseline": {
+            "n_samples": 520,
+            "masked_token_acc": 0.3857,
+            "masked_positions_total": 4169,
+            "exact_seq_match_rate": 0.0058,
+            "valid_segment_rate": 1.0,
+            "codec_decodable_rate": 1.0,
+            "orphan_hold_total": 316,
+            "orphan_hold_segment_rate": 0.275,
+            "contour_mae_by_song": {
+              "pitch_range": {
+                "n_songs": 260,
+                "mean_mae": 5.2038,
+                "median_mae": 4.5
+              },
+              "mean_abs_interval": {
+                "n_songs": 259,
+                "mean_mae": 1.7129,
+                "median_mae": 1.4583
+              },
+              "asc_ratio": {
+                "n_songs": 259,
+                "mean_mae": 0.0793,
+                "median_mae": 0.0714
+              },
+              "desc_ratio": {
+                "n_songs": 259,
+                "mean_mae": 0.0762,
+                "median_mae": 0.0641
+              },
+              "reversal_ratio": {
+                "n_songs": 258,
+                "mean_mae": 0.1576,
+                "median_mae": 0.1389
+              }
+            }
+          }
+        },
+        "0.50": {
+          "n_noised": 520,
+          "actual_mask_rate_mean": 0.4904,
+          "reconstructed": {
+            "n_samples": 520,
+            "masked_token_acc": 0.5461,
+            "masked_positions_total": 8160,
+            "exact_seq_match_rate": 0.0019,
+            "valid_segment_rate": 1.0,
+            "codec_decodable_rate": 1.0,
+            "orphan_hold_total": 3,
+            "orphan_hold_segment_rate": 0.0058,
+            "contour_mae_by_song": {
+              "pitch_range": {
+                "n_songs": 260,
+                "mean_mae": 2.125,
+                "median_mae": 1.5
+              },
+              "mean_abs_interval": {
+                "n_songs": 259,
+                "mean_mae": 0.5798,
+                "median_mae": 0.4818
+              },
+              "asc_ratio": {
+                "n_songs": 259,
+                "mean_mae": 0.0992,
+                "median_mae": 0.0846
+              },
+              "desc_ratio": {
+                "n_songs": 259,
+                "mean_mae": 0.0943,
+                "median_mae": 0.0809
+              },
+              "reversal_ratio": {
+                "n_songs": 258,
+                "mean_mae": 0.1632,
+                "median_mae": 0.1437
+              }
+            }
+          },
+          "baseline": {
+            "n_samples": 520,
+            "masked_token_acc": 0.3865,
+            "masked_positions_total": 8160,
+            "exact_seq_match_rate": 0.0,
+            "valid_segment_rate": 1.0,
+            "codec_decodable_rate": 1.0,
+            "orphan_hold_total": 694,
+            "orphan_hold_segment_rate": 0.4981,
+            "contour_mae_by_song": {
+              "pitch_range": {
+                "n_songs": 260,
+                "mean_mae": 7.0077,
+                "median_mae": 7.0
+              },
+              "mean_abs_interval": {
+                "n_songs": 259,
+                "mean_mae": 2.7762,
+                "median_mae": 2.4682
+              },
+              "asc_ratio": {
+                "n_songs": 259,
+                "mean_mae": 0.1202,
+                "median_mae": 0.1028
+              },
+              "desc_ratio": {
+                "n_songs": 259,
+                "mean_mae": 0.0995,
+                "median_mae": 0.0833
+              },
+              "reversal_ratio": {
+                "n_songs": 258,
+                "mean_mae": 0.197,
+                "median_mae": 0.1748
+              }
+            }
+          }
+        },
+        "0.75": {
+          "n_noised": 520,
+          "actual_mask_rate_mean": 0.7494,
+          "reconstructed": {
+            "n_samples": 520,
+            "masked_token_acc": 0.4804,
+            "masked_positions_total": 12470,
+            "exact_seq_match_rate": 0.0,
+            "valid_segment_rate": 0.9981,
+            "codec_decodable_rate": 1.0,
+            "orphan_hold_total": 12,
+            "orphan_hold_segment_rate": 0.0212,
+            "contour_mae_by_song": {
+              "pitch_range": {
+                "n_songs": 260,
+                "mean_mae": 3.4346,
+                "median_mae": 3.0
+              },
+              "mean_abs_interval": {
+                "n_songs": 259,
+                "mean_mae": 0.7823,
+                "median_mae": 0.5641
+              },
+              "asc_ratio": {
+                "n_songs": 259,
+                "mean_mae": 0.1183,
+                "median_mae": 0.1026
+              },
+              "desc_ratio": {
+                "n_songs": 259,
+                "mean_mae": 0.1145,
+                "median_mae": 0.0997
+              },
+              "reversal_ratio": {
+                "n_songs": 258,
+                "mean_mae": 0.1899,
+                "median_mae": 0.164
+              }
+            }
+          },
+          "baseline": {
+            "n_samples": 520,
+            "masked_token_acc": 0.3786,
+            "masked_positions_total": 12470,
+            "exact_seq_match_rate": 0.0,
+            "valid_segment_rate": 1.0,
+            "codec_decodable_rate": 1.0,
+            "orphan_hold_total": 985,
+            "orphan_hold_segment_rate": 0.6712,
+            "contour_mae_by_song": {
+              "pitch_range": {
+                "n_songs": 260,
+                "mean_mae": 8.2635,
+                "median_mae": 8.0
+              },
+              "mean_abs_interval": {
+                "n_songs": 259,
+                "mean_mae": 3.5572,
+                "median_mae": 3.4829
+              },
+              "asc_ratio": {
+                "n_songs": 259,
+                "mean_mae": 0.13,
+                "median_mae": 0.1061
+              },
+              "desc_ratio": {
+                "n_songs": 259,
+                "mean_mae": 0.1155,
+                "median_mae": 0.1013
+              },
+              "reversal_ratio": {
+                "n_songs": 258,
+                "mean_mae": 0.213,
+                "median_mae": 0.1874
+              }
+            }
+          }
+        }
+      },
+      "generated": {
+        "n_generated": 500,
+        "valid_segment_rate": 0.996,
+        "codec_decodable_rate": 1.0,
+        "unseen_token_count": 0,
+        "orphan_hold_total": 8,
+        "orphan_hold_mean_per_seg": 0.016,
+        "orphan_hold_segment_rate": 0.012,
+        "within_batch_exact_dup_rate": 0.0,
+        "within_batch_transp_dup_rate": 0.0,
+        "vs_train_exact_dup_rate": 0.0,
+        "vs_train_transp_dup_rate": 0.006,
+        "contour": {
+          "n_segments": 500,
+          "pitch_range": {
+            "n_valid": 500,
+            "mean": 10.374,
+            "median": 10.0
+          },
+          "mean_abs_interval": {
+            "n_valid": 498,
+            "mean": 2.8031,
+            "median": 2.6667
+          },
+          "asc_ratio": {
+            "n_valid": 498,
+            "mean": 0.3744,
+            "median": 0.366
+          },
+          "desc_ratio": {
+            "n_valid": 498,
+            "mean": 0.4411,
+            "median": 0.4444
+          },
+          "reversal_ratio": {
+            "n_valid": 494,
+            "mean": 0.5904,
+            "median": 0.5833
+          }
+        }
+      }
+    }
+  },
+  "notes": [
+    "所有输出已通过 validate_samples_records 契约硬校验（零 MASK、可见位保持、配对键完整）。",
+    "保留模型原始输出；孤立 HOLD 次数已如实记录，未对落盘 tokens 做后处理修改。"
+  ]
+}

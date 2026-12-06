@@ -1,0 +1,139 @@
+{
+  "run_id": "m1-fixture-smoke-train",
+  "stage": "train",
+  "timestamp_utc": "2026-12-06T05:38:16.470025+00:00",
+  "timestamp_beijing": "2026-12-06T13:38:16.470025+08:00",
+  "git": {
+    "commit": "0012828d878076d5fbdabe06aa21d439d7edbb8c",
+    "branch": "cc/YouZiliCC/3-diffusion-model",
+    "dirty": false
+  },
+  "data_kind": "fixture",
+  "dataset_version": "fixture-v1",
+  "data_meta": {
+    "data_kind": "fixture",
+    "dataset_version": "fixture-v1",
+    "volumes": "all",
+    "datasets_index": null,
+    "manifests": [
+      {
+        "path": "data/fixtures/fixture-01.jsonl",
+        "sha256": "8234aaeafdb9f70b8621097bd619065af348902735f62d6843d3db0b9f1d941d",
+        "num_samples": 6
+      }
+    ],
+    "total_samples": 6,
+    "leaked_groups": 0,
+    "splits": {
+      "train": {
+        "samples": 6,
+        "songs": 1,
+        "groups": 1
+      }
+    }
+  },
+  "config": {
+    "description": "M1 接口联调：使用 data/fixtures/fixture-01.jsonl 验证小样本过拟合与训练日志输出",
+    "seed": 20261206,
+    "device": "auto",
+    "data": {
+      "path": "data/fixtures/fixture-01.jsonl",
+      "volumes": "all",
+      "train_split": "train",
+      "val_split": "train"
+    },
+    "diffusion": {
+      "num_steps": 32,
+      "schedule": "linear"
+    },
+    "model": {
+      "arch": "transformer",
+      "d_model": 128,
+      "num_layers": 3,
+      "n_heads": 4,
+      "mlp_ratio": 4.0,
+      "dropout": 0.0,
+      "use_region": false,
+      "use_meter": false
+    },
+    "training": {
+      "epochs": 500,
+      "batch_size": 6,
+      "eval_batch_size": 6,
+      "lr": 0.002,
+      "min_lr": 0.0001,
+      "weight_decay": 0.0,
+      "grad_clip": 1.0,
+      "warmup_epochs": 15,
+      "eval_every": 25,
+      "ema_decay": 0.0,
+      "cond_drop_prob": 0.0,
+      "use_amp": false
+    }
+  },
+  "command": "python -m src.model.train --config configs/fixture_smoke_train.json --run-id m1-fixture-smoke-train",
+  "seeds": {
+    "global_seed": 20261206,
+    "train_noise_seed": 20261307,
+    "val_noise_seed": 20262205
+  },
+  "software_versions": {
+    "python": "3.12.3",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "cuda_device": "NVIDIA GB10",
+    "platform": "Linux-6.17.0-1029-nvidia-aarch64-with-glibc2.39"
+  },
+  "checkpoint": {
+    "best_path": "runs/m1-fixture-smoke-train/best.pt",
+    "best_sha256": "3573deeb705d8b6c74e65cf489466586814a7c3b5b56030d6d15df1429c38003",
+    "best_epoch": 500,
+    "last_path": "runs/m1-fixture-smoke-train/last.pt",
+    "last_sha256": "49a90e9ec9a124ba443afc36ca907f8356308ec2313b03c7430f418f0f935be7",
+    "init_from": null
+  },
+  "status": "completed",
+  "outputs": {
+    "run_dir": "runs/m1-fixture-smoke-train",
+    "train_log": "runs/m1-fixture-smoke-train/train_log.jsonl",
+    "best_checkpoint": "runs/m1-fixture-smoke-train/best.pt",
+    "last_checkpoint": "runs/m1-fixture-smoke-train/last.pt",
+    "archived_results_dir": "results/m1-fixture-smoke-train"
+  },
+  "summary_metrics": {
+    "n_parameters": 994178,
+    "train_samples": 6,
+    "val_samples": 6,
+    "val_split": "train",
+    "epochs": 500,
+    "total_train_seconds": 3.17,
+    "best_epoch": 500,
+    "best_val_loss": 0.24364,
+    "best_val_mask_acc": 0.9,
+    "best_val_by_mask_rate": {
+      "0.25": {
+        "loss": 0.00086,
+        "mask_acc": 1.0
+      },
+      "0.50": {
+        "loss": 0.00262,
+        "mask_acc": 1.0
+      },
+      "0.75": {
+        "loss": 0.19706,
+        "mask_acc": 0.92157
+      },
+      "1.00": {
+        "loss": 0.89202,
+        "mask_acc": 0.59896
+      }
+    },
+    "final_train_loss": 0.25982,
+    "final_train_mask_acc": 0.88652,
+    "init_from": null
+  },
+  "notes": [
+    "模型权重位于本地忽略目录 runs/<run_id>/，轻量化凭据与训练日志归档在 results/<run_id>/。",
+    "验证损失在固定随机种子下计算，保证最佳 checkpoint 选取可复现。"
+  ]
+}

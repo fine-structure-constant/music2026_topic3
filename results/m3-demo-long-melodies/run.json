@@ -1,0 +1,58 @@
+{
+  "run_id": "m3-demo-long-melodies",
+  "stage": "extend_long_demo",
+  "timestamp_utc": "2026-12-06T05:38:45.165954+00:00",
+  "timestamp_beijing": "2026-12-06T13:38:45.165954+08:00",
+  "git": {
+    "commit": "0012828d878076d5fbdabe06aa21d439d7edbb8c",
+    "branch": "cc/YouZiliCC/3-diffusion-model",
+    "dirty": false
+  },
+  "data_kind": "real",
+  "dataset_version": "v261103",
+  "data_meta": {
+    "data_kind": "real",
+    "dataset_version": "v261103"
+  },
+  "config": {
+    "checkpoint": "runs/m3-cond-transformer-13vol/best.pt",
+    "run_id": "m3-demo-long-melodies",
+    "total_steps": 96,
+    "overlap": 16,
+    "regions": "unconditional,shaanxi,guangdong,sichuan,henan",
+    "meter": "2/4",
+    "cfg_scale": 1.5,
+    "temperature": 0.95,
+    "top_p": 0.95,
+    "seed": 20261206
+  },
+  "command": "python -m src.model.extend_long --checkpoint runs/m3-cond-transformer-13vol/best.pt --run-id m3-demo-long-melodies --total-steps 96 --overlap 16",
+  "seeds": {
+    "base_seed": 20261206
+  },
+  "software_versions": {
+    "python": "3.12.3",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "cuda_device": "NVIDIA GB10",
+    "platform": "Linux-6.17.0-1029-nvidia-aarch64-with-glibc2.39"
+  },
+  "checkpoint": {
+    "path": "runs/m3-cond-transformer-13vol/best.pt",
+    "sha256": "3968a4cae43ee61f16020545ee870d8a002b2932890bf80eb5a5ef7eb175f2dd",
+    "train_run_id": "m3-cond-transformer-13vol",
+    "epoch": 86
+  },
+  "status": "completed",
+  "outputs": {
+    "archived_file": "results/m3-demo-long-melodies/long_melodies.jsonl"
+  },
+  "summary_metrics": {
+    "num_demos": 5,
+    "all_valid": true,
+    "total_orphan_holds": 0
+  },
+  "notes": [
+    "此为 32 格模型的滑窗长曲续写附加演示，独立存放，不影响 32 格主实验接口。"
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "counts_by_variant": {
+    "original": 151,
+    "noised": 453,
+    "reconstructed": 453,
+    "baseline": 453,
+    "generated": 150
+  },
+  "original_contour": {
+    "n_segments": 151,
+    "pitch_range": {
+      "n_valid": 151,
+      "mean": 11.7815,
+      "median": 12.0
+    },
+    "mean_abs_interval": {
+      "n_valid": 151,
+      "mean": 2.9389,
+      "median": 2.8667
+    },
+    "asc_ratio": {
+      "n_valid": 151,
+      "mean": 0.3564,
+      "median": 0.3571
+    },
+    "desc_ratio": {
+      "n_valid": 151,
+      "mean": 0.4992,
+      "median": 0.5
+    },
+    "reversal_ratio": {
+      "n_valid": 151,
+      "mean": 0.5327,
+      "median": 0.5
+    }
+  },
+  "reconstruction_by_mask_rate": {
+    "0.25": {
+      "n_noised": 151,
+      "actual_mask_rate_mean": 0.2492,
+      "reconstructed": {
+        "n_samples": 151,
+        "masked_token_acc": 0.5341,
+        "masked_positions_total": 1204,
+        "exact_seq_match_rate": 0.0199,
+        "valid_segment_rate": 1.0,
+        "codec_decodable_rate": 1.0,
+        "orphan_hold_total": 5,
+        "orphan_hold_segment_rate": 0.0132,
+        "contour_mae_by_song": {
+          "pitch_range": {
+            "n_songs": 48,
+            "mean_mae": 1.5826,
+            "median_mae": 1.0
+          },
+          "mean_abs_interval": {
+            "n_songs": 48,
+            "mean_mae": 0.511,
+            "median_mae": 0.4042
+          },
+          "asc_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.0607,
+            "median_mae": 0.0542
+          },
+          "desc_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.0685,
+            "median_mae": 0.0572
+          },
+          "reversal_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.1167,
+            "median_mae": 0.0927
+          }
+        }
+      },
+      "baseline": {
+        "n_samples": 151,
+        "masked_token_acc": 0.407,
+        "masked_positions_total": 1204,
+        "exact_seq_match_rate": 0.0066,
+        "valid_segment_rate": 1.0,
+        "codec_decodable_rate": 1.0,
+        "orphan_hold_total": 14,
+        "orphan_hold_segment_rate": 0.0596,
+        "contour_mae_by_song": {
+          "pitch_range": {
+            "n_songs": 48,
+            "mean_mae": 4.2787,
+            "median_mae": 3.875
+          },
+          "mean_abs_interval": {
+            "n_songs": 48,
+            "mean_mae": 1.7337,
+            "median_mae": 1.505
+          },
+          "asc_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.0727,
+            "median_mae": 0.0631
+          },
+          "desc_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.0659,
+            "median_mae": 0.062
+          },
+          "reversal_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.14,
+            "median_mae": 0.1254
+          }
+        }
+      }
+    },
+    "0.50": {
+      "n_noised": 151,
+      "actual_mask_rate_mean": 0.4921,
+      "reconstructed": {
+        "n_samples": 151,
+        "masked_token_acc": 0.5172,
+        "masked_positions_total": 2378,
+        "exact_seq_match_rate": 0.0132,
+        "valid_segment_rate": 1.0,
+        "codec_decodable_rate": 1.0,
+        "orphan_hold_total": 18,
+        "orphan_hold_segment_rate": 0.0397,
+        "contour_mae_by_song": {
+          "pitch_range": {
+            "n_songs": 48,
+            "mean_mae": 2.5527,
+            "median_mae": 2.5
+          },
+          "mean_abs_interval": {
+            "n_songs": 48,
+            "mean_mae": 0.6509,
+            "median_mae": 0.5334
+          },
+          "asc_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.0895,
+            "median_mae": 0.0832
+          },
+          "desc_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.0825,
+            "median_mae": 0.0902
+          },
+          "reversal_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.1767,
+            "median_mae": 0.1622
+          }
+        }
+      },
+      "baseline": {
+        "n_samples": 151,
+        "masked_token_acc": 0.4209,
+        "masked_positions_total": 2378,
+        "exact_seq_match_rate": 0.0,
+        "valid_segment_rate": 1.0,
+        "codec_decodable_rate": 1.0,
+        "orphan_hold_total": 83,
+        "orphan_hold_segment_rate": 0.2053,
+        "contour_mae_by_song": {
+          "pitch_range": {
+            "n_songs": 48,
+            "mean_mae": 6.5459,
+            "median_mae": 6.0
+          },
+          "mean_abs_interval": {
+            "n_songs": 48,
+            "mean_mae": 2.5885,
+            "median_mae": 2.4651
+          },
+          "asc_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.1122,
+            "median_mae": 0.1069
+          },
+          "desc_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.099,
+            "median_mae": 0.0967
+          },
+          "reversal_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.1796,
+            "median_mae": 0.1652
+          }
+        }
+      }
+    },
+    "0.75": {
+      "n_noised": 151,
+      "actual_mask_rate_mean": 0.7421,
+      "reconstructed": {
+        "n_samples": 151,
+        "masked_token_acc": 0.4782,
+        "masked_positions_total": 3586,
+        "exact_seq_match_rate": 0.0,
+        "valid_segment_rate": 1.0,
+        "codec_decodable_rate": 1.0,
+        "orphan_hold_total": 2,
+        "orphan_hold_segment_rate": 0.0132,
+        "contour_mae_by_song": {
+          "pitch_range": {
+            "n_songs": 48,
+            "mean_mae": 3.7723,
+            "median_mae": 3.125
+          },
+          "mean_abs_interval": {
+            "n_songs": 48,
+            "mean_mae": 0.9057,
+            "median_mae": 0.7198
+          },
+          "asc_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.0975,
+            "median_mae": 0.0885
+          },
+          "desc_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.0961,
+            "median_mae": 0.0965
+          },
+          "reversal_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.1878,
+            "median_mae": 0.1572
+          }
+        }
+      },
+      "baseline": {
+        "n_samples": 151,
+        "masked_token_acc": 0.4194,
+        "masked_positions_total": 3586,
+        "exact_seq_match_rate": 0.0,
+        "valid_segment_rate": 1.0,
+        "codec_decodable_rate": 1.0,
+        "orphan_hold_total": 43,
+        "orphan_hold_segment_rate": 0.1788,
+        "contour_mae_by_song": {
+          "pitch_range": {
+            "n_songs": 48,
+            "mean_mae": 7.0713,
+            "median_mae": 7.275
+          },
+          "mean_abs_interval": {
+            "n_songs": 48,
+            "mean_mae": 3.689,
+            "median_mae": 3.5655
+          },
+          "asc_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.1152,
+            "median_mae": 0.1144
+          },
+          "desc_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.1146,
+            "median_mae": 0.1067
+          },
+          "reversal_ratio": {
+            "n_songs": 48,
+            "mean_mae": 0.2103,
+            "median_mae": 0.1884
+          }
+        }
+      }
+    }
+  },
+  "generated": {
+    "n_generated": 150,
+    "valid_segment_rate": 1.0,
+    "codec_decodable_rate": 1.0,
+    "unseen_token_count": 0,
+    "orphan_hold_total": 14,
+    "orphan_hold_mean_per_seg": 0.0933,
+    "orphan_hold_segment_rate": 0.0733,
+    "within_batch_exact_dup_rate": 0.0,
+    "within_batch_transp_dup_rate": 0.0,
+    "vs_train_exact_dup_rate": 0.0,
+    "vs_train_transp_dup_rate": 0.0,
+    "contour": {
+      "n_segments": 150,
+      "pitch_range": {
+        "n_valid": 150,
+        "mean": 13.1867,
+        "median": 12.0
+      },
+      "mean_abs_interval": {
+        "n_valid": 150,
+        "mean": 3.3917,
+        "median": 3.2404
+      },
+      "asc_ratio": {
+        "n_valid": 150,
+        "mean": 0.3542,
+        "median": 0.3571
+      },
+      "desc_ratio": {
+        "n_valid": 150,
+        "mean": 0.488,
+        "median": 0.5
+      },
+      "reversal_ratio": {
+        "n_valid": 150,
+        "mean": 0.5965,
+        "median": 0.6
+      }
+    }
+  }
+}

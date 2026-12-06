@@ -1,0 +1,220 @@
+{
+  "run_id": "m2-conv1d-13vol",
+  "stage": "train",
+  "timestamp_utc": "2026-12-06T05:25:08.822600+00:00",
+  "timestamp_beijing": "2026-12-06T13:25:08.822600+08:00",
+  "git": {
+    "commit": "0012828d878076d5fbdabe06aa21d439d7edbb8c",
+    "branch": "cc/YouZiliCC/3-diffusion-model",
+    "dirty": false
+  },
+  "data_kind": "real",
+  "dataset_version": "v261103",
+  "data_meta": {
+    "data_kind": "real",
+    "dataset_version": "v261103",
+    "volumes": "all",
+    "datasets_index": {
+      "path": "data/manifests/datasets.json",
+      "sha256": "5c5699e9522d7e99d69fb8167c6582c9646ae63338a317bc03c1bd94f311a51d"
+    },
+    "manifests": [
+      {
+        "path": "data/manifests/beijing.jsonl",
+        "sha256": "c3d656e004b7926d24f54f8bb5b0d9e0903816ad8d50d2a6f47b57202b3f8139",
+        "num_samples": 1710
+      },
+      {
+        "path": "data/manifests/guangdong.jsonl",
+        "sha256": "c95c91bac7b77d315253f6a72306249ebcb60af957ef236753f65bc1fa531981",
+        "num_samples": 2884
+      },
+      {
+        "path": "data/manifests/hainan.jsonl",
+        "sha256": "0dd0670ce8ab31eba6823f3762fb5adae1eb8a0011d1e242535cf1485d74da72",
+        "num_samples": 2923
+      },
+      {
+        "path": "data/manifests/hebei1.jsonl",
+        "sha256": "db57047698db8156f1c71aff2c27184ec816f91c6939ed1e86b291300b66f6ea",
+        "num_samples": 2432
+      },
+      {
+        "path": "data/manifests/hebei2.jsonl",
+        "sha256": "c55223836ede0b020048221d7a4ea6900d3cbce38ffc18ce3229d7994f406ad7",
+        "num_samples": 2712
+      },
+      {
+        "path": "data/manifests/henan.jsonl",
+        "sha256": "2c9531a9916b94f716a0b817f60372e9c739d694c1b4462e5529de83649f7789",
+        "num_samples": 4457
+      },
+      {
+        "path": "data/manifests/jiangsu1.jsonl",
+        "sha256": "0897489dfc0eb408bbbc99dd09c97c5ec72e34a719d83f2e0db0a7dd9c18586e",
+        "num_samples": 2422
+      },
+      {
+        "path": "data/manifests/jiangsu2.jsonl",
+        "sha256": "bc04549a10f61467cc21322467b0611eee91fb0322015f34b69c7590aa30d871",
+        "num_samples": 2085
+      },
+      {
+        "path": "data/manifests/jilin.jsonl",
+        "sha256": "d855deefbc88eeaefabddc9979fa5687b64b5a29730ea2503c845ad03ba6f85f",
+        "num_samples": 2210
+      },
+      {
+        "path": "data/manifests/shaanxi1.jsonl",
+        "sha256": "668d65d02ba05d5f0328d7e47803f83dd9b96438bdc5872d49f64809fe2a2746",
+        "num_samples": 1544
+      },
+      {
+        "path": "data/manifests/shanghai.jsonl",
+        "sha256": "fbc522a9b5d355fd395b97adf6561affd926366d8d6d54ef5790bd5d54847b9e",
+        "num_samples": 2276
+      },
+      {
+        "path": "data/manifests/sichuan1.jsonl",
+        "sha256": "cebd22209b23386778a1cac63632ae5687eb69959db9cd13fbec4e3025a7ac82",
+        "num_samples": 2703
+      },
+      {
+        "path": "data/manifests/tianjin.jsonl",
+        "sha256": "98bb8d9b316546d659bad59923bcf5d13719b5888c3fb20432768e07f5980324",
+        "num_samples": 3130
+      }
+    ],
+    "total_samples": 33488,
+    "leaked_groups": 0,
+    "splits": {
+      "train": {
+        "samples": 26789,
+        "songs": 5979,
+        "groups": 5451
+      },
+      "val": {
+        "samples": 3348,
+        "songs": 764,
+        "groups": 693
+      },
+      "test": {
+        "samples": 3351,
+        "songs": 769,
+        "groups": 701
+      }
+    }
+  },
+  "config": {
+    "description": "M2/M3 架构基线：13 卷全量数据上的残差膨胀 1D CNN 离散吸收式掩码扩散模型（对齐 research-plan.md 首版架构）",
+    "seed": 20261206,
+    "device": "auto",
+    "data": {
+      "path": "data/manifests",
+      "volumes": "all",
+      "train_split": "train",
+      "val_split": "val"
+    },
+    "diffusion": {
+      "num_steps": 32,
+      "schedule": "linear"
+    },
+    "model": {
+      "arch": "conv1d",
+      "d_model": 192,
+      "num_layers": 8,
+      "dilations": [
+        1,
+        2,
+        4,
+        8,
+        1,
+        2,
+        4,
+        8
+      ],
+      "dropout": 0.1,
+      "use_region": false,
+      "use_meter": false
+    },
+    "training": {
+      "epochs": 80,
+      "batch_size": 256,
+      "eval_batch_size": 512,
+      "lr": 0.001,
+      "min_lr": 5e-05,
+      "weight_decay": 0.01,
+      "grad_clip": 1.0,
+      "warmup_epochs": 4,
+      "eval_every": 2,
+      "ema_decay": 0.995,
+      "cond_drop_prob": 0.0,
+      "use_amp": true
+    }
+  },
+  "command": "python -m src.model.train --config configs/m2_conv1d_13vol.json --run-id m2-conv1d-13vol",
+  "seeds": {
+    "global_seed": 20261206,
+    "train_noise_seed": 20261307,
+    "val_noise_seed": 20262205
+  },
+  "software_versions": {
+    "python": "3.12.3",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "cuda_device": "NVIDIA GB10",
+    "platform": "Linux-6.17.0-1029-nvidia-aarch64-with-glibc2.39"
+  },
+  "checkpoint": {
+    "best_path": "runs/m2-conv1d-13vol/best.pt",
+    "best_sha256": "a9fb796fb0cf70e6b969b3de2986c4c73ba36b747654454e371e5b87b7e89046",
+    "best_epoch": 70,
+    "last_path": "runs/m2-conv1d-13vol/last.pt",
+    "last_sha256": "0efe0c637ecb57c4591cab8b8cc2be32bd5efd0ffa9616b8869b50357f065f84",
+    "init_from": null
+  },
+  "status": "completed",
+  "outputs": {
+    "run_dir": "runs/m2-conv1d-13vol",
+    "train_log": "runs/m2-conv1d-13vol/train_log.jsonl",
+    "best_checkpoint": "runs/m2-conv1d-13vol/best.pt",
+    "last_checkpoint": "runs/m2-conv1d-13vol/last.pt",
+    "archived_results_dir": "results/m2-conv1d-13vol"
+  },
+  "summary_metrics": {
+    "n_parameters": 2490178,
+    "train_samples": 26789,
+    "val_samples": 3348,
+    "val_split": "val",
+    "epochs": 80,
+    "total_train_seconds": 213.88,
+    "best_epoch": 70,
+    "best_val_loss": 1.25309,
+    "best_val_mask_acc": 0.60736,
+    "best_val_by_mask_rate": {
+      "0.25": {
+        "loss": 0.92133,
+        "mask_acc": 0.68635
+      },
+      "0.50": {
+        "loss": 1.07026,
+        "mask_acc": 0.64589
+      },
+      "0.75": {
+        "loss": 1.25714,
+        "mask_acc": 0.6019
+      },
+      "1.00": {
+        "loss": 1.69702,
+        "mask_acc": 0.53719
+      }
+    },
+    "final_train_loss": 1.22994,
+    "final_train_mask_acc": 0.61668,
+    "init_from": null
+  },
+  "notes": [
+    "模型权重位于本地忽略目录 runs/<run_id>/，轻量化凭据与训练日志归档在 results/<run_id>/。",
+    "验证损失在固定随机种子下计算，保证最佳 checkpoint 选取可复现。"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "description": "M2/M3 架构基线：13 卷全量数据上的残差膨胀 1D CNN 离散吸收式掩码扩散模型（对齐 research-plan.md 首版架构）",
+  "seed": 20261206,
+  "device": "auto",
+  "data": {
+    "path": "data/manifests",
+    "volumes": "all",
+    "train_split": "train",
+    "val_split": "val"
+  },
+  "diffusion": {
+    "num_steps": 32,
+    "schedule": "linear"
+  },
+  "model": {
+    "arch": "conv1d",
+    "d_model": 192,
+    "num_layers": 8,
+    "dilations": [
+      1,
+      2,
+      4,
+      8,
+      1,
+      2,
+      4,
+      8
+    ],
+    "dropout": 0.1,
+    "use_region": false,
+    "use_meter": false
+  },
+  "training": {
+    "epochs": 80,
+    "batch_size": 256,
+    "eval_batch_size": 512,
+    "lr": 0.001,
+    "min_lr": 5e-05,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "warmup_epochs": 4,
+    "eval_every": 2,
+    "ema_decay": 0.995,
+    "cond_drop_prob": 0.0,
+    "use_amp": true
+  }
+}

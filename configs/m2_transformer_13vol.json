@@ -1,0 +1,39 @@
+{
+  "description": "M2/M3 主力模型：13 卷全量数据上的 DiT 风格 AdaLN-Zero 双向 Transformer 离散掩码扩散模型（无条件主线）",
+  "seed": 20261206,
+  "device": "auto",
+  "data": {
+    "path": "data/manifests",
+    "volumes": "all",
+    "train_split": "train",
+    "val_split": "val"
+  },
+  "diffusion": {
+    "num_steps": 32,
+    "schedule": "linear"
+  },
+  "model": {
+    "arch": "transformer",
+    "d_model": 256,
+    "num_layers": 6,
+    "n_heads": 4,
+    "mlp_ratio": 4.0,
+    "dropout": 0.1,
+    "use_region": false,
+    "use_meter": false
+  },
+  "training": {
+    "epochs": 100,
+    "batch_size": 256,
+    "eval_batch_size": 512,
+    "lr": 0.0006,
+    "min_lr": 0.00003,
+    "weight_decay": 0.02,
+    "grad_clip": 1.0,
+    "warmup_epochs": 5,
+    "eval_every": 2,
+    "ema_decay": 0.995,
+    "cond_drop_prob": 0.0,
+    "use_amp": true
+  }
+}
