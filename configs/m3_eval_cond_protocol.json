@@ -1,0 +1,47 @@
+{
+  "description": "M3 条件扩展模型评估协议：复用主线 260 曲完全相同的带噪输入，启用真实地域+拍号条件与 CFG=1.5 重建；同时生成 550 条均衡覆盖 11 省市的条件自由生成样本，并附 6 组同一带噪输入的跨地域风格补全对照",
+  "seed": 20261206,
+  "device": "auto",
+  "data": {
+    "path": "data/manifests",
+    "volumes": "all",
+    "train_split": "train",
+    "eval_split": "test"
+  },
+  "selection": {
+    "mode": "stratified_per_volume_one_per_song",
+    "songs_per_volume": 20
+  },
+  "baseline": {
+    "smoothing": 0.0
+  },
+  "sampling": {
+    "target_mask_rates": [0.25, 0.50, 0.75],
+    "noise_seeds_per_sample": 2,
+    "num_generated": 550,
+    "generated_regions": [
+      "beijing",
+      "guangdong",
+      "hainan",
+      "hebei",
+      "henan",
+      "jiangsu",
+      "jilin",
+      "shaanxi",
+      "shanghai",
+      "sichuan",
+      "tianjin"
+    ],
+    "generated_meter": "2/4",
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "cfg_scale": 1.5,
+    "use_source_condition": true
+  },
+  "cross_region_demo": {
+    "regions": [null, "shaanxi", "guangdong", "sichuan", "henan"],
+    "num_cases": 6,
+    "target_mask_rate": 0.50,
+    "cfg_scale": 1.5
+  }
+}
