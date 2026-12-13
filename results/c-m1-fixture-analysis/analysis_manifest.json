@@ -1,0 +1,146 @@
+{
+  "analysis_id": "c-fixture-m1-fixture-smoke-eval",
+  "generated_at": "2026-12-13T14:41:23+08:00",
+  "data_kind": "fixture",
+  "primary_run": "m1-fixture-smoke-eval",
+  "runs": [
+    "results/m1-fixture-smoke-eval"
+  ],
+  "code": {
+    "module": "src.analysis.run_analysis",
+    "argv": [
+      "--run-dir",
+      "results/m1-fixture-smoke-eval",
+      "--manifest-dir",
+      "data/fixtures/fixture-01.jsonl",
+      "--out-dir",
+      "results/c-m1-fixture-analysis",
+      "--data-kind",
+      "fixture"
+    ],
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1",
+      "sklearn": "1.10.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "config": {
+    "features": [
+      "pitch_range",
+      "mean_abs_interval",
+      "asc_ratio",
+      "desc_ratio",
+      "reversal_ratio"
+    ],
+    "n_boot": 2000,
+    "seed": 20261206,
+    "aggregation_unit": "song（同曲同掩码率下多个噪声种子先平均，再做整体统计）",
+    "deviation": "|预测 − 原曲|"
+  },
+  "inputs": [
+    {
+      "path": "results/m1-fixture-smoke-eval/samples.jsonl",
+      "sha256": "b6d27154a37a313376defcbc5f2eee1d02211d9c4669504563ce5e4f4adbede9"
+    },
+    {
+      "path": "data/fixtures/fixture-01.jsonl",
+      "sha256": "8234aaeafdb9f70b8621097bd619065af348902735f62d6843d3db0b9f1d941d"
+    }
+  ],
+  "counts": {
+    "run_id": "m1-fixture-smoke-eval",
+    "n_records": 72,
+    "n_trials": 18,
+    "n_songs": 1,
+    "n_generated": 12,
+    "variant_counts": {
+      "noised": 18,
+      "reconstructed": 18,
+      "baseline": 18,
+      "generated": 12,
+      "original": 6
+    },
+    "target_mask_rates": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "noise_seeds_per_song_rate": {
+      "1": 18
+    }
+  },
+  "pca": {
+    "fitted": true,
+    "n_train_used": 5,
+    "explained_variance_ratio": [
+      0.6549816447804027,
+      0.34036972452677106,
+      0.004648630692826235,
+      3.1585241561647273e-34,
+      0.0
+    ]
+  },
+  "generated_quality": {
+    "n_generated": 12,
+    "complete_sampling_rate": 1.0,
+    "codec_decodable_rate": 1.0,
+    "valid_segment_rate": 1.0,
+    "n_complete": 12,
+    "n_decodable": 12,
+    "n_valid": 12,
+    "onset_count": {
+      "mean": 7.25,
+      "median": 7.0,
+      "min": 3,
+      "max": 12,
+      "n_with_fewer_than_two": 0
+    },
+    "orphan_hold": {
+      "total": 15,
+      "segments_with_orphan": 5,
+      "segment_rate": 0.4166666666666667,
+      "mean_per_segment": 1.25
+    },
+    "duplicates_within_batch": {
+      "exact": {
+        "n": 12,
+        "n_distinct": 12,
+        "n_duplicate_records": 0,
+        "duplicate_rate": 0.0
+      },
+      "transposition_equivalent": {
+        "n": 12,
+        "n_distinct": 12,
+        "n_duplicate_records": 0,
+        "duplicate_rate": 0.0
+      }
+    },
+    "duplicates_vs_train": {
+      "train_size": 6,
+      "exact_hits": 1,
+      "exact_rate": 0.08333333333333333,
+      "transposition_hits": 1,
+      "transposition_rate": 0.08333333333333333
+    }
+  },
+  "outputs": {
+    "features_per_sample.csv": 72,
+    "features_by_song.csv": 6,
+    "features_by_trial_m1-fixture-smoke-eval.csv": 18,
+    "noise_gradient_m1-fixture-smoke-eval.csv": 30,
+    "paired_comparison_m1-fixture-smoke-eval.csv": 15,
+    "noise_gradient_all_runs.csv": 30,
+    "paired_comparison_all_runs.csv": 15,
+    "real_baseline_features.csv": 5,
+    "generated_quality.json": 1,
+    "reconstruction_contract.json": 1,
+    "pca_scores.csv": 30,
+    "pca_loadings.csv": 25,
+    "pca_summary.json": 1,
+    "figures/*.png": 5
+  }
+}

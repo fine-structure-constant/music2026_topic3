@@ -1,0 +1,47 @@
+{
+  "noised": {
+    "n": 1560,
+    "with_mask": 1560,
+    "mask_tokens_total": 24799,
+    "decodable": 0,
+    "decodable_rate": 0.0,
+    "orphan_hold_total": 7730,
+    "orphan_hold_segments": 1515,
+    "orphan_hold_segment_rate": 0.9711538461538461,
+    "metrics_applicable": false,
+    "note": "带噪输入按设计含 MASK，不可解码；孤立 HOLD 计数据为掩码导致的假象，不作为生成质量指标。"
+  },
+  "reconstructed": {
+    "n": 1560,
+    "with_mask": 0,
+    "mask_tokens_total": 0,
+    "decodable": 1560,
+    "decodable_rate": 1.0,
+    "orphan_hold_total": 21,
+    "orphan_hold_segments": 13,
+    "orphan_hold_segment_rate": 0.008333333333333333,
+    "metrics_applicable": true
+  },
+  "baseline": {
+    "n": 1560,
+    "with_mask": 0,
+    "mask_tokens_total": 0,
+    "decodable": 1560,
+    "decodable_rate": 1.0,
+    "orphan_hold_total": 1995,
+    "orphan_hold_segments": 751,
+    "orphan_hold_segment_rate": 0.4814102564102564,
+    "metrics_applicable": true
+  },
+  "generated": {
+    "n": 500,
+    "with_mask": 0,
+    "mask_tokens_total": 0,
+    "decodable": 500,
+    "decodable_rate": 1.0,
+    "orphan_hold_total": 16,
+    "orphan_hold_segments": 8,
+    "orphan_hold_segment_rate": 0.016,
+    "metrics_applicable": true
+  }
+}

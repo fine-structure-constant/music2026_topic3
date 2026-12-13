@@ -1,0 +1,122 @@
+{
+  "tolerance": 0.0001,
+  "runs": [
+    {
+      "run_id": "m3-eval-transformer-13vol",
+      "n_checks": 147,
+      "n_mismatch": 0,
+      "mismatches": [],
+      "table_checks": [
+        {
+          "table": "noise_gradient_m3-eval-transformer-13vol.csv",
+          "field": "mean.pitch_range",
+          "max_abs_diff": 0.0,
+          "match": true
+        },
+        {
+          "table": "noise_gradient_m3-eval-transformer-13vol.csv",
+          "field": "mean.mean_abs_interval",
+          "max_abs_diff": 0.0,
+          "match": true
+        },
+        {
+          "table": "noise_gradient_m3-eval-transformer-13vol.csv",
+          "field": "mean.asc_ratio",
+          "max_abs_diff": 0.0,
+          "match": true
+        },
+        {
+          "table": "noise_gradient_m3-eval-transformer-13vol.csv",
+          "field": "mean.desc_ratio",
+          "max_abs_diff": 0.0,
+          "match": true
+        },
+        {
+          "table": "noise_gradient_m3-eval-transformer-13vol.csv",
+          "field": "mean.reversal_ratio",
+          "max_abs_diff": 0.0,
+          "match": true
+        }
+      ],
+      "table_ok": true
+    },
+    {
+      "run_id": "m3-eval-conv1d-13vol",
+      "n_checks": 147,
+      "n_mismatch": 0,
+      "mismatches": [],
+      "table_checks": [
+        {
+          "table": "noise_gradient_m3-eval-conv1d-13vol.csv",
+          "field": "mean.pitch_range",
+          "max_abs_diff": 0.0,
+          "match": true
+        },
+        {
+          "table": "noise_gradient_m3-eval-conv1d-13vol.csv",
+          "field": "mean.mean_abs_interval",
+          "max_abs_diff": 0.0,
+          "match": true
+        },
+        {
+          "table": "noise_gradient_m3-eval-conv1d-13vol.csv",
+          "field": "mean.asc_ratio",
+          "max_abs_diff": 0.0,
+          "match": true
+        },
+        {
+          "table": "noise_gradient_m3-eval-conv1d-13vol.csv",
+          "field": "mean.desc_ratio",
+          "max_abs_diff": 0.0,
+          "match": true
+        },
+        {
+          "table": "noise_gradient_m3-eval-conv1d-13vol.csv",
+          "field": "mean.reversal_ratio",
+          "max_abs_diff": 0.0,
+          "match": true
+        }
+      ],
+      "table_ok": true
+    },
+    {
+      "run_id": "m3-eval-cond-transformer-13vol",
+      "n_checks": 147,
+      "n_mismatch": 0,
+      "mismatches": [],
+      "table_checks": [
+        {
+          "table": "noise_gradient_m3-eval-cond-transformer-13vol.csv",
+          "field": "mean.pitch_range",
+          "max_abs_diff": 0.0,
+          "match": true
+        },
+        {
+          "table": "noise_gradient_m3-eval-cond-transformer-13vol.csv",
+          "field": "mean.mean_abs_interval",
+          "max_abs_diff": 0.0,
+          "match": true
+        },
+        {
+          "table": "noise_gradient_m3-eval-cond-transformer-13vol.csv",
+          "field": "mean.asc_ratio",
+          "max_abs_diff": 0.0,
+          "match": true
+        },
+        {
+          "table": "noise_gradient_m3-eval-cond-transformer-13vol.csv",
+          "field": "mean.desc_ratio",
+          "max_abs_diff": 0.0,
+          "match": true
+        },
+        {
+          "table": "noise_gradient_m3-eval-cond-transformer-13vol.csv",
+          "field": "mean.reversal_ratio",
+          "max_abs_diff": 0.0,
+          "match": true
+        }
+      ],
+      "table_ok": true
+    }
+  ]
+}
