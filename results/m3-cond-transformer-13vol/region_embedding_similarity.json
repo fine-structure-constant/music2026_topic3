@@ -1,0 +1,316 @@
+{
+  "regions": [
+    "beijing",
+    "guangdong",
+    "hainan",
+    "hebei",
+    "henan",
+    "jiangsu",
+    "jilin",
+    "shaanxi",
+    "shanghai",
+    "sichuan",
+    "tianjin"
+  ],
+  "cosine_matrix": {
+    "beijing": {
+      "beijing": 1.0,
+      "guangdong": -0.1195,
+      "hainan": -0.1141,
+      "hebei": 0.0723,
+      "henan": -0.0945,
+      "jiangsu": -0.1409,
+      "jilin": -0.005,
+      "shaanxi": -0.1022,
+      "shanghai": -0.0832,
+      "sichuan": -0.1412,
+      "tianjin": 0.0538
+    },
+    "guangdong": {
+      "beijing": -0.1195,
+      "guangdong": 1.0,
+      "hainan": 0.0938,
+      "hebei": -0.1009,
+      "henan": -0.0779,
+      "jiangsu": 0.0103,
+      "jilin": -0.1081,
+      "shaanxi": -0.0052,
+      "shanghai": -0.0288,
+      "sichuan": -0.0105,
+      "tianjin": -0.1568
+    },
+    "hainan": {
+      "beijing": -0.1141,
+      "guangdong": 0.0938,
+      "hainan": 1.0,
+      "hebei": 0.0201,
+      "henan": -0.1218,
+      "jiangsu": 0.0192,
+      "jilin": -0.1207,
+      "shaanxi": 0.0655,
+      "shanghai": -0.0327,
+      "sichuan": -0.1003,
+      "tianjin": -0.1487
+    },
+    "hebei": {
+      "beijing": 0.0723,
+      "guangdong": -0.1009,
+      "hainan": 0.0201,
+      "hebei": 1.0,
+      "henan": -0.0951,
+      "jiangsu": 0.0468,
+      "jilin": 0.1182,
+      "shaanxi": 0.1831,
+      "shanghai": -0.0388,
+      "sichuan": -0.2775,
+      "tianjin": -0.0111
+    },
+    "henan": {
+      "beijing": -0.0945,
+      "guangdong": -0.0779,
+      "hainan": -0.1218,
+      "hebei": -0.0951,
+      "henan": 1.0,
+      "jiangsu": -0.1024,
+      "jilin": -0.1621,
+      "shaanxi": -0.0692,
+      "shanghai": -0.0885,
+      "sichuan": -0.107,
+      "tianjin": -0.0796
+    },
+    "jiangsu": {
+      "beijing": -0.1409,
+      "guangdong": 0.0103,
+      "hainan": 0.0192,
+      "hebei": 0.0468,
+      "henan": -0.1024,
+      "jiangsu": 1.0,
+      "jilin": -0.0716,
+      "shaanxi": 0.0486,
+      "shanghai": 0.0602,
+      "sichuan": -0.104,
+      "tianjin": -0.1319
+    },
+    "jilin": {
+      "beijing": -0.005,
+      "guangdong": -0.1081,
+      "hainan": -0.1207,
+      "hebei": 0.1182,
+      "henan": -0.1621,
+      "jiangsu": -0.0716,
+      "jilin": 1.0,
+      "shaanxi": -0.0102,
+      "shanghai": -0.0285,
+      "sichuan": -0.1723,
+      "tianjin": -0.0014
+    },
+    "shaanxi": {
+      "beijing": -0.1022,
+      "guangdong": -0.0052,
+      "hainan": 0.0655,
+      "hebei": 0.1831,
+      "henan": -0.0692,
+      "jiangsu": 0.0486,
+      "jilin": -0.0102,
+      "shaanxi": 1.0,
+      "shanghai": -0.0779,
+      "sichuan": -0.1903,
+      "tianjin": -0.1306
+    },
+    "shanghai": {
+      "beijing": -0.0832,
+      "guangdong": -0.0288,
+      "hainan": -0.0327,
+      "hebei": -0.0388,
+      "henan": -0.0885,
+      "jiangsu": 0.0602,
+      "jilin": -0.0285,
+      "shaanxi": -0.0779,
+      "shanghai": 1.0,
+      "sichuan": -0.0954,
+      "tianjin": -0.0691
+    },
+    "sichuan": {
+      "beijing": -0.1412,
+      "guangdong": -0.0105,
+      "hainan": -0.1003,
+      "hebei": -0.2775,
+      "henan": -0.107,
+      "jiangsu": -0.104,
+      "jilin": -0.1723,
+      "shaanxi": -0.1903,
+      "shanghai": -0.0954,
+      "sichuan": 1.0,
+      "tianjin": -0.2501
+    },
+    "tianjin": {
+      "beijing": 0.0538,
+      "guangdong": -0.1568,
+      "hainan": -0.1487,
+      "hebei": -0.0111,
+      "henan": -0.0796,
+      "jiangsu": -0.1319,
+      "jilin": -0.0014,
+      "shaanxi": -0.1306,
+      "shanghai": -0.0691,
+      "sichuan": -0.2501,
+      "tianjin": 1.0
+    }
+  },
+  "top3_nearest_neighbors": {
+    "beijing": [
+      {
+        "region": "hebei",
+        "cosine": 0.0723
+      },
+      {
+        "region": "tianjin",
+        "cosine": 0.0538
+      },
+      {
+        "region": "jilin",
+        "cosine": -0.005
+      }
+    ],
+    "guangdong": [
+      {
+        "region": "hainan",
+        "cosine": 0.0938
+      },
+      {
+        "region": "jiangsu",
+        "cosine": 0.0103
+      },
+      {
+        "region": "shaanxi",
+        "cosine": -0.0052
+      }
+    ],
+    "hainan": [
+      {
+        "region": "guangdong",
+        "cosine": 0.0938
+      },
+      {
+        "region": "shaanxi",
+        "cosine": 0.0655
+      },
+      {
+        "region": "hebei",
+        "cosine": 0.0201
+      }
+    ],
+    "hebei": [
+      {
+        "region": "shaanxi",
+        "cosine": 0.1831
+      },
+      {
+        "region": "jilin",
+        "cosine": 0.1182
+      },
+      {
+        "region": "beijing",
+        "cosine": 0.0723
+      }
+    ],
+    "henan": [
+      {
+        "region": "shaanxi",
+        "cosine": -0.0692
+      },
+      {
+        "region": "guangdong",
+        "cosine": -0.0779
+      },
+      {
+        "region": "tianjin",
+        "cosine": -0.0796
+      }
+    ],
+    "jiangsu": [
+      {
+        "region": "shanghai",
+        "cosine": 0.0602
+      },
+      {
+        "region": "shaanxi",
+        "cosine": 0.0486
+      },
+      {
+        "region": "hebei",
+        "cosine": 0.0468
+      }
+    ],
+    "jilin": [
+      {
+        "region": "hebei",
+        "cosine": 0.1182
+      },
+      {
+        "region": "tianjin",
+        "cosine": -0.0014
+      },
+      {
+        "region": "beijing",
+        "cosine": -0.005
+      }
+    ],
+    "shaanxi": [
+      {
+        "region": "hebei",
+        "cosine": 0.1831
+      },
+      {
+        "region": "hainan",
+        "cosine": 0.0655
+      },
+      {
+        "region": "jiangsu",
+        "cosine": 0.0486
+      }
+    ],
+    "shanghai": [
+      {
+        "region": "jiangsu",
+        "cosine": 0.0602
+      },
+      {
+        "region": "jilin",
+        "cosine": -0.0285
+      },
+      {
+        "region": "guangdong",
+        "cosine": -0.0288
+      }
+    ],
+    "sichuan": [
+      {
+        "region": "guangdong",
+        "cosine": -0.0105
+      },
+      {
+        "region": "shanghai",
+        "cosine": -0.0954
+      },
+      {
+        "region": "hainan",
+        "cosine": -0.1003
+      }
+    ],
+    "tianjin": [
+      {
+        "region": "beijing",
+        "cosine": 0.0538
+      },
+      {
+        "region": "jilin",
+        "cosine": -0.0014
+      },
+      {
+        "region": "hebei",
+        "cosine": -0.0111
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "run_id": "m3-scratch-guangdong",
+  "stage": "train",
+  "timestamp_utc": "2026-12-06T05:42:12.493936+00:00",
+  "timestamp_beijing": "2026-12-06T13:42:12.493936+08:00",
+  "git": {
+    "commit": "0012828d878076d5fbdabe06aa21d439d7edbb8c",
+    "branch": "cc/YouZiliCC/3-diffusion-model",
+    "dirty": false
+  },
+  "data_kind": "real",
+  "dataset_version": "v261103",
+  "data_meta": {
+    "data_kind": "real",
+    "dataset_version": "v261103",
+    "volumes": [
+      "guangdong"
+    ],
+    "datasets_index": {
+      "path": "data/manifests/datasets.json",
+      "sha256": "5c5699e9522d7e99d69fb8167c6582c9646ae63338a317bc03c1bd94f311a51d"
+    },
+    "manifests": [
+      {
+        "path": "data/manifests/guangdong.jsonl",
+        "sha256": "c95c91bac7b77d315253f6a72306249ebcb60af957ef236753f65bc1fa531981",
+        "num_samples": 2884
+      }
+    ],
+    "total_samples": 2884,
+    "leaked_groups": 0,
+    "splits": {
+      "train": {
+        "samples": 2381,
+        "songs": 606,
+        "groups": 593
+      },
+      "val": {
+        "samples": 244,
+        "songs": 64,
+        "groups": 63
+      },
+      "test": {
+        "samples": 259,
+        "songs": 63,
+        "groups": 62
+      }
+    }
+  },
+  "config": {
+    "description": "M3 预训练-微调对照（从头训练基线）：仅使用广东卷 guangdong 从头训练双向 Transformer",
+    "seed": 20261206,
+    "device": "auto",
+    "data": {
+      "path": "data/manifests",
+      "volumes": [
+        "guangdong"
+      ],
+      "train_split": "train",
+      "val_split": "val"
+    },
+    "diffusion": {
+      "num_steps": 32,
+      "schedule": "linear"
+    },
+    "model": {
+      "arch": "transformer",
+      "d_model": 256,
+      "num_layers": 6,
+      "n_heads": 4,
+      "mlp_ratio": 4.0,
+      "dropout": 0.15,
+      "use_region": false,
+      "use_meter": false
+    },
+    "training": {
+      "epochs": 120,
+      "batch_size": 64,
+      "eval_batch_size": 256,
+      "lr": 0.0005,
+      "min_lr": 3e-05,
+      "weight_decay": 0.03,
+      "grad_clip": 1.0,
+      "warmup_epochs": 6,
+      "eval_every": 2,
+      "ema_decay": 0.99,
+      "cond_drop_prob": 0.0,
+      "use_amp": true
+    }
+  },
+  "command": "python -m src.model.train --config configs/m3_scratch_guangdong.json --run-id m3-scratch-guangdong",
+  "seeds": {
+    "global_seed": 20261206,
+    "train_noise_seed": 20261307,
+    "val_noise_seed": 20262205
+  },
+  "software_versions": {
+    "python": "3.12.3",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "cuda_device": "NVIDIA GB10",
+    "platform": "Linux-6.17.0-1029-nvidia-aarch64-with-glibc2.39"
+  },
+  "checkpoint": {
+    "best_path": "runs/m3-scratch-guangdong/best.pt",
+    "best_sha256": "5b65bd5fb45e1dff230189b28d521c8ee7c2b487134060bcf215eaacea1cc0fa",
+    "best_epoch": 120,
+    "last_path": "runs/m3-scratch-guangdong/last.pt",
+    "last_sha256": "6485fdb2f0a6b7e5fe3e1c6b9da5014f10eca5665c352867f56b9de4f1df531a",
+    "init_from": null
+  },
+  "status": "completed",
+  "outputs": {
+    "run_dir": "runs/m3-scratch-guangdong",
+    "train_log": "runs/m3-scratch-guangdong/train_log.jsonl",
+    "best_checkpoint": "runs/m3-scratch-guangdong/best.pt",
+    "last_checkpoint": "runs/m3-scratch-guangdong/last.pt",
+    "archived_results_dir": "results/m3-scratch-guangdong"
+  },
+  "summary_metrics": {
+    "n_parameters": 7406466,
+    "train_samples": 2381,
+    "val_samples": 244,
+    "val_split": "val",
+    "epochs": 120,
+    "total_train_seconds": 91.46,
+    "best_epoch": 120,
+    "best_val_loss": 1.2433,
+    "best_val_mask_acc": 0.58676,
+    "best_val_by_mask_rate": {
+      "0.25": {
+        "loss": 0.98159,
+        "mask_acc": 0.65288
+      },
+      "0.50": {
+        "loss": 1.10666,
+        "mask_acc": 0.61214
+      },
+      "0.75": {
+        "loss": 1.25825,
+        "mask_acc": 0.58166
+      },
+      "1.00": {
+        "loss": 1.64207,
+        "mask_acc": 0.54854
+      }
+    },
+    "final_train_loss": 1.23011,
+    "final_train_mask_acc": 0.61038,
+    "init_from": null
+  },
+  "notes": [
+    "模型权重位于本地忽略目录 runs/<run_id>/，轻量化凭据与训练日志归档在 results/<run_id>/。",
+    "验证损失在固定随机种子下计算，保证最佳 checkpoint 选取可复现。"
+  ]
+}

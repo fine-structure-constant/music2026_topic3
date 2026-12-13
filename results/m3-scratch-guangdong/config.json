@@ -1,0 +1,41 @@
+{
+  "description": "M3 预训练-微调对照（从头训练基线）：仅使用广东卷 guangdong 从头训练双向 Transformer",
+  "seed": 20261206,
+  "device": "auto",
+  "data": {
+    "path": "data/manifests",
+    "volumes": [
+      "guangdong"
+    ],
+    "train_split": "train",
+    "val_split": "val"
+  },
+  "diffusion": {
+    "num_steps": 32,
+    "schedule": "linear"
+  },
+  "model": {
+    "arch": "transformer",
+    "d_model": 256,
+    "num_layers": 6,
+    "n_heads": 4,
+    "mlp_ratio": 4.0,
+    "dropout": 0.15,
+    "use_region": false,
+    "use_meter": false
+  },
+  "training": {
+    "epochs": 120,
+    "batch_size": 64,
+    "eval_batch_size": 256,
+    "lr": 0.0005,
+    "min_lr": 3e-05,
+    "weight_decay": 0.03,
+    "grad_clip": 1.0,
+    "warmup_epochs": 6,
+    "eval_every": 2,
+    "ema_decay": 0.99,
+    "cond_drop_prob": 0.0,
+    "use_amp": true
+  }
+}

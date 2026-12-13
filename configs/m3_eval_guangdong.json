@@ -1,0 +1,26 @@
+{
+  "description": "M3 单卷 SFT 对比评估（广东 guangdong）：在 guangdong 全部留出测试集（259 片段）上做 0.25/0.50/0.75 配对重建与 150 条自由生成，用于比较「单卷从头训练 vs 13卷通用预训练 vs 预训练+单卷SFT」",
+  "seed": 20261206,
+  "device": "auto",
+  "data": {
+    "path": "data/manifests",
+    "volumes": ["guangdong"],
+    "train_split": "train",
+    "eval_split": "test"
+  },
+  "selection": {
+    "mode": "all"
+  },
+  "baseline": {
+    "smoothing": 0.0
+  },
+  "sampling": {
+    "target_mask_rates": [0.25, 0.50, 0.75],
+    "noise_seeds_per_sample": 1,
+    "num_generated": 150,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "cfg_scale": 1.0,
+    "use_source_condition": false
+  }
+}

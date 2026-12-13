@@ -1,0 +1,26 @@
+{
+  "description": "M1 接口联调：在 data/fixtures/fixture-01.jsonl 上验证配对重建（模型+基线）与自由生成全链路",
+  "seed": 20261206,
+  "device": "auto",
+  "data": {
+    "path": "data/fixtures/fixture-01.jsonl",
+    "volumes": "all",
+    "train_split": "train",
+    "eval_split": "train"
+  },
+  "selection": {
+    "mode": "all"
+  },
+  "baseline": {
+    "smoothing": 0.0
+  },
+  "sampling": {
+    "target_mask_rates": [0.25, 0.50, 0.75],
+    "noise_seeds_per_sample": 1,
+    "num_generated": 12,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "cfg_scale": 1.0,
+    "use_source_condition": false
+  }
+}

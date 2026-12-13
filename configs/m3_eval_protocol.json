@@ -1,0 +1,27 @@
+{
+  "description": "M3 正式主线评估协议（供 B/C 共审冻结）：13 卷留出 test 集分层抽取 260 首独立曲目（每卷 20 曲，各取首个窗口），每曲在 0.25/0.50/0.75 三档掩码率各做 2 个独立噪声种子（共 1,560 组配对重建，扩散模型与位置频次基线共享 noise_id）+ 500 条独立纯噪声自由生成",
+  "seed": 20261206,
+  "device": "auto",
+  "data": {
+    "path": "data/manifests",
+    "volumes": "all",
+    "train_split": "train",
+    "eval_split": "test"
+  },
+  "selection": {
+    "mode": "stratified_per_volume_one_per_song",
+    "songs_per_volume": 20
+  },
+  "baseline": {
+    "smoothing": 0.0
+  },
+  "sampling": {
+    "target_mask_rates": [0.25, 0.50, 0.75],
+    "noise_seeds_per_sample": 2,
+    "num_generated": 500,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "cfg_scale": 1.0,
+    "use_source_condition": false
+  }
+}

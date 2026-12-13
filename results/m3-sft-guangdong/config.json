@@ -1,0 +1,41 @@
+{
+  "description": "M3 预训练-微调对照（单地域 SFT）：以 13 卷通用 Transformer 为底模，在广东卷 guangdong 上低学习率微调",
+  "seed": 20261206,
+  "device": "auto",
+  "data": {
+    "path": "data/manifests",
+    "volumes": [
+      "guangdong"
+    ],
+    "train_split": "train",
+    "val_split": "val"
+  },
+  "diffusion": {
+    "num_steps": 32,
+    "schedule": "linear"
+  },
+  "model": {
+    "arch": "transformer",
+    "d_model": 256,
+    "num_layers": 6,
+    "n_heads": 4,
+    "mlp_ratio": 4.0,
+    "dropout": 0.15,
+    "use_region": false,
+    "use_meter": false
+  },
+  "training": {
+    "epochs": 30,
+    "batch_size": 64,
+    "eval_batch_size": 256,
+    "lr": 8e-05,
+    "min_lr": 1e-05,
+    "weight_decay": 0.02,
+    "grad_clip": 1.0,
+    "warmup_epochs": 2,
+    "eval_every": 1,
+    "ema_decay": 0.98,
+    "cond_drop_prob": 0.0,
+    "use_amp": true
+  }
+}

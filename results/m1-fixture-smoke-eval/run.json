@@ -1,0 +1,440 @@
+{
+  "run_id": "m1-fixture-smoke-eval",
+  "stage": "sample",
+  "timestamp_utc": "2026-12-06T05:38:18.257619+00:00",
+  "timestamp_beijing": "2026-12-06T13:38:18.257619+08:00",
+  "git": {
+    "commit": "0012828d878076d5fbdabe06aa21d439d7edbb8c",
+    "branch": "cc/YouZiliCC/3-diffusion-model",
+    "dirty": false
+  },
+  "data_kind": "fixture",
+  "dataset_version": "fixture-v1",
+  "data_meta": {
+    "data_kind": "fixture",
+    "dataset_version": "fixture-v1",
+    "volumes": "all",
+    "datasets_index": null,
+    "manifests": [
+      {
+        "path": "data/fixtures/fixture-01.jsonl",
+        "sha256": "8234aaeafdb9f70b8621097bd619065af348902735f62d6843d3db0b9f1d941d",
+        "num_samples": 6
+      }
+    ],
+    "total_samples": 6,
+    "leaked_groups": 0,
+    "splits": {
+      "train": {
+        "samples": 6,
+        "songs": 1,
+        "groups": 1
+      }
+    }
+  },
+  "config": {
+    "eval_config": {
+      "description": "M1 接口联调：在 data/fixtures/fixture-01.jsonl 上验证配对重建（模型+基线）与自由生成全链路",
+      "seed": 20261206,
+      "device": "auto",
+      "data": {
+        "path": "data/fixtures/fixture-01.jsonl",
+        "volumes": "all",
+        "train_split": "train",
+        "eval_split": "train"
+      },
+      "selection": {
+        "mode": "all"
+      },
+      "baseline": {
+        "smoothing": 0.0
+      },
+      "sampling": {
+        "target_mask_rates": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "noise_seeds_per_sample": 1,
+        "num_generated": 12,
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "cfg_scale": 1.0,
+        "use_source_condition": false
+      }
+    },
+    "model_config": {
+      "arch": "transformer",
+      "d_model": 128,
+      "num_layers": 3,
+      "n_heads": 4,
+      "mlp_ratio": 4.0,
+      "dropout": 0.0,
+      "use_region": false,
+      "use_meter": false
+    },
+    "diffusion_config": {
+      "num_steps": 32,
+      "schedule": "linear"
+    },
+    "shared_noised_from": null
+  },
+  "command": "python -m src.model.sample --eval-config configs/fixture_smoke_eval.json --checkpoint runs/m1-fixture-smoke-train/best.pt --run-id m1-fixture-smoke-eval",
+  "seeds": {
+    "base_seed": 20261206,
+    "noise_seeds_per_sample": 1,
+    "num_generated": 12
+  },
+  "software_versions": {
+    "python": "3.12.3",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "cuda_device": "NVIDIA GB10",
+    "platform": "Linux-6.17.0-1029-nvidia-aarch64-with-glibc2.39"
+  },
+  "checkpoint": {
+    "path": "runs/m1-fixture-smoke-train/best.pt",
+    "sha256": "3573deeb705d8b6c74e65cf489466586814a7c3b5b56030d6d15df1429c38003",
+    "train_run_id": "m1-fixture-smoke-train",
+    "epoch": 500
+  },
+  "status": "completed",
+  "outputs": {
+    "run_dir": "runs/m1-fixture-smoke-eval",
+    "samples_jsonl": "runs/m1-fixture-smoke-eval/samples.jsonl",
+    "samples_sha256": "b6d27154a37a313376defcbc5f2eee1d02211d9c4669504563ce5e4f4adbede9",
+    "metrics_summary": "runs/m1-fixture-smoke-eval/metrics_summary.json",
+    "baseline_model": "runs/m1-fixture-smoke-eval/baseline.json",
+    "archived_results_dir": "results/m1-fixture-smoke-eval",
+    "archived_samples_jsonl": "results/m1-fixture-smoke-eval/samples.jsonl"
+  },
+  "summary_metrics": {
+    "elapsed_seconds": 0.64,
+    "validation": {
+      "valid": true,
+      "total_records": 72,
+      "unique_noised_inputs": 18,
+      "paired_outputs_checked": 36,
+      "zero_mask_in_outputs": true,
+      "visible_positions_preserved": true
+    },
+    "diagnostics": {
+      "counts_by_variant": {
+        "original": 6,
+        "noised": 18,
+        "reconstructed": 18,
+        "baseline": 18,
+        "generated": 12
+      },
+      "original_contour": {
+        "n_segments": 6,
+        "pitch_range": {
+          "n_valid": 6,
+          "mean": 3.8333,
+          "median": 4.0
+        },
+        "mean_abs_interval": {
+          "n_valid": 6,
+          "mean": 2.2056,
+          "median": 2.2
+        },
+        "asc_ratio": {
+          "n_valid": 6,
+          "mean": 0.6181,
+          "median": 0.5833
+        },
+        "desc_ratio": {
+          "n_valid": 6,
+          "mean": 0.2778,
+          "median": 0.2917
+        },
+        "reversal_ratio": {
+          "n_valid": 5,
+          "mean": 0.8311,
+          "median": 0.8
+        }
+      },
+      "reconstruction_by_mask_rate": {
+        "0.25": {
+          "n_noised": 6,
+          "actual_mask_rate_mean": 0.25,
+          "reconstructed": {
+            "n_samples": 6,
+            "masked_token_acc": 1.0,
+            "masked_positions_total": 48,
+            "exact_seq_match_rate": 1.0,
+            "valid_segment_rate": 1.0,
+            "codec_decodable_rate": 1.0,
+            "orphan_hold_total": 0,
+            "orphan_hold_segment_rate": 0.0,
+            "contour_mae_by_song": {
+              "pitch_range": {
+                "n_songs": 1,
+                "mean_mae": 0.0,
+                "median_mae": 0.0
+              },
+              "mean_abs_interval": {
+                "n_songs": 1,
+                "mean_mae": 0.0,
+                "median_mae": 0.0
+              },
+              "asc_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.0,
+                "median_mae": 0.0
+              },
+              "desc_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.0,
+                "median_mae": 0.0
+              },
+              "reversal_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.0,
+                "median_mae": 0.0
+              }
+            }
+          },
+          "baseline": {
+            "n_samples": 6,
+            "masked_token_acc": 0.4375,
+            "masked_positions_total": 48,
+            "exact_seq_match_rate": 0.0,
+            "valid_segment_rate": 1.0,
+            "codec_decodable_rate": 1.0,
+            "orphan_hold_total": 19,
+            "orphan_hold_segment_rate": 1.0,
+            "contour_mae_by_song": {
+              "pitch_range": {
+                "n_songs": 1,
+                "mean_mae": 0.3333,
+                "median_mae": 0.3333
+              },
+              "mean_abs_interval": {
+                "n_songs": 1,
+                "mean_mae": 0.2574,
+                "median_mae": 0.2574
+              },
+              "asc_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.2014,
+                "median_mae": 0.2014
+              },
+              "desc_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.0787,
+                "median_mae": 0.0787
+              },
+              "reversal_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.0422,
+                "median_mae": 0.0422
+              }
+            }
+          }
+        },
+        "0.50": {
+          "n_noised": 6,
+          "actual_mask_rate_mean": 0.4479,
+          "reconstructed": {
+            "n_samples": 6,
+            "masked_token_acc": 1.0,
+            "masked_positions_total": 86,
+            "exact_seq_match_rate": 1.0,
+            "valid_segment_rate": 1.0,
+            "codec_decodable_rate": 1.0,
+            "orphan_hold_total": 0,
+            "orphan_hold_segment_rate": 0.0,
+            "contour_mae_by_song": {
+              "pitch_range": {
+                "n_songs": 1,
+                "mean_mae": 0.0,
+                "median_mae": 0.0
+              },
+              "mean_abs_interval": {
+                "n_songs": 1,
+                "mean_mae": 0.0,
+                "median_mae": 0.0
+              },
+              "asc_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.0,
+                "median_mae": 0.0
+              },
+              "desc_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.0,
+                "median_mae": 0.0
+              },
+              "reversal_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.0,
+                "median_mae": 0.0
+              }
+            }
+          },
+          "baseline": {
+            "n_samples": 6,
+            "masked_token_acc": 0.4767,
+            "masked_positions_total": 86,
+            "exact_seq_match_rate": 0.0,
+            "valid_segment_rate": 1.0,
+            "codec_decodable_rate": 1.0,
+            "orphan_hold_total": 26,
+            "orphan_hold_segment_rate": 1.0,
+            "contour_mae_by_song": {
+              "pitch_range": {
+                "n_songs": 1,
+                "mean_mae": 0.5,
+                "median_mae": 0.5
+              },
+              "mean_abs_interval": {
+                "n_songs": 1,
+                "mean_mae": 0.5561,
+                "median_mae": 0.5561
+              },
+              "asc_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.2302,
+                "median_mae": 0.2302
+              },
+              "desc_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.0746,
+                "median_mae": 0.0746
+              },
+              "reversal_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.1089,
+                "median_mae": 0.1089
+              }
+            }
+          }
+        },
+        "0.75": {
+          "n_noised": 6,
+          "actual_mask_rate_mean": 0.8021,
+          "reconstructed": {
+            "n_samples": 6,
+            "masked_token_acc": 0.8571,
+            "masked_positions_total": 154,
+            "exact_seq_match_rate": 0.5,
+            "valid_segment_rate": 1.0,
+            "codec_decodable_rate": 1.0,
+            "orphan_hold_total": 1,
+            "orphan_hold_segment_rate": 0.1667,
+            "contour_mae_by_song": {
+              "pitch_range": {
+                "n_songs": 1,
+                "mean_mae": 0.1667,
+                "median_mae": 0.1667
+              },
+              "mean_abs_interval": {
+                "n_songs": 1,
+                "mean_mae": 0.3222,
+                "median_mae": 0.3222
+              },
+              "asc_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.0913,
+                "median_mae": 0.0913
+              },
+              "desc_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.0337,
+                "median_mae": 0.0337
+              },
+              "reversal_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.0622,
+                "median_mae": 0.0622
+              }
+            }
+          },
+          "baseline": {
+            "n_samples": 6,
+            "masked_token_acc": 0.5065,
+            "masked_positions_total": 154,
+            "exact_seq_match_rate": 0.0,
+            "valid_segment_rate": 1.0,
+            "codec_decodable_rate": 1.0,
+            "orphan_hold_total": 31,
+            "orphan_hold_segment_rate": 1.0,
+            "contour_mae_by_song": {
+              "pitch_range": {
+                "n_songs": 1,
+                "mean_mae": 0.8333,
+                "median_mae": 0.8333
+              },
+              "mean_abs_interval": {
+                "n_songs": 1,
+                "mean_mae": 0.4874,
+                "median_mae": 0.4874
+              },
+              "asc_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.2221,
+                "median_mae": 0.2221
+              },
+              "desc_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.1323,
+                "median_mae": 0.1323
+              },
+              "reversal_ratio": {
+                "n_songs": 1,
+                "mean_mae": 0.1968,
+                "median_mae": 0.1968
+              }
+            }
+          }
+        }
+      },
+      "generated": {
+        "n_generated": 12,
+        "valid_segment_rate": 1.0,
+        "codec_decodable_rate": 1.0,
+        "unseen_token_count": 0,
+        "orphan_hold_total": 15,
+        "orphan_hold_mean_per_seg": 1.25,
+        "orphan_hold_segment_rate": 0.4167,
+        "within_batch_exact_dup_rate": 0.0,
+        "within_batch_transp_dup_rate": 0.0,
+        "vs_train_exact_dup_rate": 0.0833,
+        "vs_train_transp_dup_rate": 0.0833,
+        "contour": {
+          "n_segments": 12,
+          "pitch_range": {
+            "n_valid": 12,
+            "mean": 3.6667,
+            "median": 4.0
+          },
+          "mean_abs_interval": {
+            "n_valid": 12,
+            "mean": 2.0087,
+            "median": 2.0909
+          },
+          "asc_ratio": {
+            "n_valid": 12,
+            "mean": 0.5015,
+            "median": 0.5
+          },
+          "desc_ratio": {
+            "n_valid": 12,
+            "mean": 0.3194,
+            "median": 0.3485
+          },
+          "reversal_ratio": {
+            "n_valid": 10,
+            "mean": 0.8102,
+            "median": 0.8167
+          }
+        }
+      }
+    }
+  },
+  "notes": [
+    "所有输出已通过 validate_samples_records 契约硬校验（零 MASK、可见位保持、配对键完整）。",
+    "保留模型原始输出；孤立 HOLD 次数已如实记录，未对落盘 tokens 做后处理修改。"
+  ]
+}
