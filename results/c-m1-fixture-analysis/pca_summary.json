@@ -1,0 +1,75 @@
+{
+  "fitted": true,
+  "n_train_rows": 6,
+  "n_train_used": 5,
+  "n_train_dropped_missing": 1,
+  "zero_variance_features": [],
+  "kept_features": [
+    "pitch_range",
+    "mean_abs_interval",
+    "asc_ratio",
+    "desc_ratio",
+    "reversal_ratio"
+  ],
+  "n_components": 5,
+  "explained_variance_ratio": [
+    0.6549816447804027,
+    0.34036972452677106,
+    0.004648630692826235,
+    3.1585241561647273e-34,
+    0.0
+  ],
+  "cumulative_variance_ratio": [
+    0.6549816447804027,
+    0.9953513693071737,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "scaler_mean": {
+    "pitch_range": 4.2,
+    "mean_abs_interval": 2.2466666666666666,
+    "asc_ratio": 0.5416666666666666,
+    "desc_ratio": 0.3333333333333333,
+    "reversal_ratio": 0.831111111111111
+  },
+  "scaler_scale": {
+    "pitch_range": 0.39999999999999997,
+    "mean_abs_interval": 0.44601943156473944,
+    "asc_ratio": 0.11180339887498947,
+    "desc_ratio": 0.09128709291752768,
+    "reversal_ratio": 0.1642641654451229
+  },
+  "projections": [
+    {
+      "label": "train",
+      "n_rows": 6,
+      "n_used": 5,
+      "n_dropped_missing": 1
+    },
+    {
+      "label": "reconstructed@0.25",
+      "n_rows": 6,
+      "n_used": 5,
+      "n_dropped_missing": 1
+    },
+    {
+      "label": "reconstructed@0.5",
+      "n_rows": 6,
+      "n_used": 5,
+      "n_dropped_missing": 1
+    },
+    {
+      "label": "reconstructed@0.75",
+      "n_rows": 6,
+      "n_used": 5,
+      "n_dropped_missing": 1
+    },
+    {
+      "label": "generated",
+      "n_rows": 12,
+      "n_used": 10,
+      "n_dropped_missing": 2
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "analysis_id": "c-real-m3-eval-transformer-13vol",
+  "generated_at": "2026-12-13T14:41:18+08:00",
+  "data_kind": "real",
+  "primary_run": "m3-eval-transformer-13vol",
+  "runs": [
+    "results/m3-eval-transformer-13vol",
+    "results/m3-eval-conv1d-13vol",
+    "results/m3-eval-cond-transformer-13vol"
+  ],
+  "code": {
+    "module": "src.analysis.run_analysis",
+    "argv": [
+      "--run-dir",
+      "results/m3-eval-transformer-13vol",
+      "--run-dir",
+      "results/m3-eval-conv1d-13vol",
+      "--run-dir",
+      "results/m3-eval-cond-transformer-13vol",
+      "--manifest-dir",
+      "data/manifests",
+      "--out-dir",
+      "results/c-m3-analysis",
+      "--data-kind",
+      "real"
+    ],
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1",
+      "sklearn": "1.10.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "config": {
+    "features": [
+      "pitch_range",
+      "mean_abs_interval",
+      "asc_ratio",
+      "desc_ratio",
+      "reversal_ratio"
+    ],
+    "n_boot": 2000,
+    "seed": 20261206,
+    "aggregation_unit": "song（同曲同掩码率下多个噪声种子先平均，再做整体统计）",
+    "deviation": "|预测 − 原曲|"
+  },
+  "inputs": [
+    {
+      "path": "results/m3-eval-transformer-13vol/samples.jsonl",
+      "sha256": "d7d3506c3a9c2cd270469a9d91fd8df4cbc50ee8c444073e58ef3fba08f7a4bb"
+    },
+    {
+      "path": "results/m3-eval-conv1d-13vol/samples.jsonl",
+      "sha256": "ab481e2e2e94d042f843a01aebe18df87092c54ce6cc376697cb260e6d34981c"
+    },
+    {
+      "path": "results/m3-eval-cond-transformer-13vol/samples.jsonl",
+      "sha256": "e2af5a5b1fed781ba3ddd9ddf366d00cc4c177f8e4c116472dbfb2fb4874fe62"
+    },
+    {
+      "path": "data/manifests/beijing.jsonl",
+      "sha256": "c3d656e004b7926d24f54f8bb5b0d9e0903816ad8d50d2a6f47b57202b3f8139"
+    },
+    {
+      "path": "data/manifests/guangdong.jsonl",
+      "sha256": "c95c91bac7b77d315253f6a72306249ebcb60af957ef236753f65bc1fa531981"
+    },
+    {
+      "path": "data/manifests/hainan.jsonl",
+      "sha256": "0dd0670ce8ab31eba6823f3762fb5adae1eb8a0011d1e242535cf1485d74da72"
+    },
+    {
+      "path": "data/manifests/hebei1.jsonl",
+      "sha256": "db57047698db8156f1c71aff2c27184ec816f91c6939ed1e86b291300b66f6ea"
+    },
+    {
+      "path": "data/manifests/hebei2.jsonl",
+      "sha256": "c55223836ede0b020048221d7a4ea6900d3cbce38ffc18ce3229d7994f406ad7"
+    },
+    {
+      "path": "data/manifests/henan.jsonl",
+      "sha256": "2c9531a9916b94f716a0b817f60372e9c739d694c1b4462e5529de83649f7789"
+    },
+    {
+      "path": "data/manifests/jiangsu1.jsonl",
+      "sha256": "0897489dfc0eb408bbbc99dd09c97c5ec72e34a719d83f2e0db0a7dd9c18586e"
+    },
+    {
+      "path": "data/manifests/jiangsu2.jsonl",
+      "sha256": "bc04549a10f61467cc21322467b0611eee91fb0322015f34b69c7590aa30d871"
+    },
+    {
+      "path": "data/manifests/jilin.jsonl",
+      "sha256": "d855deefbc88eeaefabddc9979fa5687b64b5a29730ea2503c845ad03ba6f85f"
+    },
+    {
+      "path": "data/manifests/shaanxi1.jsonl",
+      "sha256": "668d65d02ba05d5f0328d7e47803f83dd9b96438bdc5872d49f64809fe2a2746"
+    },
+    {
+      "path": "data/manifests/shanghai.jsonl",
+      "sha256": "fbc522a9b5d355fd395b97adf6561affd926366d8d6d54ef5790bd5d54847b9e"
+    },
+    {
+      "path": "data/manifests/sichuan1.jsonl",
+      "sha256": "cebd22209b23386778a1cac63632ae5687eb69959db9cd13fbec4e3025a7ac82"
+    },
+    {
+      "path": "data/manifests/tianjin.jsonl",
+      "sha256": "98bb8d9b316546d659bad59923bcf5d13719b5888c3fb20432768e07f5980324"
+    }
+  ],
+  "counts": {
+    "run_id": "m3-eval-transformer-13vol",
+    "n_records": 5440,
+    "n_trials": 1560,
+    "n_songs": 260,
+    "n_generated": 500,
+    "variant_counts": {
+      "noised": 1560,
+      "reconstructed": 1560,
+      "baseline": 1560,
+      "generated": 500,
+      "original": 260
+    },
+    "target_mask_rates": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "noise_seeds_per_song_rate": {
+      "2": 780
+    }
+  },
+  "pca": {
+    "fitted": true,
+    "n_train_used": 26208,
+    "explained_variance_ratio": [
+      0.34956371209960896,
+      0.28737742011455064,
+      0.1964388366153284,
+      0.12034016739295302,
+      0.04627986377755908
+    ]
+  },
+  "generated_quality": {
+    "n_generated": 500,
+    "complete_sampling_rate": 1.0,
+    "codec_decodable_rate": 1.0,
+    "valid_segment_rate": 0.996,
+    "n_complete": 500,
+    "n_decodable": 500,
+    "n_valid": 498,
+    "onset_count": {
+      "mean": 12.742,
+      "median": 13.0,
+      "min": 0,
+      "max": 26,
+      "n_with_fewer_than_two": 2
+    },
+    "orphan_hold": {
+      "total": 16,
+      "segments_with_orphan": 8,
+      "segment_rate": 0.016,
+      "mean_per_segment": 0.032
+    },
+    "duplicates_within_batch": {
+      "exact": {
+        "n": 500,
+        "n_distinct": 500,
+        "n_duplicate_records": 0,
+        "duplicate_rate": 0.0
+      },
+      "transposition_equivalent": {
+        "n": 500,
+        "n_distinct": 500,
+        "n_duplicate_records": 0,
+        "duplicate_rate": 0.0
+      }
+    },
+    "duplicates_vs_train": {
+      "train_size": 26789,
+      "exact_hits": 1,
+      "exact_rate": 0.002,
+      "transposition_hits": 3,
+      "transposition_rate": 0.006
+    }
+  },
+  "outputs": {
+    "features_per_sample.csv": 5440,
+    "features_by_song.csv": 1560,
+    "features_by_trial_m3-eval-transformer-13vol.csv": 1560,
+    "noise_gradient_m3-eval-transformer-13vol.csv": 30,
+    "paired_comparison_m3-eval-transformer-13vol.csv": 15,
+    "features_by_trial_m3-eval-conv1d-13vol.csv": 1560,
+    "noise_gradient_m3-eval-conv1d-13vol.csv": 30,
+    "paired_comparison_m3-eval-conv1d-13vol.csv": 15,
+    "features_by_trial_m3-eval-cond-transformer-13vol.csv": 1560,
+    "noise_gradient_m3-eval-cond-transformer-13vol.csv": 30,
+    "paired_comparison_m3-eval-cond-transformer-13vol.csv": 15,
+    "noise_gradient_all_runs.csv": 90,
+    "paired_comparison_all_runs.csv": 45,
+    "real_baseline_features.csv": 15,
+    "generated_quality.json": 1,
+    "reconstruction_contract.json": 1,
+    "pca_scores.csv": 8272,
+    "pca_loadings.csv": 25,
+    "pca_summary.json": 1,
+    "figures/*.png": 7
+  }
+}

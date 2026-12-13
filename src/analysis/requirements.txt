@@ -1,0 +1,25 @@
+# C 特征与统计 · 依赖版本
+#
+# 本文件固定在验证时实际使用的版本，保证 results/c-m3-analysis/ 的表与图可复算。
+# 安装（在仓库根目录，建议用仓库内虚拟环境）：
+#
+#   python -m venv .venv
+#   .venv/Scripts/python -m pip install -r src/analysis/requirements.txt   # Windows
+#   .venv/bin/python   -m pip install -r src/analysis/requirements.txt     # Linux/macOS
+#
+# 入口：
+#   python -m src.analysis.run_analysis --help
+#   python -m src.analysis.verify_upstream --help
+#   python -m unittest tests.test_features -v
+#
+# 说明：
+# - 不需要 PyTorch：C 只读上游 samples.jsonl，不做训练与采样。
+# - scipy / scikit-learn 未在本仓库的基础环境中预装，故在此显式固定。
+# - 中文图注依赖系统 CJK 字体（Windows 的 Microsoft YaHei / SimHei），
+#   缺失时 matplotlib 会退化为方框但不影响数值结果。
+
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib==3.11.2

@@ -1,0 +1,43 @@
+{
+  "n_generated": 500,
+  "complete_sampling_rate": 1.0,
+  "codec_decodable_rate": 1.0,
+  "valid_segment_rate": 0.996,
+  "n_complete": 500,
+  "n_decodable": 500,
+  "n_valid": 498,
+  "onset_count": {
+    "mean": 12.742,
+    "median": 13.0,
+    "min": 0,
+    "max": 26,
+    "n_with_fewer_than_two": 2
+  },
+  "orphan_hold": {
+    "total": 16,
+    "segments_with_orphan": 8,
+    "segment_rate": 0.016,
+    "mean_per_segment": 0.032
+  },
+  "duplicates_within_batch": {
+    "exact": {
+      "n": 500,
+      "n_distinct": 500,
+      "n_duplicate_records": 0,
+      "duplicate_rate": 0.0
+    },
+    "transposition_equivalent": {
+      "n": 500,
+      "n_distinct": 500,
+      "n_duplicate_records": 0,
+      "duplicate_rate": 0.0
+    }
+  },
+  "duplicates_vs_train": {
+    "train_size": 26789,
+    "exact_hits": 1,
+    "exact_rate": 0.002,
+    "transposition_hits": 3,
+    "transposition_rate": 0.006
+  }
+}
