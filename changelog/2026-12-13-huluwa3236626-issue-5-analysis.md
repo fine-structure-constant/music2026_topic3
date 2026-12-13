@@ -4,7 +4,7 @@
 | --- | --- |
 | 日期 | 2026-12-13（北京时间） |
 | 类别 | analysis |
-| Issue / PR | #5 / PR（创建后补齐） |
+| Issue / PR | #5 / #6 |
 | 人类负责人 | `@huluwa3236626` |
 | 执行者 | DeepSeek Harness Agent，协助完成角色 C（特征与统计）的指标实现、噪声梯度与配对统计、PCA、生成质量核查、图表与文档整理 |
 | 影响路径 | `src/analysis/`、`tests/test_features.py`、`results/c-m3-analysis/`、`results/c-m1-fixture-analysis/`、`docs/analysis.md`、`changelog/2026-12-13-huluwa3236626-issue-5-analysis.md` |
